@@ -37,7 +37,7 @@ video ini, dan tandai pilihan itu **[opini editor]**; (4) **[opini editor]**
 tidak pernah mengalahkan aturan kuat; (5) bila tugas bergantung pada sumber lemah (mis. kerangka launch 17), pakai strukturnya sebagai rencana kerja, tandai **[hati-hati]** di decision log, dan jangan jadikan alasan menolak aturan kuat.
 
 **Add-on pemilihan model video:** bila jenis videonya belum jelas atau
-campuran, pakai decision tree di `../tree-case-model-video/SKILL.md`
+campuran, pakai decision tree di `../../tree-case-model-video.md`
 (case: launch/demo, iklan, explainer VO, dokumenter, map/timeline,
 montage, vlog, tutorial, musik, wawancara, short vertical, milestone,
 style replication, audit). Ia memetakan skill 01–22 menjadi

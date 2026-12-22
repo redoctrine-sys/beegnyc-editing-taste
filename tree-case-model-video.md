@@ -14,7 +14,7 @@ ke jenis video.
 ## Batas dan status (baca dulu)
 
 - Status verifikasi 22 sumber hanya ada di
-  [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md). Halaman ini **tidak menyatakan
+  [`status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md). Halaman ini **tidak menyatakan
   status sendiri**; bila beda, registry menang.
 - Tag **[hati-hati]** di bawah mengikuti tag di routing skill utama:
   artinya "cek baris sumbernya di registry sebelum mengutip", bukan label
@@ -31,17 +31,17 @@ ke jenis video.
   pertunjukan. Case 9 dan 10 memakai prinsip umum dan menandainya
   **[opini editor]**; jangan mengutipnya sebagai isi tutorial.
 - Angka (durasi, kata, hold) adalah **[usulan uji]**, titik mulai, bukan
-  gerbang. Contoh dan nilai default lain: `../beegnyc-editing-taste/references/mulai-cepat.md`,
-  `../beegnyc-editing-taste/references/contoh-tugas-nyata.md`.
+  gerbang. Contoh dan nilai default lain: `skills/beegnyc-editing-taste/references/mulai-cepat.md`,
+  `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md`.
 
 ## Langkah 0 — intake cepat (jawab sebelum memilih case)
 
-Pakai tujuh pertanyaan intake di `../beegnyc-editing-taste/references/mulai-cepat.md`, ditambah lima ini
+Pakai tujuh pertanyaan intake di `skills/beegnyc-editing-taste/references/mulai-cepat.md`, ditambah lima ini
 **[opini editor]**:
 
 1. **Pembawa utama:** VO, dialog/wawancara, musik, atau visual saja?
 2. **Penonton:** bisu (feed) atau suara-pertama? Bila tidak disebut: ≤90
-   detik = bisu, >90 detik = suara-pertama (default `../beegnyc-editing-taste/references/mulai-cepat.md`).
+   detik = bisu, >90 detik = suara-pertama (default `skills/beegnyc-editing-taste/references/mulai-cepat.md`).
 3. **Durasi dan tempat putar:** 9:16 feed, YouTube horizontal, layar besar?
 4. **Aset yang benar-benar ada:** footage asli, screen recording, data/peta,
    arsip pihak lain, hanya referensi?
@@ -49,7 +49,7 @@ Pakai tujuh pertanyaan intake di `../beegnyc-editing-taste/references/mulai-cepa
    video menuju ke sana?
 
 Fakta produk/klien yang tidak diberikan = placeholder bertanda, bukan
-karangan. Keputusan editing yang tidak disebut = default `../beegnyc-editing-taste/references/mulai-cepat.md`,
+karangan. Keputusan editing yang tidak disebut = default `skills/beegnyc-editing-taste/references/mulai-cepat.md`,
 dicatat sebagai asumsi di `templates/decision-log.md`.
 
 ## Decision tree
@@ -98,7 +98,7 @@ map, lalu catat di decision log bahwa jenis video ini belum punya case.
 **Tiga gerbang lintas case** (berlaku sebelum urutan skill case mana pun):
 
 1. **Klaim berisiko** (kesehatan/uang/hukum) tanpa bukti → aturan ketat
-   `../beegnyc-editing-taste/references/mulai-cepat.md` menang; beat klaim diganti, video tidak dibatalkan
+   `skills/beegnyc-editing-taste/references/mulai-cepat.md` menang; beat klaim diganti, video tidak dibatalkan
    (kecuali seluruh produk hanya klaim itu).
 2. **Bahan referensi** → angka/fakta referensi tidak disalin sebagai fakta
    video kita [22 hati-hati].
@@ -134,7 +134,7 @@ diminta; layar jadi bukti; ada hasil yang bisa ditunjuk dalam 3 detik.
 klaim dilarang platform/hukum.
 
 **Output:** beat map + timeline (label/VO/audio per beat) + pilihan proof
-dengan bukti + decision log. Contoh jadi: Contoh 1 di `../beegnyc-editing-taste/references/contoh-tugas-nyata.md`.
+dengan bukti + decision log. Contoh jadi: Contoh 1 di `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md`.
 
 ---
 
@@ -290,7 +290,7 @@ durasi 30–90 detik atau satu lagu.
 **Catatan khusus:**
 - *Tempo:* default segmen ≈ durasi ÷ 12 detik; pembuka/penutup lebih
   panjang; tidak ada klip <0,5 detik kecuali aksen (tabel kanonik 45 detik
-  di `../beegnyc-editing-taste/references/mulai-cepat.md`).
+  di `skills/beegnyc-editing-taste/references/mulai-cepat.md`).
 - *Audio:* tanpa VO → musik primer, ambience sekunder, SFX aksen;
   ambience lokasi masuk lebih dulu sebagai audio bridge.
 - *Visual:* satu pop per lokasi; grammar pindah kota dikunci satu.
@@ -646,7 +646,7 @@ catatan lisensi.
 1. Jawab intake (langkah 0). 2. Jalankan decision tree → satu case utama
 (+ overlay bila perlu). 3. Buka skill dalam urutan case, mulai Kartu →
 Workflow → QC. 4. Tulis beat map, urutan shot, keputusan audio, QC (pola
-jawaban agent di `../beegnyc-editing-taste/references/contoh-tugas-nyata.md`). 5. Catat keputusan dan sumber
+jawaban agent di `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md`). 5. Catat keputusan dan sumber
 lemah di `templates/decision-log.md`. 6. Bila case baru berulang di
 beberapa video, usulkan baris case baru di halaman ini — jangan mengubah
 status sumber di sini.
