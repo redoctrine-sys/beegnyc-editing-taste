@@ -136,6 +136,136 @@ tidak bergerak, bukan soal transisi yang kurang ramai.
 - Efek yang lebih lama dari beat yang diantarnya.
 - Mengutip "tiga fix Herman Huang" padahal isinya belum ditonton.
 
+## Pendalaman operasional [opini editor]
+
+Bagian ini prosedur kerja penulis skill untuk menguji premis deskripsi
+**[hati-hati: premis deskripsi]** "tujuan dulu, efek kemudian". Status
+sumber tidak naik karena pendalaman ini: tetap
+`deskripsi_chapter_preview`, isi Fix 1–3 tetap tidak terverifikasi, dan
+tidak ada langkah, taksonomi, atau angka di bawah yang boleh disebut isi
+atau kata Herman Huang. Angka-angkanya **angka uji awal [opini editor]**.
+
+### Langkah kerja terukur [opini editor]
+
+1. **Inventaris transisi.** Daftar semua perpindahan shot: timestamp |
+   tujuan (satu dari taksonomi di atas) | alat yang dipakai (cut bersih,
+   audio bridge, fade, efek terlihat) | durasi efek bila ada. Baris yang
+   kolom tujuannya berbunyi "biar keren/tidak bosan/tren" ditandai dekorasi
+   sejak inventaris, bukan sesudah debat.
+2. **Assembly cut bersih dulu.** Susun/tonton versi semua cut bersih.
+   Transisi berefek hanya boleh masuk kembali satu per satu dengan tujuan
+   tertulis; urutan shot yang belum beres tidak boleh ditambal efek.
+3. **Tandai cut off dari tontonan utuh.** Tonton tanpa berhenti, catat
+   timestamp yang membuat mata tersentak. Diagnosis per timestamp sebelum
+   obat: arah gerak, posisi subjek, beat audio, informasi belum terbaca,
+   emosi belum mendarat.
+4. **Naiki tangga paling sederhana, satu anak tangga per percobaan:**
+   geser titik cut beberapa frame → cut di tengah gerakan menyambung →
+   audio bridge (suara berikut masuk lebih dulu / suara lama melintasi) →
+   fade singkat bila waktu/emosi bergeser → efek terlihat hanya untuk
+   menyembunyikan cut atau menandai lompatan besar, arahnya mengikuti
+   gerak shot. Setiap anak tangga ditonton sebelum naik ke berikutnya;
+   melompat langsung ke efek adalah anti-pattern.
+5. **Uji hapus per transisi berefek.** Nonaktifkan efek, ganti cut bersih,
+   tonton dua versi bergantian. Versi bersih sama baik/lebih baik = pakai
+   bersih, dan catat di inventaris bahwa efek itu gugur uji hapus.
+6. **Kunci grammar.** Satu jenis perpindahan untuk satu jenis tujuan,
+   diulang konsisten. Jenis baru hanya boleh masuk bila tujuannya memang
+   berbeda dari yang sudah ada.
+
+### Contoh sebelum–sesudah [contoh buatan, bukan dari video]
+
+| Situasi | Sebelum | Sesudah | Tujuan |
+|---|---|---|---|
+| Vlog pindah lokasi | Whip-zoom + whoosh dari talking head ke lokasi baru; penonton tersentak, arah whip melawan gerak kepala | Cut bersih ke establishing shot, ambience lokasi masuk beberapa frame lebih dulu | Pindah tempat: perubahan komposisi + bunyi lokasi sudah memberi informasi |
+| Tutorial layar | Zoom-blur antara klik tombol dan hasilnya; hubungan sebab-akibat yang harus dipelajari justru disembunyikan | Cut bersih tepat saat hasil klik mulai terlihat | Sebab → akibat |
+| Montage perjalanan | Efek berbeda di tiap kota (spin, blur, slide) karena takut bosan | Grammar sama diulang: hold sebentar + musik menipis, lalu shot lebar kota berikut | Tanda baca bab |
+| Dua take dialog | Fade panjang di tengah kalimat, terasa seperti video berakhir | Cut saat tangan menyapu frame, gerakan cepat menutup sambungan | Menyembunyikan cut — satu-satunya tujuan di mana efek tak terlihat memang tujuannya |
+
+Yang berubah di tiga baris pertama bukan kemulusan teknis, melainkan efek
+berhenti menarik perhatian ke dirinya sendiri. Baris terakhir menunjukkan
+kebalikannya: gerakan cepat dipertahankan karena tujuannya memang itu.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Transisi bertujuan | Baris inventaris dengan satu tujuan taksonomi tertulis ÷ total transisi | Semua baris; "biar keren" dihitung tidak bertujuan | Hapus efeknya atau tulis tujuan yang sebenarnya lalu uji ulang |
+| Jenis grammar | Hitung jenis perpindahan berbeda dalam satu video | 2–3 jenis, masing-masing untuk tujuan berbeda | Samakan grammar per tujuan; jenis tanpa tujuan berbeda gugur |
+| Efek lolos uji hapus | Transisi berefek yang tetap dipilih sesudah A/B lawan cut bersih | Hanya yang versi bersihnya terbukti lebih buruk | Pakai cut bersih; catat efek gugur di inventaris |
+| Durasi efek vs beat | Bandingkan durasi efek dengan beat yang diantarnya | Efek tidak lebih lama dari beat yang diantarnya | Pendekkan efek atau ganti cut bersih/audio bridge |
+| Arah efek | Cek arah whip/blur/zoom terhadap arah gerak dua sisi cut | Mengikuti gerak, tidak melawan | Balik arah atau hapus efek |
+| Terbaca di layar kecil | Tonton di lebar ponsel, tanpa suara | Perpindahan tempat/waktu/emosi tetap terbaca | Transisi yang hanya bekerja karena whoosh/blur besar diganti alat yang terbaca |
+
+Angka 2–3 jenis grammar adalah panduan audit penulis skill, bukan aturan
+tutorial; video dengan tujuan perpindahan yang memang lebih beragam boleh
+melebihinya asal tiap jenis punya tujuan berbeda yang tertulis.
+
+### Decision tree [opini editor]
+
+```text
+Perpindahan shot terasa off / ingin menambah transisi?
+├─ Satu kalimat tujuan bisa ditulis?
+│  ├─ Tidak → masalahnya keputusan cut, bukan kurang plugin.
+│  │          Kembali ke assembly cut bersih dan diagnosis beat.
+│  └─ Ya → tujuannya apa?
+│           ├─ Kontinuitas aksi / sebab-akibat → cut bersih di tengah
+│           │   gerakan / di titik akibat terlihat. Efek memutusnya.
+│           ├─ Pindah tempat/waktu → cut bersih + komposisi berubah jelas;
+│           │   fade hanya bila lompatan besar perlu dirasakan.
+│           ├─ Reveal / emosi-POV → gerakan yang membuka, skala shot,
+│           │   hening, fade singkat; bukan zoom-blur refleks.
+│           ├─ Tanda baca ritme → hold + musik menipis, grammar sama
+│           │   diulang tiap bab.
+│           └─ Menyembunyikan cut → cut di gerakan cepat / objek menutup
+│               frame; di sini efek tak terlihat memang tujuannya.
+├─ Masih off sesudah alat tujuan dipakai?
+│  └─ Diagnosis ulang penyebabnya (arah, posisi, beat audio, informasi,
+│     emosi) dan naiki tangga paling sederhana satu anak tangga.
+│     Membeli plugin bukan anak tangga.
+└─ Efek sudah terpasang? → uji hapus lawan cut bersih sebelum dipertahankan.
+```
+
+### Checklist
+
+- [ ] Inventaris transisi lengkap: timestamp, satu tujuan, alat, durasi efek.
+- [ ] Assembly cut bersih ditonton utuh sebelum efek apa pun masuk kembali.
+- [ ] Cut off ditandai dari tontonan tanpa berhenti, didiagnosis sebelum
+      diobati.
+- [ ] Tangga paling sederhana dinaiki satu anak tangga per percobaan.
+- [ ] Setiap transisi berefek lolos uji hapus lawan cut bersih.
+- [ ] Grammar konsisten: satu jenis perpindahan per jenis tujuan.
+- [ ] Mute test, small-screen test, dan baca-teks test lulus.
+- [ ] Tidak ada isi Fix 1–3, kutipan, atau bunyi yang diatribusikan ke
+      Herman Huang melebihi premis deskripsi/chapter/preview.
+
+### Anti-pattern operasional
+
+- Mengisi kolom tujuan inventaris sesudah efek dipilih, dengan tujuan yang
+  dicocokkan belakangan — inventaris jadi pembenaran, bukan alat keputusan.
+- Mengganti satu efek dekoratif dengan efek dekoratif lain yang lebih baru
+  trennya, tanpa uji hapus lawan cut bersih.
+- Audio bridge dipakai di semua cut sampai suara selalu mendahului gambar
+  dan sambungan terasa bocor; lem yang dipakai di mana-mana berhenti
+  menjadi lem.
+- Fade dipakai sebagai default pindah tempat sampai penonton membaca
+  setiap perpindahan sebagai lompatan waktu besar.
+- Menyebut prosedur tangga/taksonomi/angka uji di skill ini sebagai
+  "tiga fix" tutorial; ketiganya belum ditonton.
+
+### Latihan [opini editor]
+
+1. **Hapus semua efek.** Ambil video sendiri, nonaktifkan semua transisi
+   berefek jadi cut bersih, tonton utuh. Kembalikan hanya efek yang
+   ketiadaannya merusak tujuan tertulis; catat berapa yang gugur.
+2. **Satu grammar satu video.** Edit montage pendek dengan satu jenis
+   perpindahan untuk satu tujuan yang diulang konsisten. Nilai apakah
+   penonton belajar bahasanya tanpa dijelaskan.
+3. **Diagnosis lima cut off.** Tonton video orang lain tanpa berhenti,
+   tandai lima perpindahan yang tersentak, tulis diagnosis penyebabnya
+   sebelum mengusulkan perbaikan — dan periksa berapa yang penyebabnya
+   bukan kurang efek.
+
 ## Yang wajib dicek live sebelum skill ini diperkuat
 
 - Isi Fix 1 (0:31–1:47), Fix 2, dan Fix 3 dari video langsung; apakah

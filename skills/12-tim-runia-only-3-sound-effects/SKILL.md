@@ -231,3 +231,127 @@ sekilas dan level per keluarga bisa diatur konsisten.
   bus per keluarga, panning, speed/pitch.
 - Skill **16 (Sauvage)** adalah pendekatan kreator dari materi publik lain,
   bukan isi videonya — jangan jadikan dasar aturan.
+
+## Pendalaman operasional [sintesis]
+
+Bagian ini pengembangan operasional dari prinsip di atas, bukan isi
+tutorial. Semua angka adalah **titik awal uji** untuk didengarkan dan
+disesuaikan per genre/tone, bukan angka dari sumber dan bukan gerbang.
+
+### Langkah kerja per bagian video
+
+1. **Inventaris beat dulu, tanpa membuka folder SFX.** Tulis daftar momen
+   bagian itu (mis. 60–90 detik): perpindahan, reveal, keputusan, detail
+   yang harus terdaftar. Beat yang tidak masuk daftar tidak berhak atas
+   bunyi aksen.
+2. **Klasifikasi tiap beat ke satu fungsi** — gerak (whoosh), antisipasi
+   (riser), penekanan (impact), ketukan kecil (click), atau **diam**.
+   "Diam" adalah pilihan sah dan sering yang benar; catat alasannya.
+3. **Kunci palet tertulis** (format di bagian "Menyusun palet") sebelum
+   menempatkan bunyi pertama. Satu file per slot; slot whip boleh kosong
+   bila tone serius.
+4. **Tempatkan impact lebih dulu**, karena ia anggaran paling langka.
+   Urutkan momen dari terpenting; impact besar hanya untuk peringkat atas.
+5. **Pasang riser hanya yang pelepasannya sudah ada** di timeline
+   (impact, hening, atau reveal). Riser tanpa pasangan tidak dipasang.
+6. **Whoosh dan click terakhir**, hanya pada gerak/detail yang lolos uji
+   rusak (mute → ada yang hilang?). Selebihnya biarkan ambience/musik.
+7. **Level per keluarga, bukan per klip**: atur relatif terhadap VO
+   (titik awal uji di bawah), lalu dengarkan satu bagian penuh tanpa
+   menyentuh timeline.
+8. **QC dengan tiga tes di bagian QC wajib** (SFX-only, impact audit,
+   riser payoff) sebelum pindah bagian; perbaiki di bagian ini, jangan
+   menumpuk utang bunyi ke akhir.
+
+### Angka uji (titik awal [sintesis], sesuaikan dengan telinga)
+
+| Parameter | Titik awal uji | Cara menilai |
+|---|---|---|
+| Impact besar | ±1 per 60–90 dtk narasi | Lebih sering dari itu biasanya tanda baca melemah; hitung, jangan tebak |
+| Impact kecil | ±2–4 per 60–90 dtk | Bila daftar momen pentingnya lebih panjang, peringkatkan, bukan tambah impact |
+| Riser biasa | 1–4 dtk | Sebanding besar pembayaran; riser >6 dtk hanya untuk momen terbesar bagian |
+| Whoosh | 0,3–1,2 dtk, puncak di kecepatan visual tertinggi | Lebih panjang dari geraknya = tempelan |
+| Click | <0,15 dtk, level ±18–24 dB di bawah puncak VO | Terdaftar tapi tidak menuntut; cek di headphone |
+| Whoosh/riser di bawah VO | ±12–20 dB di bawah puncak VO | Satu kata harus ditebak = terlalu keras, apa pun angkanya |
+| Hening sesudah impact besar | 0,3–1 dtk sebelum bunyi ramai berikutnya | Impact harus sempat "mendarat" di kepala penonton |
+
+Angka dB di sini relatif dan kasar (meter ≠ rasa). Kriteria lolosnya tetap
+uji dengar: kata jelas, hierarki click < impact terasa, momen terbesar
+terdengar terbesar.
+
+### Contoh sebelum–sesudah
+
+Scene: peta, tiga kota menyala berurutan, lalu judul bab mendarat.
+VO menyebut ketiga kota lalu nama bab.
+
+| Detik | Sebelum (semua bunyi dipakai) | Sesudah (palet 3+1 disiplin) |
+|---|---|---|
+| 0,0 | Whoosh berat + impact saat kamera mulai bergerak | Diam; ambience saja, kamera bergerak pelan |
+| 1,2 | Impact kota pertama | Click lembut kota pertama menyala |
+| 2,0 | Impact kota kedua, whoosh whip | Click sama, pitch +1 semitone |
+| 2,8 | Impact kota ketiga, riser mulai | Click sama, pitch +1 lagi — ritme terdaftar |
+| 3,0–5,0 | Riser cymbal di atas VO menyebut nama bab | Riser bass pelan **sesudah** kalimat VO selesai |
+| 5,0 | Impact terbesar + whoosh + click bersamaan | Satu impact besar: judul mendarat. Lalu hening 0,5 dtk |
+
+Yang berubah bukan jumlah bunyi semata: sebelum, empat momen sama keras
+sehingga tidak ada yang penting; sesudah, tiga click membangun pola dan
+satu impact membayar pola itu.
+
+Contoh kedua, beat serius (kabar buruk tiba): sebelum — whip whoosh saat
+surat dibuka, membaca komedi; sesudah — tidak ada whoosh, hanya click
+mekanis lembut + hening, lalu VO. Tone selamat karena fungsi yang dipilih
+"detail terdaftar", bukan "gerak cepat".
+
+### Decision tree memilih bunyi
+
+```text
+Beat ini butuh bunyi aksen?
+├─ Tidak / sudah jelas dari gambar+VO ──► diam / ambience saja
+└─ Ya ──► Apa tugasnya?
+    ├─ Sesuatu berpindah A→B ──► WHOOSH
+    │   ├─ Massa besar/lambat ──► heavy / wind
+    │   ├─ Kecil/gesit, tone ringan ──► light / whip
+    │   └─ Kecil/gesit, tone serius ──► light dilembutkan, atau diam
+    ├─ Penonton harus menunggu sesuatu ──► RISER
+    │   ├─ Pelepasan sudah ada di timeline? ──► pasang, panjang ∝ pembayaran
+    │   └─ Belum ada ──► jangan pasang; buat pelepasannya dulu
+    ├─ Momen harus diingat ──► IMPACT
+    │   ├─ Masuk peringkat atas bagian ini? ──► impact besar/kecil sesuai skala
+    │   └─ Tidak ──► turunkan jadi click atau diam
+    └─ Detail kecil harus terdaftar ──► CLICK (lembut, di bawah VO)
+```
+
+### Checklist pra-render
+
+- [ ] Palet tertulis terkunci; tidak ada bunyi di luar palet tanpa alasan fungsi.
+- [ ] Tiap impact punya momen bernama; jumlahnya masuk akal per bagian.
+- [ ] Tiap riser punya pelepasan yang bisa ditunjuk di timeline.
+- [ ] Tidak ada whip/light whoosh membaca komedi di beat serius.
+- [ ] Massa whoosh = massa visual; arah bunyi = arah layar.
+- [ ] Click berurutan membentuk ritme, tidak menusuk di headphone.
+- [ ] SFX-only test lolos: grammar bercerita tanpa VO/musik.
+- [ ] What-breaks test: bunyi besar yang di-mute tidak mengubah apa pun sudah dihapus.
+
+### Anti-pattern tambahan (gejala → sebab → perbaikan)
+
+| Gejala | Sebab | Perbaikan |
+|---|---|---|
+| Semua transisi terasa sama penting | Impact/riser di tiap cut | Anggaran impact; transisi biasa cukup whoosh lembut atau diam |
+| Reveal terasa menipu | Riser panjang, pembayaran kecil | Pendekkan riser atau naikkan pembayaran; samakan skala |
+| Scene serius terasa lucu | Whip/light whoosh salah tone | Ganti heavy/wind, lembutkan, atau hapus |
+| Gerak terasa melayang | Whoosh tidak ada / massa tidak cocok | Tambah whoosh semassa gerak, atau akui gerak memang lambat dan biarkan diam |
+| Penonton lelah tanpa tahu sebab | Click tajam beruntun di atas VO | Muffle + turunkan level (skill 14); kurangi jumlah click |
+| Bunyi terasa tempelan pack | Palet ganti-ganti tiap scene | Kunci satu palet per video; olah bunyi yang sama |
+
+### Latihan
+
+1. **Palet empat bunyi (30 detik).** Ambil potongan tanpa SFX. Kunci
+   1 whoosh, 1 riser, 1 impact, 1 click. Tempatkan maksimal 8 bunyi.
+   Lolos bila SFX-only test tetap menceritakan urutan momennya.
+2. **Impact audit buta.** Dengarkan satu bagian jadi, catat tiap impact
+   dan momennya tanpa melihat timeline. Impact yang tidak bisa dinamai
+   momennya diturunkan jadi click/dihapus; render ulang, dengarkan lagi.
+3. **Tiga pelepasan riser.** Satu build-up yang sama, buat tiga versi:
+   riser→impact, riser→hening, riser→reveal tanpa impact. Catat versi
+   mana yang cocok untuk emosi apa; simpan sebagai referensi rasa, bukan
+   aturan.

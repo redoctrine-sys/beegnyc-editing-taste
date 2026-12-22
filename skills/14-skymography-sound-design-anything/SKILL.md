@@ -255,3 +255,131 @@ Aturan pakai **[sintesis]**:
   radio edit, bus mixer, panning, speed/pitch.
 - Skill **16 (Sauvage)** adalah pendekatan kreator dari materi publik lain,
   bukan isi videonya — jangan jadikan dasar aturan.
+
+## Pendalaman operasional [sintesis]
+
+Pengembangan operasional dari prinsip di atas, bukan isi tutorial. Angka
+bertanda **[sumber]** sudah ada di badan skill; angka lain titik awal uji
+[sintesis] untuk didengarkan, bukan gerbang.
+
+### Langkah kerja per bagian video
+
+1. **Nilai kepadatan visual bagian itu** (ramai/diam, cepat/lambat) dan
+   putuskan siapa memimpin attention box: visual atau audio. Tulis
+   keputusannya; bagian berikutnya boleh berganti pemimpin.
+2. **Tetapkan hierarki**: dialog/VO primer, musik sekunder, SFX aksen.
+   Tandai pengecualian yang disengaja (SFX mengambil alih sesaat) beserta
+   titik kembalinya ke dialog.
+3. **Rancang profil spektrum** (tabel lows/mids/highs di badan skill):
+   di mana bass ditahan, di mana low end dibayar penuh, di mana ring out.
+4. **Pilih bunyi per fungsi** dari palet skill 12. Mulai dari bunyi
+   tunggal; layer hanya bila satu bunyi terbukti kurang (langkah 5).
+5. **Layer dengan tugas+wilayah**: badan (lows), karakter (mids), detail
+   (highs), ruang (reverb/ambience). Dua layer setugas-sewilayah: satu
+   harus pergi sebelum lanjut.
+6. **Uji non-literal** untuk bunyi yang tidak meniru sumber visualnya:
+   rasa benar? tidak menempel? tone cocok? Satu "tidak" = ganti.
+7. **Lembutkan transient** aksen kecil (muffle) dan kendalikan highs
+   sebelum menaikkan level apa pun.
+8. **Geser timing dengan telinga**: dengarkan tanpa melihat timeline;
+   bunyi yang tersandung digeser (sering ±1 frame **[sumber: momen
+   12:57]**) sebelum diganti bunyinya.
+9. **Variasi pengulangan**: pitch ±1 semitone **[sumber]** untuk bunyi
+   berulang; pertimbangkan daur ulang (reversed impact → riser, click
+   menanjak → riser) sebelum menambah bunyi baru.
+10. **QC enam tes** di bagian QC wajib; layer yang lolos what-breaks test
+    (di-mute tidak mengubah rasa) dihapus permanen.
+
+### Angka uji (titik awal [sintesis] kecuali ditandai)
+
+| Parameter | Titik awal uji | Catatan |
+|---|---|---|
+| Layer per bunyi majemuk | 2–4 (badan/karakter/detail/ruang) | >4 hampir selalu ada dua layer setugas; buktikan sebaliknya dengan mute test |
+| SFX aksen di bawah VO | ±12–20 dB di bawah puncak VO | Aksen yang berteriak bukan aksen; kata ditebak = gagal |
+| Muffle click/shutter | Turunkan highs di atas ±6–10 kHz sampai tidak menusuk | Titik awal EQ, bukan resep; nilai di headphone |
+| Geser timing ritme | ±1 frame **[sumber]**, ulangi dengar tiap geseran | Ritme terdengar mengalahkan frame kaku |
+| Variasi pitch pengulangan | ±1 semitone **[sumber]** | Lebih besar mengubah identitas bunyi |
+| Pengecualian hierarki (SFX memimpin) | Detik, bukan menit; satu momen besar | Sesudahnya panggung kembali ke dialog |
+| Ring out sesudah momen besar | Biarkan ekor selesai alami, ±0,5–2 dtk | Memotong ekor = aftermath tidak terdaftar |
+
+### Contoh sebelum–sesudah
+
+Contoh 1 — attention box. Bagian montage cepat (cut tiap ±0,5 dtk) dengan
+VO padat. Sebelum: musik penuh + whoosh tiap cut + click tiap label;
+penonton kewalahan, kata hilang. Sesudah: musik ditipiskan, whoosh hanya
+di perpindahan tempat, click dihapus (label sudah terbaca visual), VO
+primer. Bagian berikutnya visual diam satu shot panjang: audio mengisi —
+ambience bergerak, satu detail bunyi muncul, musik mengambil emosi.
+Kepadatan berpindah tangan, kotak tidak pernah meluap.
+
+Contoh 2 — muffle + timing (sejalan momen 12:57 sumber). Rangkaian lima
+label muncul, click shutter tajam tepat di frame cut. Sebelum: click
+menusuk di headphone, satu click terasa terlambat walau tepat frame.
+Sesudah: highs click diturunkan sampai muffled, click yang tersandung
+digeser 1 frame lebih awal; rangkaian terdengar lurus dan lembut, mata
+tidak protes.
+
+Contoh 3 — kontras spektrum. Sebelum: bass penuh sejak pembuka, impact
+reveal tidak terasa lebih besar dari sekitarnya. Sesudah: build-up tipis
+(mids/highs, bass ditahan), low end masuk penuh hanya di reveal, aftermath
+kembali tipis dengan ring out. Impact yang sama kini terasa besar karena
+kontras, bukan karena level dinaikkan.
+
+### Decision tree menambah layer/bunyi
+
+```text
+Ruang perhatian apa yang kosong di momen ini?
+├─ Tidak ada (visual+audio sudah penuh) ──► jangan tambah; tipiskan yang ada
+└─ Ada ──► Bunyi tunggal yang tepat sudah mengisinya?
+    ├─ Ya ──► pakai tunggal; layer tambahan harus membuktikan diri
+    └─ Tidak ──► Kurangnya apa?
+        ├─ Massa/bobot ──► layer badan (lows)
+        ├─ Identitas/tekstur ──► layer karakter (mids) — cek tabrakan dialog
+        ├─ Kilau/transient ──► layer detail (highs) — hemat, muffle bila menusuk
+        └─ Ukuran ruang ──► reverb/ambience, bukan bunyi baru
+    Lalu: mute layer baru itu. Rasa berubah?
+        ├─ Ya ──► simpan
+        └─ Tidak ──► hapus; ia hanya memakan spektrum
+```
+
+### Checklist pra-render
+
+- [ ] Tiap bagian jelas pemimpin attention box-nya; tidak ada bagian
+      visual+audio penuh terus-menerus tanpa keputusan.
+- [ ] Hierarki terdengar: kata primer, musik sekunder, SFX aksen;
+      pengecualian singkat dan disengaja.
+- [ ] Profil spektrum dirancang: bass ditahan sebelum dibayar penuh.
+- [ ] Tiap layer punya tugas+wilayah; tidak ada dua layer setugas.
+- [ ] Bunyi non-literal lolos tiga uji (rasa, tidak menempel, tone).
+- [ ] Transient aksen kecil tidak menusuk di headphone.
+- [ ] Ritme rangkaian bunyi lurus di telinga, walau bergeser ±1 frame.
+- [ ] Pengulangan bervariasi ±1 semitone, tidak copy-paste identik.
+- [ ] Ambience kontinu melewati cut; ring out aftermath tidak terpotong.
+- [ ] Audio-only test + what-breaks test lolos.
+
+### Anti-pattern tambahan (gejala → sebab → perbaikan)
+
+| Gejala | Sebab | Perbaikan |
+|---|---|---|
+| Penonton lelah di bagian ramai | Attention box meluap dua sisi | Tipiskan audio saat visual ramai; sebaliknya saat visual diam |
+| Kata hilang walau meter aman | SFX/musik menumpuk di mids bersama dialog | Pindahkan aksen ke lows/highs atau turunkan; nilai dengan telinga |
+| Impact besar terasa biasa | Bass penuh terus, tidak ada kontras | Tahan low end di build-up; bayar penuh hanya di momen besar |
+| Bunyi majemuk keruh | Layer setugas-sewilayah bertumpuk | Strip-down: mute bergantian, hapus yang tidak mengubah rasa |
+| Click terasa glitch | Transient terlalu tajam | Muffle (turunkan highs), turunkan level |
+| Ritme pincang tak bisa ditunjuk | Satu bunyi meleset dari pola terdengar | Geser ±1 frame dengan telinga, bukan paksa tepat cut |
+| Bunyi akurat tapi salah rasa | Literalisme mengalahkan emosi | Ganti non-literal yang tepat rasa dan tone |
+
+### Latihan
+
+1. **Attention box dua versi.** Ambil 30 detik visual ramai dan 30 detik
+   visual diam dari materi yang sama. Versi A: audio penuh di keduanya.
+   Versi B: audio tipis di ramai, mengisi di diam. Dengarkan berurutan;
+   catat versi mana yang membuat kata dan momen terdaftar.
+2. **Strip-down layer.** Ambil bunyi majemuk paling ramai di timeline.
+   Mute layer satu per satu dari yang terakhir ditambah. Berhenti saat
+   rasa berubah. Layer yang ter-mute tanpa perubahan dihapus permanen;
+   catat berapa layer yang sebenarnya bekerja.
+3. **Ritme click.** Buat rangkaian 6 click berjarak sama di atas label
+   yang muncul tidak persis beraturan. Geser click sampai ritme terdengar
+   lurus, lalu bandingkan posisi frame-nya dengan cut visual. Lolos bila
+   telinga puas walau frame tidak persis.

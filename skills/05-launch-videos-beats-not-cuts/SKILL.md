@@ -198,6 +198,138 @@ daftar kurikulum yang dibacakan cepat.
 6. **Bukti hold test** — shot bukti/hasil ditahan cukup lama untuk dibaca
    penonton muted sebelum video bergerak lagi.
 
+## Pendalaman operasional [sintesis/opini editor]
+
+Bagian ini prosedur kerja penulis skill untuk menjalankan prinsip sumber di
+atas. Angka-angkanya **angka uji awal [opini editor]**, bukan dari tutorial
+dan bukan gerbang universal — termasuk pemakaian ±2 detik di bawah, yang di
+sumber adalah pengamatan atas contoh Blackboard AI, bukan ambang. Strategi
+launch/conversion dan keputusan format platform spesifik tetap tidak
+diwarisi.
+
+### Langkah kerja terukur
+
+1. **Beat map tertulis sebelum produksi.** Tabel: beat | pertanyaan
+   penonton yang dijawab | pertanyaan berikutnya yang dibuka | perubahan
+   yang terlihat/terdengar | bukti di layar/bunyi. Baris yang kolom
+   perubahannya tidak bisa diisi bukan beat; ia materi.
+2. **Hook sebagai baris pertama beat map.** Tulis kata dan gambar hook
+   persisnya, latih penyampaian/demo tangannya, dan tulis janji hook dalam
+   satu kalimat beserta beat yang membayarnya. Hook tanpa baris pembayaran
+   ditulis ulang sebelum syuting, bukan sesudah edit.
+3. **Uji shot kontinu dulu.** Untuk demo, rancang versi satu shot tanpa cut
+   lebih dulu: beat berubah di dalam shot (hasil terlihat → musik masuk →
+   volume turun → bukti ditahan). Cut ditambahkan hanya bila beat berikut
+   memang butuh gambar baru; catat alasan tiap cut dalam beat map.
+4. **Rancang muted per beat.** Untuk tiap baris beat map, tulis apa yang
+   terbaca tanpa suara: siapa/apa berubah, ke arah mana. Bila jawabannya
+   berupa paragraf teks, beat itu dirancang ulang jadi gambar yang berubah
+   (progres, panah, sebelum→sesudah) atau label pendek pendukung.
+5. **Tandai perubahan audio di beat map.** Musik masuk, volume turun,
+   hening, bunyi hasil: masing-masing ditempelkan ke beat yang ditandainya.
+   Perubahan audio tanpa beat adalah mixing; beat tanpa penanda apa pun
+   berisiko lewat tanpa terdaftar.
+6. **Hold bukti dan tutup rantai.** Beat bukti ditahan sampai penonton
+   muted sempat mendaftarkannya; pertanyaan terakhir dari hook dijawab
+   paling akhir. Video tidak ditutup dengan fitur tambahan sesudah rantai
+   pertanyaan selesai.
+
+### Contoh sebelum–sesudah [contoh buatan]
+
+Aplikasi catatan suara, 25 detik. Sebelum: 18 cut cepat antar-fitur, hook
+"aplikasi catatan paling canggih" dibacakan di atas logo, teks fitur
+panjang di layar, musik volume tetap, hasil akhir lewat sekilas di detik
+ke-24. Sibuk, tetapi penonton muted tidak tahu ini apa dan tidak ada
+pertanyaan yang bergerak.
+
+Sesudah: satu shot kontinu layar ponsel, nol cut, empat beat.
+
+| Waktu | Beat | Pertanyaan yang bergerak | Terbaca muted dari |
+|---|---|---|---|
+| 0–3 dtk | Rekaman suara berantakan berubah jadi daftar tugas rapi | "Ini apa?" terjawab, "kok bisa?" terbuka | gelombang suara → centang muncul |
+| 3–9 dtk | Daftar tersusun, lagu masuk | "Kok bisa rapi?" terjawab sebagian | item berpindah ke kelompoknya |
+| 9–16 dtk | Satu tugas ditandai selesai, kalender terisi, volume turun | "Terus dipakai buat apa?" terjawab | centang besar + kalender terisi |
+| 16–25 dtk | Ringkasan minggu ditahan sebagai bukti | "Hasilnya?" terjawab, rantai tutup | layar ringkasan ditahan, bukan lewat |
+
+Yang berubah bukan kecepatan cut-nya — cut-nya justru hilang — melainkan
+rantai pertanyaannya bergerak dan tiap beat terbaca tanpa suara. Rentang
+waktu contoh buatan untuk menunjukkan bentuk beat map, bukan resep durasi.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Hook terbaca muted | Tunjukkan detik-detik pertama tanpa suara ke orang yang belum tahu, tanyakan "ini apa, kenapa menarik" | Terjawab dalam hitungan detik pertama (uji awal ±2 detik, meniru pengamatan contoh sumber, bukan gerbang) | Hook dirancang ulang sebagai beat pertama, bukan ditambah teks |
+| Beat vs cut | Hitung beat yang berubah dan jumlah cut; tandai rentang tanpa perubahan beat | Setiap rentang punya beat; cut tanpa beat baru punya alasan tertulis | Potong rentang mati atau tambah beat; jangan tambah cut/zoom/whoosh |
+| Jarak antar-beat | Catat timestamp tiap beat di beat map hasil edit | Tidak ada rentang panjang tanpa beat baru di tengah video | Tambah informasi/bukti/keputusan, atau pendekkan rentangnya |
+| Teks layar | Hitung kata teks yang harus dibaca per beat | Label pendek pendukung gambar, bukan penjelasan | Ganti dengan gambar yang berubah |
+| Janji hook terbayar | Tunjuk beat pembayar janji hook | Ketemu satu beat spesifik | Tulis ulang hook atau tambah beat pembayaran |
+| Hold bukti | Durasi shot bukti ditahan sebelum video bergerak | Cukup untuk dibaca penonton muted sekali jalan | Tahan lebih lama; bukti sekilas sama dengan tidak ada |
+
+### Decision tree
+
+```text
+Penonton pergi / video terasa sibuk tapi kosong?
+├─ Beat map: ada rentang tanpa perubahan tahu/rasa?
+│  ├─ Ya → rentang itu dipotong atau diberi beat baru.
+│  │        Menambah cut di rentang mati dilarang.
+│  └─ Tidak → beat terbaca muted?
+│             ├─ Tidak → ganti teks penjelasan dengan gambar berubah;
+│             │          periksa format platform yang diputuskan di awal.
+│             └─ Ya → rantai pertanyaan bergerak?
+│                      ├─ Tidak → beat menjawab pertanyaan yang tidak
+│                      │   pernah dibuka / membuka yang tidak dibayar:
+│                      │   susun ulang urutan beat dan janji hook.
+│                      └─ Ya → periksa penanda audio dan hold bukti:
+│                               perubahan volume/hening menandai beat?
+│                               bukti ditahan cukup lama?
+Shot demo panjang terasa "kurang dinamis"?
+└─ Beat di dalamnya berubah?
+   ├─ Ya → pertahankan; beats, not cuts.
+   └─ Tidak → masalahnya beat mati, bukan kurang cut.
+```
+
+### Checklist
+
+- [ ] Beat map tertulis: pertanyaan dijawab, pertanyaan dibuka, perubahan,
+      bukti — per beat.
+- [ ] Hook diskrip, dilatih, dan janji + beat pembayarnya tertulis sebelum
+      produksi.
+- [ ] Versi shot kontinu dipertimbangkan dulu; tiap cut punya alasan beat.
+- [ ] Tiap beat terbaca muted; teks layar hanya label pendek.
+- [ ] Format platform diputuskan sebelum syuting.
+- [ ] Perubahan audio dirancang sebagai penanda beat di beat map.
+- [ ] Bukti hasil ditahan; rantai pertanyaan ditutup di akhir, bukan
+      mengambang.
+- [ ] Tidak ada strategi launch/conversion atau format spesifik sumber yang
+      disalin sebagai aturan editing.
+
+### Anti-pattern operasional
+
+- Beat map yang isinya daftar fitur: fitur bukan perubahan tahu/rasa
+  penonton, dan daftar fitur tidak membuka pertanyaan.
+- Menghitung cut per menit sebagai bukti dinamis, lalu menambah cut di
+  rentang yang beat-nya mati.
+- Hook dilatih sampai lancar tetapi janjinya tidak pernah dibayar —
+  kelancaran bukan pembayaran.
+- Menurunkan volume musik di titik acak sebagai "variasi" tanpa beat yang
+  ditandai; perubahan audio juga harus bertujuan.
+- Menguji muted pada diri sendiri yang sudah tahu isinya; uji ini butuh
+  mata yang belum tahu, atau minimal jeda dan tontonan seolah scroll.
+
+### Latihan
+
+1. **Demo tanpa cut.** Buat demo 20–30 detik satu shot kontinu dengan
+   minimal tiga beat yang berubah di dalamnya, termasuk satu perubahan
+   audio. Lulus bila penonton muted bisa menyebut urutan perubahannya.
+2. **Uji muted tiga orang.** Tunjukkan hook tanpa suara ke tiga orang yang
+   belum tahu produknya; catat jawaban "ini apa" masing-masing dan berapa
+   detik sampai mereka menjawab. Perbaiki hook dari jawaban yang salah,
+   bukan dari selera.
+3. **Potong rentang mati.** Ambil edit lama, tandai timestamp tiap beat.
+   Rentang terpanjang tanpa beat baru dipotong atau diberi beat; bandingkan
+   rasa videonya sebelum menambah efek apa pun.
+
 ## Sumber
 
 - Tutorial 05: "This Is How You Should Actually Make Launch Videos" —

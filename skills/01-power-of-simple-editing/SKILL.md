@@ -193,6 +193,130 @@ produk beres; warna pop cukup dari produk itu sendiri.
 6. **Hook test** — sequence pembuka harus menyampaikan aksi utama tanpa
    penjelasan tambahan. Bila masih butuh intro, sequence-nya belum jadi hook.
 
+## Pendalaman operasional [sintesis/opini editor]
+
+Bagian ini prosedur kerja penulis skill untuk menjalankan prinsip sumber di
+atas. Angka-angkanya **angka uji awal [opini editor]**, bukan dari tutorial
+dan bukan gerbang lulus; kalibrasi pada footage dan penonton sendiri, lalu
+catat hasil kalibrasinya di decision log.
+
+### Langkah kerja terukur
+
+1. **Beat sheet sequence.** Buat tabel satu baris per fase dengan kolom:
+   fase | gerak masuk (arah/posisi) | gerak keluar | bunyi fase | beat musik
+   tujuan. Baris yang kolom gerak keluarnya tidak menyambung gerak masuk
+   baris berikutnya ditandai sebelum syuting, bukan diperbaiki di timeline.
+2. **Hitung durasi dari BPM.** Durasi satu beat = 60 ÷ BPM detik. Pilih
+   jumlah beat per fase (mis. 2 beat/fase), sehingga target durasi klip =
+   beat per fase × 60 ÷ BPM. Contoh hitung: 120 BPM, 2 beat/fase → ±1,0
+   detik/klip; 90 BPM, 2 beat/fase → ±1,33 detik/klip. Ini cara
+   menerjemahkan "durasi mirip" menjadi angka sebelum merekam **[opini
+   editor: rumus operasionalnya; prinsip durasi mirip dan musik-dulu dari
+   sumber]**.
+3. **Peta dip.** Tandai di timeline kosong: dip (energi turun) = kandidat
+   batas scene/chapter; aksen naik = kandidat fase penting mendarat.
+   Letakkan beat sheet di atas peta ini; fase yang tidak punya tempat di
+   peta adalah fase yang dipertanyakan keberadaannya.
+4. **Rekam dengan handle gerak.** Rekam tiap fase mulai sebelum gerakan
+   utama dan berhenti sesudahnya, agar titik cut bisa dipilih di tengah
+   gerakan. Rekam wild sound tiap fase terpisah 3–5 detik **[opini editor]**.
+5. **Assembly dua lintasan.** Lintasan 1: gambar saja, tanpa SFX/musik —
+   jahitan gerak harus terbaca. Lintasan 2: masukkan musik pada dip yang
+   ditandai, lalu SFX satu bunyi utama per fase. Urutan ini mencegah SFX
+   menutupi jahitan gambar yang sebenarnya patah.
+6. **Simplify pass terhitung.** Untuk tiap klip/efek/layer, tulis jawaban
+   "apa yang rusak bila dihapus" dalam satu frasa. Jawaban kosong = hapus,
+   bukan "mungkin berguna".
+
+### Contoh sebelum–sesudah [contoh buatan]
+
+Sequence membuka kedai, versi sebelum: lima klip durasi liar (3,8 / 0,6 /
+2,4 / 5,1 / 1,2 detik), musik dipilih belakangan dan dipotong di tengah
+frasa, tanpa SFX, LUT dipasang di awal. Hasilnya terasa slideshow walau
+isinya sama.
+
+Versi sesudah (musik 120 BPM dipilih dulu, target 2 beat ≈ 1,0 detik/fase):
+
+| Waktu | Fase | Jahitan gerak | Bunyi |
+|---|---|---|---|
+| 0,0–1,0 | Tangan menyalakan lampu | tangan bergerak turun | klik saklar |
+| 1,0–2,0 | Biji kopi dituang | tuangan turun menyambung gerakan tangan | biji jatuh |
+| 2,0–3,0 | Mesin menyala | uap naik, arah berbalik disengaja sebagai aksen | desis uap |
+| 3,0–4,0 | Cangkir diletakkan | cangkir turun mendarat di aksen musik | denting keramik |
+| 4,0–5,2 | Papan "buka" dibalik | cut tepat di dip musik, fase ditahan sedikit lebih lama sebagai penutup | papan berayun |
+
+Yang berubah bukan jumlah klipnya, melainkan: durasi seragam membangun
+ritme, satu pengecualian durasi di akhir terbaca penekanan, dan tiap fase
+punya bunyinya.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Sebaran durasi klip | (maks − min) ÷ median durasi fase | ≤ 0,5 di luar fase penekanan yang disengaja | Samakan durasi atau akui fase itu penekanan; jangan biarkan liar tanpa alasan |
+| Cut di tengah gerakan | Hitung cut sequence yang jatuh saat subjek masih bergerak | Mayoritas cut; cut sesudah gerakan berhenti harus punya alasan beat | Geser titik cut masuk ke gerakan, atau rekam ulang dengan handle |
+| SFX utama per fase | Hitung bunyi menonjol per fase | 1 bunyi utama/fase; sisanya ambience | Turunkan/hapus SFX kecil sampai penekanan kembali |
+| Batas chapter di dip | Cek tiap pergantian scene terhadap peta dip | Pergantian besar jatuh di dip atau aksen yang ditandai | Geser batas chapter atau ganti lagu; jangan potong frasa paksa |
+| Hook terbaca | Tonton sequence pembuka tanpa suara, tanyakan "video ini tentang apa" ke orang yang belum tahu | Terjawab dari sequence saja | Fase belum punya sebab-akibat; tulis ulang beat sheet |
+
+### Decision tree
+
+```text
+Sequence terasa acak/kosong?
+├─ Tonton tanpa suara: aksi terbaca satu gerakan utuh?
+│  ├─ Tidak → durasi antar-fase liar? → samakan ke target BPM.
+│  │        → arah gerak/posisi tidak menyambung? → perbaiki urutan,
+│  │          titik cut di tengah gerakan, atau rekam ulang fase itu.
+│  └─ Ya → dengarkan tanpa gambar: beat fase terdengar?
+│           ├─ Tidak → SFX fase hilang/terlalu rata → satu bunyi utama
+│           │          per fase, ambience di sisanya.
+│           └─ Ya → pergantian scene kasar?
+│                    ├─ Ya → cut belum di dip musik → geser batas/ganti lagu.
+│                    └─ Tidak → masalahnya bukan sequence: periksa chapter
+│                               dan janji hook, bukan tambah efek.
+Gambar terasa belum "sinematik"?
+└─ Matikan grade: gambar runtuh?
+   ├─ Ya → cahaya/kontras belum beres; grade dilarang menambal.
+   └─ Tidak → grade cukup sebagai flavor tipis; berhenti di situ.
+```
+
+### Checklist
+
+- [ ] Satu kalimat aksi utama tertulis; fase punya sebab-akibat.
+- [ ] Musik dipilih sebelum syuting/assembly final; BPM dan dip ditandai.
+- [ ] Target durasi per fase dihitung dari BPM, bukan ditebak di timeline.
+- [ ] Beat sheet: gerak keluar tiap fase menyambung gerak masuk fase berikut.
+- [ ] Wild sound tiap fase terekam.
+- [ ] Assembly lintasan gambar saja lulus mute test sebelum SFX masuk.
+- [ ] Satu bunyi utama per fase; tidak semua gerakan kecil berbunyi.
+- [ ] Cahaya → kontras → grade, berurutan; grade-off test lulus.
+- [ ] Simplify pass: tiap klip/efek/layer punya jawaban what-breaks.
+
+### Anti-pattern operasional
+
+- Menyamakan durasi dengan speed-ramp ekstrem sampai gerak terlihat tidak
+  wajar — keseragaman dicapai dari perencanaan fase, bukan memelintir klip.
+- Memotong klip tepat di akhir gerakan berhenti karena "rapi di waveform",
+  lalu heran jahitannya terasa lompat.
+- Mengisi semua fase dengan SFX sama keras: penekanan hilang, sequence
+  terasa berisik tapi tetap kosong.
+- Menandai dip musik setelah assembly jadi, lalu memaksa cut pindah tanpa
+  memeriksa jahitan geraknya lagi.
+- Menghitung target BPM lalu memperlakukannya sebagai hukum: fase
+  penekanan yang sengaja lebih panjang bukan pelanggaran.
+
+### Latihan
+
+1. **Lima klip satu ritme.** Rekam satu aksi harian dalam 5 fase, musik
+   dipilih dulu, target durasi dari BPM. Lulus bila mute test terbaca satu
+   aksi dan sebaran durasi memenuhi angka uji di atas.
+2. **A/B SFX.** Ekspor sequence yang sama dengan dan tanpa layer SFX.
+   Tunjukkan bergantian ke satu penonton; catat versi mana yang terasa
+   "punya bobot" dan fase mana yang bunyinya justru mengganggu.
+3. **Musik dulu vs belakangan.** Edit materi yang sama dua kali: sekali
+   musik dipilih sebelum assembly, sekali sesudah. Catat berapa kali frasa
+   musik terpaksa dipotong paksa di versi kedua.
+
 ## Sumber
 
 - Tutorial 01: "The Power of SIMPLE Editing" — Andrew.

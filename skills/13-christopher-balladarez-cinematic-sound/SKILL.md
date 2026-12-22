@@ -204,3 +204,125 @@ Teori adalah alat diagnosis saat emosi gagal, bukan hakim di atas emosi.
   pad dan riser dikelola per keluarga.
 - Skill **16 (Sauvage)** sama-sama belum terverifikasi dari videonya; jangan
   saling menguatkan dua sumber lemah menjadi seolah-olah aturan kuat.
+
+## Pendalaman operasional [hati-hati] [sintesis]
+
+Bagian ini pengembangan operasional kami dari prinsip ringkasan pihak
+ketiga di atas — **bukan isi tutorial, bukan kutipan Balladarez**. Status
+sumber tidak berubah karena bagian ini ditambah: tetap
+`ringkasan_pihak_ketiga`, judul kandidat dan momen 4:46 tetap belum
+terverifikasi. Angka di bawah titik awal uji, bukan angka dari sumber.
+
+### Langkah kerja per bagian video
+
+1. **Petakan keadaan emosi per bagian** dalam satu kata (wonder, suspense,
+   duka, lega). Satu bagian = satu keadaan dominan; bila dua keadaan
+   berebut, bagian itu mungkin harus dipecah.
+2. **Tentukan key bagian itu sebelum memilih bunyi tonal apa pun.**
+   Sumber key: metadata lagu, deteksi key di software, atau dengarkan
+   nada dasar lagu/pad dan cocokkan dengan nada referensi. Bila tidak
+   yakin, catat "key tidak diketahui" — itu keputusan yang sah dan
+   mengarahkan pilihan ke bunyi non-tonal.
+3. **Isi tabel key** (format di bawah) untuk semua bagian sebelum editing
+   bunyi dimulai. Tabel kosong = konsistensi mengandalkan ingatan.
+4. **Pasang pad fondasi** sesuai keadaan emosi, fade masuk/keluar panjang,
+   level di bawah VO. Satu pad per keadaan; ganti pad hanya saat keadaan
+   berganti.
+5. **Saring SFX tonal** (riser, impact berdering, swell) terhadap key
+   bagian: cocok → pakai; meleset sedikit → pitch-shift wajar lalu dengar
+   ulang; meleset jauh/tidak diketahui → ganti non-tonal.
+6. **Olah lagu mengikuti beat video**: tandai build/drop lagu, geser agar
+   build lagu duduk di build cerita; jembatani sambungan dengan pad/
+   ambience se-key. Cek lisensi sebelum memotong/menyusun ulang.
+7. **QC gabungan, bukan solo**: fals test + pad mute test + dialog clarity
+   test (bagian QC wajib), lalu uji emosi terakhir — rasa benar mengalahkan
+   teori rapi.
+
+Format tabel key:
+
+```text
+Bagian | Emosi    | Lagu (potongan) | Key   | Pad     | Riser/impact tonal yang diizinkan
+Pembuka| wonder   | lagu A 0:32-1:10| D min | pad D   | riser D→impact non-tonal
+Build  | suspense | lagu A 1:10-... | D min | pad D   | tonal riser menuju D
+Reveal | lega     | lagu B ...      | F maj | pad F   | — (jembatan hening 1 dtk)
+```
+
+### Angka uji (titik awal [sintesis])
+
+| Parameter | Titik awal uji | Catatan |
+|---|---|---|
+| Pitch-shift SFX tonal agar se-key | ≤2–3 semitone | Lebih dari itu karakter bunyi berubah; ganti bunyi lebih bersih |
+| Pad di bawah VO | ±12–18 dB di bawah puncak VO | Fondasi terasa, kata tetap primer (hierarki skill 14) |
+| Fade pad masuk/keluar | 1–3 dtk | Fade <0,5 dtk terbaca sebagai kesalahan, bukan keputusan |
+| Jembatan antar lagu beda key | 0,5–2 dtk hening/ambience/pad transisi | Tanpa jembatan, tabrakan key terdengar seperti salah edit |
+| Tonal riser besar | ±1 per bagian | Sama alasannya dengan anggaran impact skill 12 |
+| Potongan lagu yang dipakai | Boleh <25% lagu utuh | Lagu dilisensi tidak wajib terdengar utuh; yang wajib beat video |
+
+### Contoh sebelum–sesudah
+
+Scene: lanskap luas, kamera naik perlahan, reveal puncak, VO satu kalimat
+di tengah. (Contoh sintesis kami, bukan contoh dari video sumber.)
+
+| Aspek | Sebelum | Sesudah |
+|---|---|---|
+| Pad | Dua pad beda karakter ditumpuk, lumpur harmoni | Satu pad se-key lagu, fade 2 dtk |
+| Riser | Tonal riser dari pack, beda key dari lagu — fals terasa "miring" | Riser di-pitch-shift 2 semitone ke key lagu, atau diganti noise riser non-tonal |
+| Lagu | Dipakai utuh; drop lagu jatuh di tengah kalimat VO | Lagu dipotong: build lagu digeser ke reveal, di bawah VO ditipiskan |
+| Impact reveal | Impact tonal beda key, bertabrakan dengan pad | Impact non-tonal kering + pad membuka; tidak bisa fals |
+| Hasil dengar | Tiap bunyi bagus saat solo, gabungannya gelisah | Satu sistem harmoni; emosi wonder terbaca |
+
+Contoh kedua, pergantian lagu: sebelum — lagu A (D minor) langsung cut ke
+lagu B (F# mayor) di tengah scene, penonton merasa "salah"; sesudah —
+hening 1 detik + ambience scene menjembatani, lagu B masuk sebagai
+keadaan emosi baru yang disengaja.
+
+### Decision tree bunyi tonal
+
+```text
+Bunyi ini tonal (punya nada jelas)?
+├─ Tidak (noise, rumble, impact kering) ──► aman dari fals; nilai fungsi+level saja
+└─ Ya ──► Key bagian ini diketahui?
+    ├─ Tidak ──► pakai versi non-tonal, atau tentukan key dulu
+    └─ Ya ──► Nada bunyi cocok dengan key?
+        ├─ Cocok ──► pakai; QC gabungan tetap wajib
+        ├─ Meleset ≤2–3 semitone ──► pitch-shift, dengar ulang gabungan
+        └─ Meleset jauh ──► ganti bunyi / turunkan jadi non-tonal
+```
+
+### Checklist pra-render [hati-hati]
+
+- [ ] Tabel key terisi untuk semua bagian, termasuk "tidak diketahui".
+- [ ] Satu pad per keadaan emosi; tidak ada dua pad bertabrakan.
+- [ ] Pad fade panjang, di bawah VO, kata tetap jelas.
+- [ ] Tiap riser/impact tonal cocok key, ter-shift wajar, atau non-tonal.
+- [ ] Struktur emosi mengikuti beat cerita, bukan struktur lagu utuh.
+- [ ] Sambungan potongan lagu dan pergantian key terjembatani.
+- [ ] Lisensi lagu mengizinkan pemotongan/penyusunan ulang yang dilakukan.
+- [ ] Fals test gabungan lolos; uji emosi terakhir lolos.
+- [ ] Tidak ada kalimat di catatan/deskripsi yang mengatribusikan teknik
+      ini ke Balladarez sebagai kutipan.
+
+### Anti-pattern tambahan (gejala → sebab → perbaikan)
+
+| Gejala | Sebab | Perbaikan |
+|---|---|---|
+| "Ada yang miring" tapi tak bisa ditunjuk | Satu bunyi tonal beda key | Solo bergantian di atas pad+lagu; ganti/shift/non-tonalkan yang fals |
+| Scene diam terasa mahal tapi kosong | Pad menambal beat yang tidak ada | Perbaiki beat; pad bukan pengganti peristiwa |
+| Narasi terasa mengikuti lagu | Lagu dipakai at face value | Potong/susun ulang lagu mengikuti beat; cek lisensi |
+| Pad muncul seperti kesalahan audio | Fade terlalu pendek / level terlalu tinggi | Fade 1–3 dtk, turunkan di bawah VO |
+| Teori rapi, rasa salah | Key dikejar, emosi diabaikan | Urutan uji: emosi → harmoni → teori |
+| Mengutip skill ini sebagai ajaran kreator | Status sumber dilupakan | Kutip sebagai prinsip hati-hati dari ringkasan pihak ketiga |
+
+### Latihan [hati-hati]
+
+1. **Fals hunt.** Ambil satu bagian jadi. Putar pad+lagu, lalu nyalakan
+   SFX tonal satu per satu. Catat bunyi mana yang terasa miring dan
+   perbaikannya (shift berapa semitone / ganti non-tonal). Lolos bila
+   gabungan bersih tanpa ada bunyi yang "bagus sendirian saja".
+2. **Pad A/B.** Render 30 detik scene diam dua versi: dengan dan tanpa
+   pad. Dengarkan tanpa melihat label. Bila tidak bisa dibedakan emosinya,
+   pad itu dekorasi — hapus atau ganti karakter.
+3. **Potong lagu.** Ambil lagu 60 detik, susun ulang menjadi 30 detik yang
+   build-nya duduk di beat cerita pilihanmu, sambungan terjembatani pad
+   se-key. Lolos bila sambungan tidak terdengar oleh pendengar yang tidak
+   tahu letaknya.

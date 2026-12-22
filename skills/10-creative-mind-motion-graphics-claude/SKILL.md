@@ -151,6 +151,163 @@ Tetapkan juga **jangkar**: elemen yang tetap di posisi sama antar-scene
   tidak terbaca) padahal bisa dirender sebagai teks asli.
 - Mengutip angka hype judul sebagai bukti kualitas workflow.
 
+## Operasional: brief, token, dan angka uji [opini editor]
+
+Semua angka dan templat di bagian ini **[opini editor]** untuk
+mengoperasikan premis hibrida di atas — bukan prompt, kode, atau
+pengaturan dari video Creative Mind (status sumber di atas tidak berubah),
+dan bukan janji hasil. Angka adalah titik mulai uji yang dicatat dan
+dikalibrasi per proyek.
+
+### Templat brief satu scene (diberikan ke AI/kode atau ke diri sendiri)
+
+```text
+Scene: [nama/nomor]
+Beat satu kalimat: penonton melihat [X] dulu, lalu [Y] berubah,
+  keadaan akhir yang harus sempat dibaca: [Z].
+Jangkar tetap: [elemen yang tidak berpindah posisi antar-scene].
+Token: palet [latar/teks/aksen], font [nama, ukuran judul/isi/label],
+  margin [%], posisi elemen berulang [judul/label/logo di mana].
+Aset kustom wajib akurat: [logo/data/diagram — sumbernya apa].
+Yang bergerak: [daftar; tiap gerakan melayani beat apa].
+Yang TIDAK bergerak: [daftar — sama pentingnya].
+Durasi scene & settle akhir: [detik; hold akhir berapa lama].
+Kriteria lulus: freeze-frame terbaca, teks terkecil terbaca di ponsel,
+  tidak ada aset karangan untuk hal akurat.
+```
+
+Brief tanpa baris "yang tidak bergerak" hampir selalu menghasilkan slop:
+generator mengisi kekosongan instruksi dengan gerakan. Batasan adalah
+bagian dari desain, bukan kekurangan brief.
+
+### Langkah kerja terukur
+
+1. **Freeze dulu, gerak kemudian.** Buat keadaan akhir tiap scene sebagai
+   frame diam yang lulus hierarki (satu elemen terpenting, urutan baca
+   jelas). Animasi adalah perjalanan menuju frame yang sudah benar itu.
+2. **Token sheet satu halaman** sebelum scene pertama: palet, tipografi,
+   margin, posisi elemen berulang, durasi/easing baku komponen. Semua
+   scene dan semua prompt mengacu ke sheet yang sama; perubahan token
+   mengubah sheet-nya dulu, bukan scene satu-satu.
+3. **Komponen, bukan generate ulang.** Pola masuk teks, sorot angka, pindah
+   scene yang lulus dijadikan komponen berparameter (teks/angka berganti,
+   geraknya sama). Generate ulang pola yang sama menghasilkan variasi acak
+   yang terbaca sebagai banyak tangan.
+4. **Iterasi satu variabel.** Tiap revisi mengubah timing ATAU easing ATAU
+   posisi, lalu dibandingkan berdampingan dengan versi lulus sebelumnya.
+   Mengubah tiga hal sekaligus membuat perbaikan tidak bisa diatribusikan.
+5. **Catat versi lulus** per komponen (nama + parameter). "Yang kemarin
+   bagus" tanpa catatan akan digenerate ulang dengan hasil berbeda.
+
+### Angka uji [opini editor — titik mulai]
+
+| Yang diukur | Titik mulai | Tanda bahaya |
+|---|---|---|
+| Elemen paling penting per frame | tepat 1 | 2+ berebut = hierarki belum diputuskan |
+| Warna palet aktif | 3–5 (latar, teks, aksen, +maks 2 pendukung) | aksen dipakai di mana-mana = tidak ada aksen |
+| Margin aman tepi frame | 5–8% lebar/tinggi frame | teks menempel tepi, terpotong di layar lain |
+| Teks terkecil @1080p | ±28–32 px titik mulai, diuji di lebar ponsel ±360 px | harus zoom untuk membaca = gagal small-screen |
+| Kontras teks vs latar | ≥4,5:1 (standar keterbacaan umum, bukan dari sumber) | teks di atas gambar ramai tanpa alas/peneduh |
+| Durasi gerak masuk elemen | 0,3–0,6 dtk | >1 dtk untuk label sederhana terasa lamban |
+| Stagger antar-elemen sekelompok | 0,05–0,12 dtk | semua masuk bersamaan = tidak ada urutan baca |
+| Settle/hold keadaan akhir | label 1 kata ±0,6–1 dtk; kalimat/diagram ±1,5–2,5 dtk | penonton harus menonton ulang untuk membaca |
+| Gerakan besar bersamaan | 1 | 2+ gerakan besar = mata tidak tahu mendarat di mana |
+| Scene yang memakai komponen baku | mayoritas; pola berulang tidak digenerate ulang | tiap scene gaya geraknya beda sendiri |
+
+Angka baca di atas sengaja longgar: yang diuji adalah *sempat dibaca
+penonton pertama kali pada kecepatan normal*, bukan kecepatan membaca
+editor yang sudah hafal isinya. Uji dengan orang yang belum pernah melihat
+scene-nya bila memungkinkan; editor adalah penguji baca terburuk untuk
+karyanya sendiri.
+
+### Contoh sebelum–sesudah [contoh buatan, bukan dari video]
+
+**Contoh 1 — Explainer data, grafik batang.**
+
+- *Sebelum:* prompt "buat animasi grafik keren" menghasilkan 6 batang naik
+  bersamaan dengan warna berbeda-beda, angka berputar, judul meluncur dari
+  kiri, latar partikel bergerak. Freeze-frame di tengah: tidak jelas
+  batang mana yang penting, angka belum bisa dibaca, palet 9 warna.
+- *Sesudah:* token palet 3 warna (latar, teks, aksen hanya untuk batang
+  yang sedang dibicarakan); batang naik satu per satu mengikuti urutan
+  narasi (stagger 0,08 dtk, masuk 0,4 dtk); angka akhir muncul lalu hold
+  1,2 dtk; judul diam di posisi jangkar yang sama dengan scene lain.
+  Freeze-frame kapan pun terbaca: yang beraksen adalah yang dibicarakan.
+- Yang diperbaiki bukan jumlah gerakan (sebelumnya lebih banyak), melainkan
+  hierarki dan urutan.
+
+**Contoh 2 — Judul bab berulang 6×.**
+
+- *Sebelum:* tiap judul bab digenerate terpisah; posisi bergeser 20–60 px
+  antar-bab, easing beda-beda, satu bab font-nya mirip tapi bukan yang
+  sama. Penonton merasakan "kok beda" tanpa tahu sebabnya.
+- *Sesudah:* satu komponen judul berparameter (nomor + teks bab), posisi
+  dan easing terkunci di token sheet, dipakai 6×. Konsistensi komponen
+  menjadi identitas; satu-satunya yang berubah adalah isinya.
+- Pelajaran: pengulangan persis adalah fitur, bukan kemalasan — sama
+  seperti grammar transisi di skill 09.
+
+### Decision tree [opini editor]
+
+```text
+Elemen ini perlu bergerak?
+├─ Informasinya tidak berubah dan emosinya tidak berubah
+│  → diam. Gerakan dekorasi dihapus atau dijadikan jangkar tetap.
+├─ Berubah → perubahan itu beat scene ini?
+│  ├─ Bukan beat utama → gerak kecil pendukung atau diam;
+│  │  jangan rebut hierarki dari gerakan utama.
+│  └─ Beat utama → satu gerakan besar, settle cukup untuk dibaca.
+└─ Asetnya harus akurat (logo/wajah/data/teks penting)?
+   ├─ Ya → aset kustom manusia, teks dirender sebagai teks asli.
+   │  Generator tidak mengarangnya.
+   └─ Tidak → boleh kode/library, asal mengikuti token sheet.
+Pola ini akan berulang?
+├─ Ya → jadikan komponen berparameter sebelum scene kedua dibuat.
+└─ Tidak → kerjakan sekali, catat parameternya tetap.
+```
+
+### Checklist [opini editor]
+
+- [ ] Brief per scene tertulis, termasuk "yang tidak bergerak".
+- [ ] Token sheet satu halaman ada dan dirujuk semua scene/prompt.
+- [ ] Keadaan akhir tiap scene lulus freeze-frame sebelum dianimasikan.
+- [ ] Tepat 1 elemen terpenting per frame; aksen hanya untuk itu.
+- [ ] Teks terkecil terbaca di lebar ponsel; kontras ≥4,5:1 titik mulai.
+- [ ] Settle akhir cukup: label ±0,6–1 dtk, kalimat/diagram ±1,5–2,5 dtk.
+- [ ] Pola berulang jadi komponen, bukan generate ulang.
+- [ ] Iterasi satu variabel, dibandingkan dengan versi lulus sebelumnya.
+- [ ] Aset akurat bukan karangan generator; lisensi font/aset bersih.
+- [ ] Polish mata manusia sebelum render final; bunyi mengikuti massa/
+      kecepatan elemen, bukan di semua gerakan.
+
+### Anti-pattern operasional tambahan [opini editor]
+
+- Brief "buat yang keren/insane" tanpa beat, token, dan batasan — meniru
+  hype judul sumber sebagai metode kerja.
+- Menilai animasi dari scrubbing atau GIF berulang; yang dinilai penonton
+  adalah putaran pertama kecepatan normal.
+- Mengganti token di tengah proyek scene demi scene sampai tidak ada dua
+  scene yang sama gayanya.
+- Settle dikorbankan demi durasi total, lalu penonton disalahkan karena
+  "tidak memperhatikan".
+- Mengarang data/logo/teks penting dengan generator karena lebih cepat
+  daripada menyiapkan aset aslinya.
+
+### Latihan [opini editor]
+
+1. **Freeze-frame audit.** Ambil motion graphics apa pun (termasuk hasil
+   generate sendiri), pause di 3 titik acak. Tulis elemen terpenting dan
+   urutan baca tiap frame dalam 5 detik. Lulus bila ketiganya bisa
+   ditulis tanpa ragu; gagal di satu frame berarti hierarki scene itu
+   yang diperbaiki, bukan gerakannya ditambah.
+2. **Satu komponen, tiga isi.** Buat komponen judul/label satu kali, pakai
+   untuk tiga isi berbeda hanya dengan mengganti parameter. Lulus bila
+   ketiganya terasa satu sistem dan tidak ada posisi/easing yang bergeser.
+3. **Kurangi separuh.** Ambil scene hasil generate yang ramai, hapus
+   separuh gerakannya (yang tidak melayani beat), bandingkan berdampingan
+   bisu. Lulus bila versi ramping sama jelas atau lebih jelas — bukti
+   gerakan yang dihapus memang dekorasi.
+
 ## Yang wajib dicek live sebelum skill ini diperkuat
 
 - Isi momen 5:16 dan urutan workflow yang benar-benar ditunjukkan.

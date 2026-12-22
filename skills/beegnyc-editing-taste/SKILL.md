@@ -12,9 +12,14 @@ tunduk pada keputusan yang sama.
 
 Sumber dan status verifikasinya ada di `references/22-tutorial.md`. Dari 22
 sumber, 5 berstatus transkrip penuh (01, 02, 05, 12, 14) dan menjadi dasar
-aturan kuat. Sumber 03 (Q&A) dan 11 (probable) hanya pendukung. Sumber
-deskripsi/chapter/judul adalah prinsip hati-hati dan ditandai **[hati-hati]**
-di bawah. Sumber belum terbaca tidak menjadi aturan. Butir tanpa sumber
+aturan kuat. Sumber 03 (Q&A) dan 11 (probable) hanya pendukung, tidak
+menopang aturan sendirian. Sumber deskripsi/chapter/judul adalah prinsip
+hati-hati dan ditandai **[hati-hati]** di bawah. Status 08, 17, 18, 20–22
+tercatat dari cek live Chrome PC 2026-12-22 dan tidak terverifikasi ulang
+pada sesi sintesis — rincian operasionalnya [sintesis], prinsip hati-hati.
+Sumber 19 artikel terbaca penuh via cermin publik ber-ID sama, belum
+dicocokkan ke X asli. Kedalaman skill per tutorial bukan kedalaman
+sumbernya. Sumber belum terbaca tidak menjadi aturan. Butir tanpa sumber
 tutorial ditandai **[opini editor]**.
 
 ## Cara pakai dan presedensi
@@ -29,8 +34,8 @@ sekaligus.
 | `transkrip_penuh` | 01, 02, 05, 12, 14 | Aturan kuat |
 | Pendukung (`transkrip_penuh_QA`, `transkrip_breakdown_probable`) | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
 | Deskripsi/chapter/judul/ringkasan | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
-| Artikel terbaca penuh (wawancara) | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
-| Cek live Chrome PC | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat |
+| Artikel terbaca penuh via cermin ber-ID sama, belum dicocokkan ke X asli (wawancara) | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
+| Cek live Chrome PC tercatat 2026-12-22, tidak terverifikasi ulang pada sesi sintesis | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat, bukan kutipan isi sumber |
 | Belum terbaca | 09, 16 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
 
 `transkrip_penuh_QA` berarti transkrip penuh ada tetapi videonya Q&A, bukan

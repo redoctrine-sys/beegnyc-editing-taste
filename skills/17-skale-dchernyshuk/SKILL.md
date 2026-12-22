@@ -1,6 +1,6 @@
 ---
 name: 17-skale-dchernyshuk
-description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, name, pain, demo, proof, CTA, payoff.
+description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, name, pain, demo, proof, CTA, payoff. Pakai saat menulis script launch/demo pendek yang harus menahan penonton dari detik pertama sampai CTA.
 ---
 
 # 17 — Skale: Hook Curve Launch Script
@@ -8,9 +8,14 @@ description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, 
 ## Sumber dan status
 - https://x.com/dchernyshuk/status/2132843830336700657
 - Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Struktur terverifikasi: Hook Curve — drop → reveal → name → pain →
-  demo → proof → CTA → payoff. Penjelasan tiap tahap [sintesis] dari
-  nama tahapnya; jangan kutip sebagai kata persis penulis.
+- Cek ulang 2026-12-22 (sesi ini): fetch teks x.com terblokir kebijakan,
+  jadi isi post **tidak terverifikasi ulang** di sesi ini. Status di atas
+  bertumpu pada cek Chrome PC yang tercatat di repo, bukan cek baru.
+- Struktur yang tercatat dari cek itu: Hook Curve — drop → reveal → name →
+  pain → demo → proof → CTA → payoff. Penjelasan tiap tahap, langkah,
+  angka, dan contoh di bawah [sintesis]/[usulan uji] dari nama tahapnya;
+  jangan kutip sebagai kata persis penulis, dan jangan sebut angka di
+  skill ini sebagai angka sumber.
 
 ## Hook Curve [sintesis]
 Kurva hook menahan penonton dengan urutan janji yang dibayar bertahap:
@@ -31,15 +36,99 @@ Kurva hook menahan penonton dengan urutan janji yang dibayar bertahap:
    atau hasil akhir yang lebih besar dari janji pembuka. Video berakhir
    di payoff, bukan sesudahnya.
 
-## Aturan pakai [sintesis]
-- Tulis delapan tahap sebagai delapan beat sebelum syuting/edit. Beat
-  kosong = script belum jadi.
-- Tiap tahap satu pekerjaan. Pain yang ikut demo, CTA yang ikut proof,
-  mengaburkan kurva.
-- Urutan tidak ditukar tanpa alasan: name sebelum pain boleh hanya bila
-  namanya sendiri adalah hook.
-- Durasi mengikuti kurva: drop/reveal cepat, demo paling panjang, payoff
-  ditahan sesaat lalu selesai.
+## Kapan pakai / jangan pakai [sintesis]
+- Pakai: launch produk/fitur, demo pendek, video yang ujungnya satu
+  tindakan (daftar, unduh, coba, beli).
+- Pakai sebagian: tutorial — drop/reveal/pain/demo/proof berlaku, CTA
+  diganti langkah berikut, payoff diganti hasil akhir yang dijanjikan.
+- Jangan pakai utuh: narasi/dokumenter yang kontraknya perendaman;
+  memaksa CTA + payoff launch ke sana merusak rasa. Ambil hanya
+  drop→reveal sebagai pembuka.
+- Jangan pakai bila proof belum ada. Kurva tanpa proof adalah janji;
+  lebih jujur potong CTA dan akhiri di demo, atau tunda launch.
+
+## Langkah kerja [sintesis]
+1. **Tulis payoff dulu, satu kalimat.** Hasil akhir apa yang membuat
+   penonton merasa dibayar? Bila payoff tidak bisa ditulis, drop belum
+   bisa dipilih — drop adalah janji yang payoff bayar.
+2. **Pilih drop dari payoff.** Ambil momen paling aneh/kuat dari hasil
+   akhir, tampilkan tanpa konteks. Uji: orang asing berhenti scroll dan
+   bertanya "itu apa?" — bukan "ini iklan apa?".
+3. **Tulis reveal sebagai jawaban drop**, maksimal satu kalimat/shot:
+   apa yang sebenarnya terjadi. Reveal yang membuka topik baru = drop
+   salah pilih.
+4. **Taruh name tepat sesudah reveal**, sekali, diucapkan + terlihat.
+   Catat detiknya; name yang muncul sebelum penonton peduli dipindah.
+5. **Tulis pain sebagai satu shot spesifik** yang dikenali target dalam
+   sekali lihat (layar error, antrean, file berantakan), bukan keluhan
+   umum. Pain harus yang demo benar-benar bayar, bukan pain terbesar
+   yang produk tidak selesaikan.
+6. **Susun demo sebagai satu gerakan sebab→akibat** mengatasi pain itu.
+   Fitur yang tidak membayar pain ini dibuang dari video ini, disimpan
+   untuk video lain.
+7. **Pilih proof terkuat yang jujur**: angka terukur, reaksi nyata,
+   sebelum/sesudah satu frame. Proof lemah yang dibesar-besarkan lebih
+   buruk daripada proof kecil yang nyata.
+8. **Tulis CTA satu tindakan** + payoff penutup yang menggemakan drop.
+   Baca delapan beat berurutan keras-keras; beat yang tidak menambah
+   pertanyaan atau jawaban dipotong.
+
+## Anggaran durasi contoh [usulan uji — bukan dari sumber, bukan gerbang]
+Untuk video ±30 detik, titik awal uji (geser sesuai hasil tonton, bukan
+dipertahankan sebagai aturan):
+
+| Tahap | Detik contoh | Pekerjaan |
+|---|---|---|
+| Drop | 0–3 | Momen aneh/kuat, tanpa konteks |
+| Reveal | 3–6 | Jawaban: ini apa |
+| Name | 6–8 | Nama sekali, jelas |
+| Pain | 8–12 | Satu shot masalah spesifik |
+| Demo | 12–22 | Satu gerakan membayar pain |
+| Proof | 22–26 | Hasil/angka/reaksi ditahan |
+| CTA | 26–28 | Satu tindakan |
+| Payoff | 28–30 | Gema drop, selesai |
+
+Angka uji lain [usulan]: drop terbaca bisu dalam ±3 detik pertama;
+name disebut 1× (bukan diulang tiap beat); 1 pain, 1 demo, 1 CTA;
+proof ditahan cukup lama untuk dibaca sekali tanpa pause. Semua angka
+ini hipotesis awal untuk diuji pada penonton nyata, bukan temuan sumber.
+
+## Decision tree [sintesis]
+```
+Penonton berhenti di drop?
+├─ Tidak → drop kurang aneh/kuat atau keburu konteks. Ganti momen,
+│          jangan tambah teks penjelasan.
+└─ Ya → Reveal menjawab pertanyaan drop?
+        ├─ Tidak → reveal membuka topik baru. Tulis ulang reveal
+        │          atau ganti drop agar sepasang.
+        └─ Ya → Pain dikenali target dalam 1 shot?
+                ├─ Tidak → pain terlalu umum. Ganti shot spesifik;
+                │          jangan perpanjang penjelasan pain.
+                └─ Ya → Demo terlihat membayar pain itu?
+                        ├─ Tidak → demo daftar fitur. Potong fitur
+                        │          yang tidak menyentuh pain.
+                        └─ Ya → Proof bisa ditunjuk?
+                                ├─ Tidak → jangan karang. Kecilkan
+                                │   klaim / tunda CTA.
+                                └─ Ya → CTA satu + payoff ≥ drop?
+                                        ├─ Tidak → gabung CTA,
+                                        │   naikkan payoff.
+                                        └─ Ya → kunci, uji penonton.
+```
+
+## Contoh sebelum–sesudah [buatan untuk latihan]
+Produk buatan: aplikasi yang mengubah foto struk jadi tabel pengeluaran.
+
+| Tahap | Sebelum (kurva patah) | Sesudah (kurva utuh) |
+|---|---|---|
+| Drop | Logo + "Halo, kami StrukKu" | Foto struk kusut berubah jadi tabel rapi sendiri |
+| Reveal | "Aplikasi keuangan canggih berbasis AI" | "Foto strukmu jadi tabel, tanpa ketik" |
+| Name | Disebut di detik 0, diulang 4× | "StrukKu" sekali, sesudah reveal |
+| Pain | "Mengatur keuangan itu susah" | Dompet penuh struk, spreadsheet kosong, deadline laporan |
+| Demo | Tur 6 fitur berderet | Satu foto → tabel terisi → total muncul |
+| Proof | "Dipercaya ribuan pengguna" | 40 struk jadi tabel dalam satu shot timelapse jujur |
+| CTA | "Follow, like, download, dan kunjungi web" | "Foto struk pertamamu hari ini" |
+| Payoff | "Terima kasih sudah menonton" | Struk kusut pembuka kini baris tabel paling atas |
 
 ## Anti-pattern [sintesis]
 - Membuka dengan nama/logo/perkenalan.
@@ -47,7 +136,44 @@ Kurva hook menahan penonton dengan urutan janji yang dibayar bertahap:
 - Demo fitur berderet tanpa pain yang dibayar.
 - CTA ganda atau CTA sebelum proof.
 - Payoff lebih kecil dari drop.
+- Drop clickbait: momen pembuka tidak pernah dibayar payoff.
+- Name diulang-ulang karena takut penonton lupa; pengulangan adalah
+  tanda reveal/pain lemah, bukan obatnya.
+- Proof berupa klaim tanpa penunjuk (angka tanpa sumber, testimoni
+  tanpa wajah/konteks).
+- Delapan tahap dipaksakan ke video yang sebenarnya hanya butuh demo;
+  kurva adalah alat, bukan kewajiban tiap video.
+
+## Checklist sebelum syuting/edit [sintesis]
+- [ ] Payoff tertulis satu kalimat sebelum drop dipilih.
+- [ ] Drop terbaca bisu, menimbulkan satu pertanyaan jelas.
+- [ ] Reveal menjawab pertanyaan drop, bukan topik baru.
+- [ ] Name muncul sekali, sesudah reveal, terdengar + terlihat.
+- [ ] Pain satu shot spesifik yang demo benar-benar bayar.
+- [ ] Demo satu gerakan sebab→akibat, fitur lain dibuang.
+- [ ] Proof nyata dan bisa ditunjuk, tidak dibesar-besarkan.
+- [ ] CTA tepat satu tindakan, sesudah proof.
+- [ ] Payoff menggemakan drop dan video berhenti di sana.
+
+## Latihan [usulan]
+1. **Bedah 3 launch (45 menit).** Tonton 3 video launch pendek, tandai
+   detik tiap tahap kurva. Tahap yang hilang/bertukar: catat apakah
+   video tetap bekerja dan kenapa. Hasil: tabel 3×8, bukan kesan.
+2. **Tulis ulang pembuka (20 menit).** Ambil script launch lama yang
+   membuka dengan nama/logo. Tulis ulang hanya drop+reveal+name dari
+   payoff-nya. Uji bisu ke satu orang: ia bertanya "itu apa?" atau
+   langsung tahu ini iklan?
+3. **Hapus satu tahap (15 menit).** Dari draft utuh, hapus bergantian
+   pain, proof, payoff; baca keras-keras. Tahap yang penghapusannya
+   tidak terasa adalah tahap yang memang belum bekerja — perbaiki
+   isinya, bukan pertahankan demi kelengkapan kurva.
 
 ## QC [sintesis]
-Mute test: urutan drop→payoff terbaca dari gambar? Penonton bisa menyebut
-nama dan pain sesudah sekali tonton? Hapus satu tahap: kurva patah di mana?
+1. **Mute test** — urutan drop→payoff terbaca dari gambar saja?
+2. **Recall test** [usulan uji] — 5 penonton baru, sekali tonton, tanpa
+   jeda: target awal ≥4 bisa menyebut nama + pain + satu bukti.
+   Di bawah itu, perbaiki tahap yang gagal disebut, bukan tambah durasi.
+3. **Hapus-satu-tahap test** — kurva patah di mana? Tidak patah =
+   tahap itu dekorasi.
+4. **Janji test** — janji drop ditunjuk pembayarannya di payoff.
+   Tidak ketemu = drop ditulis ulang.

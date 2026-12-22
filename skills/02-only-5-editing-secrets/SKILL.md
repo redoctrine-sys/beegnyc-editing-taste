@@ -190,6 +190,131 @@ shot kota mengelem perpindahan tempat tanpa efek visual.
 6. **Assembly honesty test** — sebelum polish, tonton assembly kasar utuh.
    Bila bentuknya belum bekerja dalam keadaan kasar, polish dilarang mulai.
 
+## Pendalaman operasional [sintesis/opini editor]
+
+Bagian ini prosedur kerja penulis skill untuk menjalankan prinsip sumber di
+atas. Angka-angkanya **angka uji awal [opini editor]**, bukan dari tutorial
+dan bukan gerbang lulus; kalibrasi pada footage sendiri. Pengelompokan
+gugus keputusan tetap seperti di atas — pendalaman ini tidak mengarang
+"secret kelima".
+
+### Langkah kerja terukur
+
+1. **Audio skeleton dengan penanda.** Letakkan VO/musik/SFX penanda, lalu
+   beri marker tiga jenis: aksen (aksi/kata mendarat), napas (akhir frasa,
+   dip), hening (jeda disengaja). Assembly gambar hanya boleh menjawab
+   marker ini, bukan membuat ritmenya sendiri.
+2. **Daftar cut.** Ekspor/catat semua titik cut assembly kasar beserta
+   timestamp-nya. Tandai mana yang jatuh persis di beat musik (selisih
+   0–1 frame **[opini editor: definisi ukur]**). Daftar ini bahan audit,
+   bukan vonis: cut di beat sah bila aksinya yang mendarat di situ.
+3. **Audit pasangan frame.** Untuk tiap cut besar, catat kuadran titik
+   perhatian frame terakhir A dan frame pertama B (kiri/tengah/kanan ×
+   atas/tengah/bawah) dan arah gerak dominan dua sisi. Lompatan kuadran
+   tanpa alasan cerita = kandidat perbaikan pertama.
+4. **Geser, jangan tambah.** Perbaikan urutan wajibnya: geser titik cut
+   beberapa frame → tukar urutan/shot → audio transition melintasi cut →
+   baru pertimbangkan transisi visual. Melompat langsung ke efek adalah
+   anti-pattern.
+5. **Peta denyut per bagian.** Tabel per bagian besar: rentang waktu |
+   median panjang shot | gerak dalam shot (rendah/sedang/tinggi) |
+   musik/hening. Bagian yang datar di tiga kolom sekaligus adalah bagian
+   yang diubah; mengubah satu pengatur saja biasanya cukup **[opini editor]**.
+6. **Darling list tertulis.** Nama shot kesayangan, alasan disukai, beat
+   yang dilayani. Kolom terakhir kosong = uji hapus wajib, hasilnya
+   dicatat, bukan diingat.
+
+### Contoh sebelum–sesudah [contoh buatan]
+
+Profil usaha kecil, 30 detik pertama. Sebelum: 14 cut, semuanya jatuh
+persis di beat lagu; shot drone kesayangan 6 detik di tengah; musik penuh
+tanpa hening; mata melompat dari pintu kanan frame ke kasir kiri frame
+tanpa jembatan. Terasa sibuk tapi mekanis, penonton tidak tahu harus
+melihat ke mana.
+
+Sesudah: audio skeleton diletakkan dulu (VO + musik tipis + lonceng pintu
+sebagai aksen). Cut dikurangi jadi 9; hanya 2 yang persis di beat, dan di
+kedua cut itu aksi yang mendarat (lonceng berbunyi, cangkir menyentuh
+meja), kamera memotong sesaat sebelumnya. Shot pagi sepi ditahan panjang
+dengan hening (meja kosong), jam ramai shot memendek. Drone dibuang ke
+bin. Freeze + teks nama usaha sekali di akhir. Ritme tetap terasa, pola
+tebakannya hilang, dan denyutnya naik-turun disengaja.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Cut persis di beat | Cut selisih 0–1 frame dari beat ÷ total cut | Minoritas, dan tiap cut itu aksinya mendarat di beat | Geser cut beberapa frame sebelum/sesudah beat; biarkan aksi yang mendarat |
+| Lompatan mata | Cut besar dengan titik perhatian berpindah kuadran tanpa alasan | Nol yang tanpa alasan tertulis | Samakan arah gerak/posisi, atau jembatani audio transition |
+| Rentang datar | Rentang terpanjang dengan panjang shot, gerak, dan musik/hening sama-sama tidak berubah | Tidak ada rentang datar yang mencakup satu bagian besar utuh | Ubah satu pengatur: pendekkan shot, naikkan gerak, atau beri hening |
+| Hening terencana | Jumlah titik hening/musik menipis yang ditandai di skeleton | Minimal satu sebelum momen penting tiap bagian besar | Tandai ulang skeleton; hening adalah aksen, bukan kekosongan |
+| Darling teruji | Shot kesayangan yang sudah diuji hapus | Semua yang kolom beat-nya kosong | Uji hapus satu per satu, catat hasilnya |
+
+Angka "minoritas" dan "satu hening" adalah titik mulai audit, bukan kuota:
+video ritmis yang kontraknya memang cut on beat dikecualikan seperti di
+bagian "Kapan jangan pakai".
+
+### Decision tree
+
+```text
+Cut terasa patah/mekanis?
+├─ Mata tersesat menyeberangi cut?
+│  ├─ Ya → arah gerak berbalik / titik perhatian melompat?
+│  │        → samakan arah/posisi atau tukar shot. Transisi visual
+│  │          dilarang sebelum ini beres.
+│  └─ Tidak → cut jatuh persis di beat?
+│             ├─ Ya, dan hanya kamera yang memotong → geser cut;
+│             │   aksi mendarat di beat, kamera tidak wajib.
+│             └─ Tidak → masih patah? → audio transition melintasi cut
+│                         (suara B masuk dulu / suara A bertahan).
+Bagian terasa datar?
+├─ Peta denyut: pengatur mana yang tidak berubah?
+│  ├─ Panjang shot → pendekkan/panjangkan mengikuti ketegangan.
+│  ├─ Gerak dalam shot → pilih shot bergerak / tahan shot diam sebagai napas.
+│  └─ Musik/hening → menipiskan musik atau hening sebelum momen penting.
+└─ Ketiganya sudah berubah tapi tetap datar → masalahnya beat cerita,
+   bukan pacing; kembali ke assembly dan darling list.
+Bentuk belum ketemu tapi edit sudah dipoles?
+└─ Kembali ke assembly kasar. Polish yang sudah ada tidak alasan
+   mempertahankan bentuk yang salah.
+```
+
+### Checklist
+
+- [ ] Audio skeleton + marker aksen/napas/hening ada sebelum gambar disusun.
+- [ ] Assembly kasar ditonton utuh dan bentuknya bekerja sebelum polish.
+- [ ] Daftar cut diaudit: cut di beat hanya yang aksinya mendarat di beat.
+- [ ] Pasangan frame cut besar: titik mata dan arah gerak berhubungan.
+- [ ] Satu kontras/kejutan terencana per bagian besar, bukan taburan acak.
+- [ ] Peta denyut: tidak ada bagian datar di tiga pengatur sekaligus.
+- [ ] Darling list tertulis; yang tidak melayani beat sudah diuji hapus.
+- [ ] Polish terakhir dan tidak mengubah keputusan struktur assembly.
+
+### Anti-pattern operasional
+
+- Menggeser semua cut asal lepas dari beat sampai ritme hilang — lawan
+  mekanis bukan acak; aksen tetap harus mendarat di beat.
+- Menandai marker aksen di semua beat lagu: kalau semua aksen, tidak ada
+  aksen.
+- Memberi hening panjang tanpa persiapan sampai terasa seperti audio rusak,
+  bukan aksen. Hening bekerja karena kontras dengan bunyi sebelumnya.
+- Mengaudit aliran mata dari thumbnail timeline, bukan dari frame terakhir
+  A dan frame pertama B yang sebenarnya.
+- Mempertahankan darling dengan alasan "sudah di-grade" — biaya polish
+  bukan alasan cerita.
+
+### Latihan
+
+1. **Dua versi 30 detik.** Edit materi yang sama: versi A semua cut di
+   beat, versi B beat accent. Tonton bergantian tanpa label; catat versi
+   mana yang terasa mekanis dan cut mana persisnya yang membedakannya.
+2. **Audit 20 cut.** Ambil video sendiri yang sudah jadi, buat daftar cut,
+   tandai yang persis di beat dan yang matanya melompat. Perbaiki tiga
+   terburuk hanya dengan menggeser titik cut, tanpa efek baru.
+3. **Hening satu titik.** Pilih momen terpenting satu bagian, kosongkan
+   musik sesaat sebelumnya. A/B dengan versi musik penuh; catat apakah
+   momennya membesar atau justru terasa putus.
+
 ## Sumber
 
 - Tutorial 02: "The ONLY 5 Editing Secrets You Need to Tell Any Story" —

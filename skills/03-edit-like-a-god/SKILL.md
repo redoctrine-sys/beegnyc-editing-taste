@@ -189,6 +189,135 @@ bagian itu hidup tanpa satu pun shot tambahan.
    sound, musik. Jangan menyatakan rough cut gagal tanpa menyebut pekerjaan
    mana yang gagal.
 
+## Pendalaman operasional [sintesis/opini editor]
+
+Bagian ini prosedur kerja penulis skill untuk menjalankan prinsip pendukung
+dari sumber Q&A di atas. Status sumber tidak naik karena pendalaman ini:
+tetap **`transkrip_penuh_QA`**, pendukung prinsip, bukan resep teknis, dan
+tetap tanpa keputusan SFX spesifik. Angka-angkanya **angka uji awal [opini
+editor]**, bukan dari tutorial.
+
+### Langkah kerja terukur
+
+1. **Kartu silsilah.** Satu kartu per referensi: nama | satu hal spesifik
+   yang diambil | satu hal yang sengaja tidak diambil | keputusan video ini
+   yang dipengaruhi kartu itu. Kartu tanpa kolom terakhir adalah
+   name-dropping, bukan silsilah kerja. Untuk Gawx/Jake Frew, kartu hanya
+   boleh berisi pujian yang tercatat di sumber (pilihan musik, pacing
+   impeccable, honorable mention) — kolom hal spesifik tidak boleh diisi
+   teknik karangan.
+2. **Scratch narration terukur.** Rekam narasi utuh sebelum filming/assembly,
+   dengarkan sambil menandai: napas, penekanan, hening, dan kalimat yang
+   terdengar ditulis untuk dibaca, bukan diucapkan. Shot list ditulis
+   menjawab tanda-tanda itu, satu baris per kalimat/napas.
+3. **Audisi musik buta.** Siapkan kandidat musik, putar masing-masing di
+   bawah narasi yang sama tanpa menyebut judul/sumber lisensinya. Nilai
+   dengan tiga pertanyaan tertulis: rasa spesifik apa yang dibawa; apakah
+   rasa itu milik cerita ini atau bisa menempel di video apa pun; frasa
+   lagunya mengusulkan pacing apa. Kandidat yang jawabannya generik gugur,
+   seberapa pun mudah lisensinya.
+4. **Pacing dari frasa musik.** Tandai frasa dan titik napas lagu terpilih
+   di timeline; panjang shot awal mengikuti tanda itu, lalu disesuaikan
+   oleh napas narasi. Bila pacing buntu, urutan diagnosisnya: ganti musik
+   → periksa narasi → baru ubah shot.
+5. **Lighting sebelum gear, sebagai urutan cek.** Arah cahaya → kelembutan
+   → kontras terhadap latar → practical light/warna objek nyata. Gear baru
+   hanya dibahas bila keempatnya sudah dikerjakan dan cahaya yang benar
+   tetap tidak tercapai; catat bukti ketidakcapaiannya, bukan sekadar
+   keinginan.
+6. **Rough cut dinilai empat kolom.** Organizing | pacing | sound | musik,
+   masing-masing satu kalimat vonis. Rough cut tidak boleh dinyatakan
+   "kurang enak" tanpa menyebut kolom mana yang gagal.
+
+### Contoh sebelum–sesudah [contoh buatan]
+
+Profil pengrajin sepatu, versi sebelum: gambar dikumpulkan dulu (close-up
+alat, etalase, drone toko), narasi ditulis sesudahnya dan dipaksa menempel;
+musik stok piano ceria yang sama seperti iklan bank; grade dinaikkan untuk
+menciptakan emosi; rencana membeli lensa baru karena gambar terasa datar.
+Hasilnya rapi tapi tidak autentik, dan tidak ada yang bisa menjelaskan rasa
+yang dituju selain "sinematik".
+
+Versi sesudah: kartu silsilah ditulis (satu referensi untuk musik akustik
+tidak cheesy, satu untuk pacing shot tangan ditahan lama — nama diisi dari
+referensi editor sendiri, bukan mengarang teknik atas nama kreator sumber).
+Narasi tiga kalimat direkam dulu; shot list menjawabnya. Audisi buta
+menggugurkan piano stok, memilih gitar tunggal yang frasanya memberi pacing
+shot tangan. Cahaya jendela digeser dan latar digelapkan sebelum lensa
+dibahas; grade nyaris tidak disentuh. Yang berubah: urutan keputusan —
+audio dan cahaya memimpin, gear dan grade berhenti menambal.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Narasi mendahului gambar | Tanggal/jam rekaman scratch vs shot list/assembly pertama | Scratch ada lebih dulu; pengecualian peristiwa spontan dicatat alasannya | Rekam scratch sebelum assembly final, jangan tunggu gambar terkumpul |
+| Kandidat musik teraudisi | Jumlah kandidat yang dinilai dengan tiga pertanyaan tertulis | ≥ 3 kandidat sebelum memilih | Tambah kandidat; memilih lagu pertama yang "cukup" adalah jalan ke generik |
+| Swap-musik | Ganti musik terpilih dengan kandidat generik, tonton ulang | Rasa berubah nyata/runtuh | Musik terpilih belum bekerja sebagai potongan puzzle; audisi ulang |
+| Kartu silsilah terpakai | Kartu yang kolom keputusan-nya terisi ÷ total kartu | Semua kartu memengaruhi minimal satu keputusan | Hapus kartu dekoratif atau akui keputusan itu baru, bukan warisan referensi |
+| Grade-off | Matikan grade, nilai emosi dan keterbacaan | Emosi tetap hidup dari cahaya+musik | Perbaiki cahaya/musik; grade tidak dinaikkan |
+| Kolom rough cut | Vonis tertulis per kolom organizing/pacing/sound/musik | 4 kolom terisi sebelum revisi dimulai | Diagnosis berurutan musik → narasi → shot |
+
+### Decision tree
+
+```text
+Video terasa datar/tidak autentik?
+├─ Swap-musik: rasa berubah?
+│  ├─ Tidak → musik belum memimpin → audisi buta ulang, tolak generik.
+│  └─ Ya, runtuh → musik benar; lanjut ke bawah.
+├─ Narasi-saja (tanpa gambar): struktur emosi utuh?
+│  ├─ Tidak → narasi belum memimpin → tulis/rekam ulang narasi,
+│  │          shot list menyesuaikan, bukan sebaliknya.
+│  └─ Ya → gambar yang mengejar: shot list ditulis ulang menjawab
+│           napas dan penekanan rekaman.
+Gambar kurang "sinematik"?
+├─ Lighting A/B sudah dikerjakan (arah, kelembutan, kontras latar)?
+│  ├─ Belum → kerjakan cahaya; gear dan grade dilarang dibahas dulu.
+│  └─ Sudah, tetap tidak tercapai → gear boleh dibahas dengan bukti
+│      ketidakcapaian tertulis.
+Rasa sulit dijelaskan ke tim?
+└─ Tulis kartu silsilah. Tidak bisa menyebut hal spesifik per referensi
+   = rasa belum diputuskan, bukan kurang kata sifat.
+```
+
+### Checklist
+
+- [ ] Kartu silsilah: nama, satu hal spesifik, satu hal tidak diambil,
+      keputusan yang dipengaruhi.
+- [ ] Tidak ada teknik karangan yang diatribusikan ke Gawx/Jake Frew.
+- [ ] Scratch narration direkam sebelum filming/assembly; tanda napas dan
+      penekanannya menjadi shot list.
+- [ ] Audisi musik buta ≥ 3 kandidat dengan tiga pertanyaan tertulis.
+- [ ] Pacing awal mengikuti frasa musik dan napas narasi.
+- [ ] Lighting dicek berurutan sebelum gear dibahas.
+- [ ] Rough cut dinilai empat kolom tertulis.
+- [ ] Grade less is more; grade-off test lulus.
+- [ ] Skill ini tidak dipakai untuk keputusan SFX spesifik.
+
+### Anti-pattern operasional
+
+- Silsilah sebagai daftar nama terkenal tanpa hal spesifik dan tanpa
+  keputusan yang dipengaruhi — dekorasi kredibilitas.
+- Scratch narration diperlakukan sebagai final padahal penyampaiannya belum
+  dilatih; audio memimpin bukan berarti audio pertama adalah audio terbaik.
+- Audisi musik sambil melihat harga/lisensi lebih dulu, lalu menilai rasa
+  belakangan — urutan itu memilih yang mudah, bukan yang spesifik.
+- Mengganti shot berkali-kali untuk pacing yang sebenarnya buntu karena
+  musiknya generik.
+- Membahas gear di tengah rough cut yang kolom musiknya belum lulus.
+
+### Latihan
+
+1. **Narasi dulu vs gambar dulu.** Buat video 60 detik yang sama dua cara:
+   sekali narasi direkam sebelum gambar, sekali gambar dikumpulkan dulu.
+   Catat di versi mana kalimat terasa dipaksa menempel.
+2. **Audisi buta tiga lagu.** Nilai tiga kandidat di bawah narasi yang sama
+   dengan tiga pertanyaan tertulis, tanpa melihat judulnya. Periksa apakah
+   pilihan berubah setelah judul/lisensi dibuka.
+3. **Satu shot, dua cahaya.** Rekam shot yang sama sebelum/sesudah perbaikan
+   cahaya saja, tanpa grade dan tanpa gear baru. Nilai perbedaan rasanya
+   seperti contoh A/B sumber.
+
 ## Sumber
 
 - Tutorial 03: "How to Edit like a GOD" — Sleepy Charlie.

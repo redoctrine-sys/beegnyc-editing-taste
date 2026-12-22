@@ -139,6 +139,151 @@ masalahnya.
   alasan beat.
 - Menilai warna sebelum color management layar tujuan beres.
 
+## Operasional: ukur, bandingkan, catat [opini editor]
+
+Semua angka dan prosedur ukur di bagian ini **[opini editor]** untuk
+menerapkan urutan keputusan di atas — bukan angka Andrew dan bukan
+penguat status sumbernya yang tetap probable (lihat status di atas).
+Angka slider sumber (−50, −2) tetap tidak boleh disalin; angka uji di
+bawah adalah cara *memeriksa hasil*, bukan resep menggeser slider.
+
+### Langkah kerja terukur
+
+1. **Catat kondisi awal sebelum menyentuh apa pun:** layar tujuan, color
+   management yang dipakai, kamera/ruang warna footage bila diketahui.
+   Grade tanpa catatan kondisi awal tidak bisa diulang di shot lain.
+2. **Shot matching dengan angka, bukan ingatan:** samakan dulu antar-shot
+   satu scene memakai scope (waveform untuk terang, vectorscope untuk
+   saturasi/hue) dan frame acuan yang dibekukan di samping. Mata
+   beradaptasi dalam hitungan detik; scope dan frame acuan tidak.
+3. **Ubah satu tahap, bandingkan A/B.** Tiap tahap urutan (highlights,
+   gamma/lift, mute global, pop, grain) dinilai dengan toggle
+   sebelum/sesudah pada frame yang sama, termasuk frame wajah dan frame
+   teks bila ada. Tahap yang tidak bisa dijelaskan bedanya dalam satu
+   kalimat kemungkinan tidak dibutuhkan shot itu.
+4. **Pop diuji kebocorannya, bukan hanya keindahannya:** sesudah menaikkan
+   hue pop, periksa benda lain sewarna hue itu (kulit untuk merah/oranye,
+   langit untuk biru, dedaunan untuk hijau). Bocor = persempit rentang hue
+   atau turunkan kenaikannya, bukan menerima "sekalian".
+5. **Grain dinilai di pause wajah dan di putaran:** pause untuk memastikan
+   mid-tone bersih, putar untuk memastikan grain tidak berdenyut/berubah
+   antar-shot. Grain yang bagus di still bisa terasa noise saat bergerak.
+6. **Catat resep per scene** (urutan tahap + arah dan besaran relatif,
+   bukan hanya angka slider): inilah yang membuat look konsisten dan
+   revisi bisa diulang. Angka slider tanpa konteks footage tidak berarti.
+
+### Angka uji [opini editor — titik mulai pemeriksaan]
+
+| Yang diperiksa | Titik mulai | Tanda bahaya |
+|---|---|---|
+| Highlights | detail area terang masih terbaca; tidak ada bidang putih rata besar yang tidak disengaja | langit/lampu/wajah meledak jadi putih polos |
+| Hitam (lift) | pekat tapi detail bayangan penting masih ada | bayangan jadi lumpur hitam atau abu-abu pudar |
+| Mute global | turunkan bertahap langkah kecil (mis. 2–5 poin slider perangkatmu per langkah), berhenti sebelum kulit mati | kulit abu-abu/oranye = sudah kelewatan |
+| Pop satu hue | 1 hue utama, maksimal 2; naik bertahap dan cek bocor tiap langkah | warna pop ikut mengangkat kulit/benda tak dimaksud |
+| Perbandingan saturasi | lingkungan jelas lebih tenang dari warna pop saat squint/blur | semua sama jenuh = tidak ada yang pop |
+| Grain di mid-tone | wajah/teks bersih saat pause | tekstur terasa sebagai kotoran di subjek |
+| Antar-shot satu scene | tidak ada lompatan terang/warna tak disengaja saat diputar utuh | look bagus per shot, melompat antar-shot |
+| Layar lain | cek minimal 2 layar lain (ponsel + satu layar lebih gelap/terang) | hanya bekerja di monitor edit |
+| Teks di atas gambar | terbaca di layar ponsel, highlights belakang teks tidak meledak | teks kalah oleh area terang di belakangnya |
+
+Besaran langkah slider sengaja dinyatakan relatif terhadap perangkatmu:
+skala slider berbeda antar-software dan antar-footage, jadi yang
+dipindahkan adalah *bertahap kecil sambil memeriksa kulit dan bocor*,
+bukan angka poinnya. Ini perpanjangan langsung dari larangan menyalin
+−50/−2 di atas.
+
+### Contoh sebelum–sesudah [contoh buatan, bukan dari video]
+
+**Contoh 1 — Vlog kota, jaket merah subjek.**
+
+- *Sebelum:* saturasi global tinggi; papan iklan, taksi, dan jaket merah
+  subjek sama-sama berteriak. Squint test: yang paling menonjol papan
+  iklan di latar, bukan subjek. Kulit subjek ikut kemerahan.
+- *Sesudah mengikuti urutan:* color management layar tujuan ditetapkan;
+  highlights papan iklan ditahan; tengah diangkat, hitam dipekatkan;
+  saturasi global diturunkan bertahap sampai jalan/bangunan tenang tetapi
+  kulit masih hidup; hue merah di-pop selektif dengan rentang dipersempit
+  sesudah cek bocor menunjukkan kulit ikut naik pada percobaan pertama.
+  Squint test sekarang: jaket merah satu-satunya yang menonjol.
+- Yang bekerja adalah kelangkaan: merah pop karena yang lain muted,
+  bukan karena merahnya dibuat ekstrem.
+
+**Contoh 2 — Produk di meja, latar ramai.**
+
+- *Sebelum:* LUT satu klik dipasang sebagai hasil akhir; warna produk
+  bergeser dari warna aslinya, properti latar ikut jenuh, grain merata
+  termasuk di label produk sehingga teks kecil bertekstur kotor.
+- *Sesudah:* LUT hanya titik mulai; koreksi dasar sampai warna produk
+  jujur; lingkungan di-mute; warna produk di-pop; grain dipindah dari
+  mid-tone sehingga label bersih dan tekstur terasa di bayangan meja.
+  Cek ponsel: label terbaca, produk tetap yang paling menonjol.
+- Pelajaran: "sinematik" yang mengorbankan warna asli produk dan
+  keterbacaan label adalah grade yang melawan cerita.
+
+### Decision tree [opini editor]
+
+```text
+Mulai grade satu scene:
+├─ Color management layar tujuan belum beres → bereskan dulu.
+│  Menilai warna sebelum ini = mengoreksi kesalahan tampilan.
+├─ Antar-shot belum satu dunia → shot matching dulu, look belakangan.
+├─ Highlights meledak / hitam pudar → bentuk kontras (tahan highlights,
+│  angkat tengah, pekatkan hitam), cek wajah & teks tiap langkah.
+├─ Semua warna berebut → mute global bertahap; kulit jadi alarm berhenti.
+│  └─ Kulit mati sebelum lingkungan tenang → masalahnya cahaya/footage,
+│     bukan saturasi; jangan paksa dengan grade.
+├─ Subjek belum menonjol → pop 1 hue yang memimpin cerita.
+│  └─ Pop bocor ke kulit/benda lain → persempit rentang hue / turunkan.
+└─ Warna selesai → grain terakhir, jauh dari mid-tone, konsisten
+   antar-shot → cek 2 layar lain sebelum disebut selesai.
+```
+
+### Checklist [opini editor]
+
+- [ ] Layar tujuan + color management tercatat sebelum menilai warna.
+- [ ] Shot matching antar-shot beres sebelum look.
+- [ ] Highlights ditahan, tengah terbaca, hitam pekat tanpa lumpur.
+- [ ] Mute global bertahap; kulit tidak mati, tidak oranye.
+- [ ] Pop 1 hue (maks 2) yang memimpin cerita; cek bocor lulus.
+- [ ] Squint test: yang menonjol = yang memimpin cerita.
+- [ ] Grain jauh dari mid-tone; wajah/teks bersih saat pause, tidak
+      berdenyut saat diputar.
+- [ ] Antar-shot diputar utuh tanpa lompatan tak disengaja.
+- [ ] Dicek di ponsel + satu layar lain; teks tetap terbaca.
+- [ ] Resep per scene tercatat sebagai urutan + arah relatif, bukan
+      hanya angka slider.
+
+### Anti-pattern operasional tambahan [opini editor]
+
+- Menilai grade hanya dari satu frame hero; scene dinilai dari putaran
+  utuh dan frame terburuknya (wajah, teks, highlights).
+- Menaikkan pop terus karena di monitor edit "kurang terasa", tanpa cek
+  layar lain — layar penonton biasanya lebih jenuh/terang.
+- Memakai scope sebagai pengganti mata (angka rapi, gambar mati) atau
+  mata sebagai pengganti scope (adaptasi menipu) — keduanya dipakai
+  bergantian.
+- Mengubah urutan tahap diam-diam (grain dulu, pop sebelum mute) lalu
+  bingung kenapa hasilnya tidak bisa diulang antar-shot.
+- Menyebut angka hasil kalibrasi proyek sendiri sebagai "angka Andrew"
+  saat membagikannya — status sumbernya probable dan angkanya tidak
+  diwariskan.
+
+### Latihan [opini editor]
+
+1. **Satu scene, tiga versi.** Ambil satu scene pendek. Versi A: semua
+   jenuh. Versi B: mute global saja. Versi C: mute + pop satu hue.
+   Squint test ketiganya dan tulis elemen paling menonjol tiap versi.
+   Lulus bila di versi C yang menonjol adalah elemen cerita, dan kamu
+   bisa menjelaskan kenapa B terasa datar dibanding C.
+2. **Pop yang bocor.** Sengaja pop merah sampai kulit ikut kemerahan,
+   lalu perbaiki hanya dengan mempersempit rentang hue (bukan menurunkan
+   semuanya). Lulus bila jaket/benda merah tetap pop dan kulit kembali
+   wajar — itu keterampilan seleksi hue yang sebenarnya.
+3. **Grain dua tempat.** Buat versi grain merata dan versi grain jauh
+   dari mid-tone pada frame wajah yang sama. Pause dan putar keduanya.
+   Lulus bila kamu bisa menunjuk perbedaan di wajah/teks dan memilih
+   versi kedua dengan alasan keterbacaan, bukan selera.
+
 ## Yang wajib dicek live sebelum skill ini diperkuat
 
 - Apakah ID `RNwucCAbc-Q` benar *Cinematic Color Grading Made Simple* dan

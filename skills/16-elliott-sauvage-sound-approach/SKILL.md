@@ -178,3 +178,122 @@ membawa informasi yang belum diketahui penonton, informasi itu hilang.
   `metadata_chapter`)** sama-sama hati-hati; ketiganya tidak saling
   menguatkan.
 - Skill ini menunggu verifikasi langsung sebelum boleh naik kelas.
+
+## Pendalaman operasional: protokol uji hipotesis [hipotesis]
+
+Bagian ini **bukan** pendalaman aturan. Status sumber tidak berubah:
+`pendekatan_kreator_bukan_video`, judul dan momen 10:46 belum terverifikasi,
+skill ini tidak boleh menjadi dasar aturan/checklist wajib/gerbang QC.
+Yang diperdalam di sini hanya cara **menguji** hipotesisnya pada video
+sendiri dan mencatat hasilnya. Angka bertanda [dilaporkan] berasal dari
+pendekatan publik yang tercatat di badan skill; angka lain titik awal uji
+kami. Hasil uji — bukan otoritas sumber — yang menentukan dipakai/tidak.
+
+### Langkah kerja uji (per hipotesis, satu per satu)
+
+1. **Pilih satu hipotesis saja** (ambience kontinu, dive-bomb→crash,
+   swell transisi, dua kategori impact, klip 3–5 frame). Menguji stack
+   enam lapis sekaligus membuat sebab-akibat tidak terbaca.
+2. **Cek konflik dulu**: bila hipotesis bertabrakan dengan skill 12/14
+   (`transkrip_penuh`), keputusan 12/14 yang dipakai dan konfliknya
+   dicatat — uji tidak jalan untuk mengalahkan sumber terverifikasi.
+3. **Buat versi A/B pada potongan yang sama** (15–30 detik cukup):
+   A = cara sekarang menurut skill 12/14, B = dengan hipotesis.
+   Satu variabel berubah; level keseluruhan disamakan agar yang dinilai
+   bukan sekadar "lebih keras".
+4. **Dengarkan tanpa label** bila bisa (acak urutan / minta orang lain
+   memutar). Nilai satu pertanyaan tertulis sebelumnya, mis. "momen
+   terpenting terasa paling besar?" — bukan "mana yang lebih keren?".
+5. **Catat hasil di decision log**: hipotesis, potongan, pertanyaan uji,
+   hasil dengar, keputusan (adopsi untuk video ini / tolak / uji lagi).
+   Adopsi berlaku untuk video itu, tidak naik menjadi aturan repo.
+6. **Ulangi di genre/tone lain sebelum percaya.** Pendekatan yang
+   dilaporkan berasal dari konteks travel/commercial/iklan olahraga;
+   hasil di montage energi tinggi tidak membuktikan apa pun untuk video
+   naratif tenang.
+
+### Angka uji
+
+| Parameter | Angka | Status |
+|---|---|---|
+| Klip montage | 3–5 frame | [dilaporkan] gaya montage energi tinggi |
+| Klip 3–5 frame pada 24 fps | 125–208 ms per klip | Hitungan frame→ms, bukan klaim sumber |
+| Klip 3–5 frame pada 25 fps | 120–200 ms per klip | Idem |
+| Klip 3–5 frame pada 30 fps | 100–167 ms per klip | Idem; informasi baru tidak sempat terdaftar di rentang ini |
+| Swell transisi | 0,8–2,5 dtk membesar membuka ke keadaan baru | Titik awal uji kami |
+| Beda level dua kategori impact | Kategori atmosferik ±4–8 dB di bawah punchy, ekor lebih panjang | Titik awal uji kami; beda harus terdengar tanpa melihat label |
+| Potongan uji A/B | 15–30 dtk, satu variabel | Protokol kami |
+
+### Contoh sebelum–sesudah (sebagai uji, bukan resep)
+
+Contoh 1 — dua kategori impact. Potongan: tiga label muncul lalu reveal.
+A (skill 12): click, click, click, satu impact besar. B (hipotesis):
+impact ritmis-punchy kecil di tiap label, impact atmosferik berdering di
+reveal. Pertanyaan uji: "momen mana yang terasa terpenting?" B hanya
+diadopsi bila jawabannya tetap reveal dan label terasa lebih berenergi —
+bila tiga punchy membuat label menyaingi reveal, hipotesis ditolak untuk
+potongan ini dan dicatat begitu.
+
+Contoh 2 — swell vs impact. Transisi fajar/keadaan berubah. A: cut bersih
++ ambience berganti. B: swell 1,5 detik membuka ke ambience pagi.
+Pertanyaan uji: "perubahan keadaan terasa disengaja?" Swell tanpa keadaan
+baru sesudahnya (hanya membesar lalu hilang) = dekorasi, tolak.
+
+Contoh 3 — klip 3–5 frame. Sisipan montage isi yang sudah dipahami
+penonton: boleh diuji sebagai aksen ritmis. Klip yang sama membawa label/
+formasi baru yang harus dibaca: ditolak sebagai default naratif (badan
+skill) — pada 100–208 ms informasi baru hilang, sepadat apa pun bunyinya.
+
+### Decision tree boleh-tidaknya menguji
+
+```text
+Hipotesis dari skill ini mau dipakai?
+├─ Bertabrakan dengan skill 12/14 (transkrip_penuh)?
+│   └─► Ya ──► pakai 12/14, catat konflik, berhenti
+├─ Membawa informasi baru yang harus dibaca (klip 3–5 frame)?
+│   └─► Ya ──► tolak sebagai default; gambar harus sempat terdaftar
+├─ Bisa dibuat A/B satu variabel pada potongan sama?
+│   └─► Tidak ──► jangan adopsi; tanpa uji ia hanya otoritas sumber lemah
+└─ Bisa ──► uji, catat hasil, putuskan untuk video ini saja
+    ├─ B menang pada pertanyaan tertulis ──► adopsi lokal, catat batasnya
+    └─ A menang / seri ──► tolak; cara 12/14 lebih hemat dan terverifikasi
+```
+
+### Checklist uji hipotesis (bukan gerbang wajib)
+
+Checklist ini alat catat uji, **bukan** QC wajib dan bukan syarat lolos
+render — menjadikannya gerbang melanggar batas status skill ini.
+
+- [ ] Satu hipotesis diuji dalam satu A/B; satu variabel berubah.
+- [ ] Pertanyaan uji tertulis sebelum mendengarkan.
+- [ ] Level A/B disamakan; penilaian bukan "lebih keras = lebih baik".
+- [ ] Konflik dengan skill 12/14 dicek dan dicatat.
+- [ ] Hasil + keputusan tercatat di decision log dengan batas genre/tone.
+- [ ] Tidak ada kalimat yang mengutip stack/crash/swell/3–5 frame sebagai
+      ajaran video 1SzotB2c7m8.
+- [ ] Adopsi lokal tidak ditulis ulang sebagai aturan repo.
+
+### Anti-pattern tambahan (gejala → sebab → perbaikan)
+
+| Gejala | Sebab | Perbaikan |
+|---|---|---|
+| Stack enam lapis di semua scene | Resep dipakai tanpa uji per lapis | Uji satu hipotesis per A/B; mute test per lapis |
+| Crash di tiap transisi | Tanda baca dipakai sebagai bumbu | Kembali ke anggaran impact skill 12 |
+| Swell membesar lalu hilang | Tidak ada perubahan keadaan sesudahnya | Swell wajib A→B; tanpa B, hapus |
+| Penekanan kabur | Dua kategori impact tidak terbedakan | Labeli kategori dari bunyinya saja; gagal = satu kategori saja |
+| Informasi hilang di montage | Klip 3–5 frame membawa isi baru | Klip sangat pendek hanya untuk isi yang sudah dipahami |
+| "Menurut Sauvage…" di catatan | Status sumber dilupakan | Tulis "hipotesis dari pendekatan publik kreator, belum terverifikasi dari videonya" |
+| Tiga sumber lemah disebut konsensus | 13+15+16 saling menguatkan semu | Tiga sumber lemah tetap lemah; dasar tetap 12/14 |
+
+### Latihan uji
+
+1. **A/B dua impact.** Buat contoh 1 di atas pada materi sendiri.
+   Dengarkan tanpa label, jawab pertanyaan tertulisnya, catat keputusan
+   dan alasannya di decision log.
+2. **Swell atau diam.** Satu transisi keadaan: versi cut bersih+ambience
+   vs swell 0,8 / 1,5 / 2,5 detik. Catat durasi mana (bila ada) yang
+   membuat perubahan terasa disengaja tanpa terasa tempelan.
+3. **Batas baca 3–5 frame.** Sisipkan klip 3, 4, 5 frame berisi satu kata/
+   label baru di montage, putar untuk pendengar yang belum tahu isinya,
+   tanya kata apa yang terbaca. Hasilnya adalah batas empiris materimu —
+   catat, dan jangan generalisasi ke genre lain.

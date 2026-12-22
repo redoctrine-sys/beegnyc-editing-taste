@@ -220,6 +220,135 @@ ini; audio transition suara klik menjembatani kekosongan Movement.
 5. **Hapus-cut test** — untuk cut yang jawabannya kosong di semua faktor,
    coba gabungkan shot-nya; bila tidak ada yang rusak, cut memang tidak perlu.
 
+## Pendalaman operasional [hati-hati/opini editor]
+
+Bagian ini prosedur kerja penulis skill di atas empat nama chapter yang
+terverifikasi. Status sumber tidak naik karena pendalaman ini: tetap
+**`deskripsi_chapter_saja`**, isi video dan menit 8:40 tetap belum
+terverifikasi, dan tidak ada prosedur/angka di bawah yang boleh dikutip
+sebagai isi atau kata Tommy DeWitt. Angka-angkanya **angka uji awal [opini
+editor]**.
+
+### Langkah kerja terukur
+
+1. **Pilih cut yang diaudit.** Tandai hanya cut ragu dan cut besar
+   (pergantian bagian, reveal, punchline, perubahan emosi). Checklist ini
+   alat keputusan untuk sambungan penting, bukan prosesor semua cut.
+2. **Buat kandidat titik cut.** Untuk sambungan yang dipersengketakan, buat
+   2–3 kandidat: titik sekarang, satu lebih awal, satu lebih lambat
+   (geseran awal uji ±6 dan ±12 frame dari titik sekarang **[opini
+   editor]**). Kandidat yang hanya beda 1 frame jarang mengubah faktor
+   mana pun secara terasa.
+3. **Isi tabel empat faktor per kandidat.** Satu kalimat pendek per faktor
+   (Movement, Rhythm, Story, Emotion), termasuk jawaban jujur "tidak
+   dilayani". Tanda bantu boleh dipakai — kuat / lemah / tidak dilayani —
+   tetapi **jangan dijumlahkan** menjadi skor total atau gerbang
+   lulus/gagal; faktor-faktor ini pertimbangan kualitatif, bukan mata uang.
+4. **Putar tiga mode.** Tanpa suara (Movement+Story), hanya suara (Rhythm),
+   utuh (Emotion). Catat di mode mana kegagalan terlihat; kegagalan yang
+   tidak bisa ditunjuk modenya biasanya belum terdiagnosis.
+5. **A/B tanpa label bila memungkinkan.** Putar dua kandidat bergantian,
+   pilih yang rasanya benar sebelum melihat tabelnya lagi **[opini
+   editor]**. Bila pilihan mata bertentangan dengan tabel, yang dicatat
+   adalah alasannya — tabel tidak mengalahkan mata, dan mata tidak
+   membatalkan kewajiban mencatat pengorbanan.
+6. **Catat pengorbanan.** Faktor yang menang, faktor yang dikorbankan,
+   alasan A/B. Catatan ini yang membuat keputusan berikutnya konsisten,
+   bukan ingatan editor.
+
+### Contoh sebelum–sesudah [contoh buatan]
+
+Wawancara pengrajin, sambungan wajah → tangan bekerja. Sebelum: cut tepat
+di akhir kata "…tiga puluh tahun". Movement menyambung, Rhythm jatuh di
+napas, Story maju — tetapi senyum kecil sesudah kalimat terpotong sebelum
+mendarat, dan momen terasa datar tanpa jelas sebabnya.
+
+Sesudah, tiga kandidat dibandingkan:
+
+| Kandidat | Movement | Rhythm | Story | Emotion |
+|---|---|---|---|---|
+| Tepat di akhir kata | kuat | kuat (napas) | kuat | tidak dilayani: senyum terpotong |
+| +12 frame | kuat | lemah: sedikit lewat napas | kuat | kuat: senyum mendarat, lalu tangan |
+| +36 frame | lemah: pandangan sudah lepas dari arah tangan | lemah | kuat | lemah: rasa sudah lewat, jadi jeda kosong |
+
+Dipilih +12 frame: mengorbankan sedikit Rhythm demi Emotion **[hati-hati:
+hipotesis penimbang di bagian Workflow, diuji A/B per sambungan, bukan
+ajaran video]**. Angka frame-nya contoh buatan untuk menunjukkan cara
+membandingkan, bukan resep durasi reaksi.
+
+### Angka uji [opini editor]
+
+| Metrik | Cara ukur | Target awal uji | Bila gagal |
+|---|---|---|---|
+| Kandidat per sambungan ragu | Jumlah titik cut alternatif yang benar-benar diputar | 2–3 kandidat | Buat kandidat lebih awal/lambat; satu kandidat bukan keputusan, itu kebiasaan |
+| Jawaban empat faktor | Cut besar dengan empat jawaban tertulis, termasuk "dikorbankan karena…" | Semua cut besar yang diaudit | Isi tabel sebelum polish; jawaban kosong adalah data |
+| Mode kegagalan tertunjuk | Kegagalan faktor disebut modenya (bisu/suara saja/utuh) | Tiap kegagalan punya mode | Putar ulang tiga mode; jangan perbaiki yang belum terdiagnosis |
+| Pengorbanan tercatat | Sambungan dipersengketakan dengan faktor menang/kalah + alasan A/B | Semua yang dipersengketakan | Catat di decision log saat itu juga |
+| Atribusi bersih | Kalimat "menurut Tommy DeWitt" di catatan edit | Nol, selain judul/nama chapter/timestamp chapter | Hapus atribusi karangan; ganti tag [hati-hati]/[opini editor] |
+
+Tidak ada angka uji untuk "berapa lama reaksi ditahan" atau "faktor mana
+yang harus menang": keduanya belum terverifikasi dari sumber dan memang
+keputusan per sambungan.
+
+### Decision tree
+
+```text
+Sambungan terasa asal/janggal?
+├─ Isi tabel empat faktor untuk titik cut sekarang.
+│  ├─ Semua faktor kosong/lemah → geser atau hapus cut; bila semua
+│  │   kandidat juga kalah, shot-nya yang kurang, bukan titik cut-nya.
+│  └─ Ada faktor kuat, ada yang kalah → faktor mana yang kalah?
+│       ├─ Movement → mata melompat? Perbaiki arah/posisi, atau terima
+│       │   bila orientasi penonton tidak hilang dan faktor lain menang.
+│       ├─ Rhythm → cut tidak di aksen dan tidak di napas? Geser ke
+│       │   aksen/akhir frasa terdekat, lalu cek faktor lain tidak rusak.
+│       ├─ Story → shot B mengulang informasi A? Hapus/tukar urutan;
+│       │   menggeser frame tidak menyembuhkan cut dekorasi.
+│       └─ Emotion → reaksi/rasa terpotong? Uji kandidat lebih lambat
+│           dan A/B; jangan putuskan dari teori peringkat faktor.
+└─ Dua kandidat sama kuat di tabel → A/B tanpa label, mata yang memilih,
+    pengorbanan tetap dicatat.
+```
+
+### Checklist
+
+- [ ] Cut yang diaudit hanya yang ragu/besar, bukan semua cut mekanis.
+- [ ] 2–3 kandidat titik cut benar-benar diputar untuk sambungan ragu.
+- [ ] Tabel Movement/Rhythm/Story/Emotion terisi per kandidat, tanpa skor
+      total.
+- [ ] Tiga mode putar dijalankan; kegagalan tertunjuk modenya.
+- [ ] Faktor yang dikorbankan dan alasan A/B tercatat.
+- [ ] Tidak ada atribusi isi/peringkat faktor ke Tommy DeWitt melebihi
+      judul, nama chapter, dan timestamp chapter.
+- [ ] Angka views di judul tidak dipakai sebagai bukti metode.
+
+### Anti-pattern operasional
+
+- Memberi nilai angka per faktor lalu menjumlahkannya jadi gerbang —
+  jumlah yang rapi menyembunyikan pengorbanan yang sebenarnya keputusan.
+- Menggeser cut frame demi frame tanpa kandidat yang cukup jauh untuk
+  mengubah faktor mana pun, lalu menyebutnya A/B.
+- Memakai checklist untuk membenarkan cut yang sudah dipilih karena
+  disukai: tabel diisi sesudah keputusan, semua faktor tiba-tiba "kuat".
+- Mengorbankan Emotion terus-menerus demi kontinuitas sampai semua momen
+  datar, atau sebaliknya mengorbankan Movement sampai penonton kehilangan
+  orientasi — dua-duanya kegagalan menimbang, bukan kesetiaan pada faktor.
+- Menulis peringkat faktor di decision log seolah berasal dari video;
+  peringkat itu hipotesis **[hati-hati]** sampai isi video diverifikasi.
+
+### Latihan
+
+1. **Audit sepuluh cut.** Ambil assembly sendiri, pilih 10 cut besar, isi
+   tabel empat faktor. Tandai cut yang jawabannya kosong di semua faktor
+   dan uji hapus/gabung shot-nya.
+2. **Konflik disengaja.** Cari sambungan di mana kontinuitas dan reaksi
+   bertabrakan. Buat tiga kandidat, putar tiga mode, A/B tanpa label,
+   catat pengorbanannya. Ulangi pada sambungan lain dan periksa apakah
+   pilihanmu konsisten atau berubah karena alasan yang bisa disebut.
+3. **Atribusi bersih.** Periksa catatan edit lama: coret setiap kalimat
+   yang mengatribusikan isi ke tutorial yang belum ditonton, ganti dengan
+   tag [hati-hati]/[opini editor] yang jujur.
+
 ## Sumber
 
 - Tutorial 04: "My Edits Have 100M+ Views. Here's How I Know When to Cut" —

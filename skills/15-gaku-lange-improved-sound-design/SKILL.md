@@ -253,3 +253,133 @@ Praktik **[sintesis]**:
   pitch-shift bunyi tonal.
 - Skill **16 (Sauvage)** sama-sama belum terverifikasi dari videonya; dua
   sumber lemah tidak saling menguatkan menjadi aturan kuat.
+
+## Pendalaman operasional [hati-hati] [sintesis]
+
+Pengembangan operasional dari **nama dan urutan chapter** di atas ditambah
+praktik umum — **isi bab tetap belum terverifikasi** dan tidak ada detail
+di bawah ini yang boleh dikutip sebagai isi tutorial Gaku Lange. Angka
+adalah titik awal uji kami, bukan angka dari video.
+
+### Langkah kerja mengikuti urutan chapter
+
+1. **Radio Edit (0:21).** Susun VO/dialog utuh, potong jeda dan
+   pengulangan sampai narasi mengalir didengar saja. Tandai beat bunyi
+   (musik masuk/berubah, riser, impact, hening) dan kunci urutan emosi
+   per bagian. Putar tanpa gambar: struktur terdengar? Bila belum, jangan
+   lanjut.
+2. **Adjusting Stock SFX (3:38).** Untuk tiap bunyi stok: EQ (potong highs
+   menusuk, buang lows kotor, beri ruang mids dialog), level aksen di
+   bawah dialog/musik, trim ekor/awal yang tidak melayani beat, pitch
+   kecil agar tidak identik pack. Tidak ada bunyi mentah yang lolos.
+3. **Audio Track Mixer (6:02).** Buat bus per keluarga (VO, musik,
+   pad/ambience, whoosh, riser, impact, click/detail). Atur level relatif
+   antar-bus di bagian paling ramai lebih dulu; pasang EQ dasar/limiter
+   pengaman di bus, bukan disalin per klip. Pengecualian per klip dicatat.
+4. **Plugin (7:50).** Tulis masalahnya dulu (dialog kurang jelas? SFX
+   menusuk? ruang kering?), pilih satu alat, dengarkan bedanya dengan
+   bypass. Bedanya tidak terdengar = plugin dihapus.
+5. **Speed/Pitch (9:30).** Samakan massa bunyi dengan massa visual lewat
+   pitch sebelum mengganti bunyi; variasikan pengulangan kecil; sesudah
+   shift bunyi tonal, cek key terhadap musik (skill 13 [hati-hati]).
+6. **Panning (12:39).** Posisi bunyi mengikuti posisi sumber di layar;
+   gerak menyeberang = bunyi menyeberang; VO tetap tengah; musik/pad
+   lebar, aksen terarah; jangan pan ekstrem untuk bunyi penting.
+7. **Voiceover (14:06).** QC terakhir: tiap kata jelas tanpa menebak, di
+   headphone **dan** speaker ponsel. Musik/pad ducking mengikuti kalimat,
+   naik lagi di jeda antar-kalimat.
+
+### Angka uji (titik awal [sintesis], relatif terhadap puncak VO)
+
+| Bus / parameter | Titik awal uji | Catatan |
+|---|---|---|
+| VO/dialog | Referensi 0 | Puncak hierarki; semua bus lain relatif ke sini |
+| Musik di bawah VO | −12 s.d. −18 dB | Naik di jeda antar-kalimat adalah beat emosi |
+| Pad/ambience | −18 s.d. −24 dB | Fondasi terasa, tidak berebut kata |
+| Whoosh | −14 s.d. −20 dB | Massa mengikuti visual (skill 12) |
+| Riser | −14 s.d. −20 dB, naik menuju pelepasan | Di bawah kalimat penting: tunggu kalimat selesai |
+| Impact | Puncak boleh mendekati VO sesaat | Hanya momen peringkat atas; sesudahnya beri ruang |
+| Click/detail | −20 s.d. −28 dB | Terdaftar, tidak menuntut; cek headphone |
+| Pan aksen terarah | ±15–35% dari tengah | Titik awal; 100% hanya bila informasi tidak hilang di satu speaker |
+| Variasi pitch pengulangan | ±1 semitone (selaras skill 14) | Shift karakter 2–4 semitone = uji dengar; lebih besar ganti bahan |
+
+Angka ini titik mulai mixing, bukan target meter. Kriteria lolos tetap:
+kata jelas, hierarki konsisten awal–tengah–akhir, tidak ada keluarga
+bunyi yang tiba-tiba mendominasi.
+
+### Contoh sebelum–sesudah
+
+Contoh 1 — urutan kerja. Sebelum: visual dikunci dulu, musik dipotong
+paksa agar drop-nya pas, SFX mengejar beat yang sudah lewat, transisi
+terasa telat. Sesudah: radio edit mengunci VO+beat bunyi, timing visual
+disesuaikan mengejar beat; drop musik duduk di reveal karena memang di
+sana beat-nya dirancang.
+
+Contoh 2 — level per klip vs bus. Sebelum: 40 klip whoosh diatur satu-satu,
+whoosh menit ke-8 berteriak, "SFX terlalu ramai" berarti berburu klip.
+Sesudah: semua whoosh di satu bus −16 dB relatif VO; menurunkan aksen
+cukup satu fader; solo/mute bus membuat SFX-only test (skill 12) dan
+audio-only test (skill 14) satu klik.
+
+Contoh 3 — stock mentah vs diolah. Sebelum: whoosh pack mentah, highs
+menusuk, dikenali penonton sebagai bunyi pack yang sama di video lain.
+Sesudah: highs dilembutkan, trim ekor, pitch −2 semitone menyamakan massa
+dengan objek besar di layar, pan mengikuti arah gerak kiri→kanan. Bunyi
+yang sama, kini milik scene ini.
+
+### Decision tree masalah campuran
+
+```text
+Masalahnya di mana?
+├─ Struktur/beat tidak terdengar tanpa gambar
+│   └─► Kembali ke radio edit; plugin tidak menyelamatkan struktur
+├─ Satu keluarga bunyi terlalu keras/pelan di mana-mana
+│   └─► Atur bus keluarga itu, bukan klip satu-satu
+├─ Satu klip saja yang salah
+│   └─► Pengecualian per klip; catat sebagai pengecualian
+├─ Bunyi terasa mentah/dikenali sebagai pack
+│   └─► EQ + trim + pitch kecil; masih dikenali? ganti bahan/fungsi
+├─ Massa bunyi tidak cocok visual
+│   └─► Pitch turun (lebih besar) / naik (lebih kecil, hati-hati komedi)
+│       └─► Bunyi tonal? ──► cek key sesudah shift (skill 13)
+├─ Arah peristiwa tidak terbaca
+│   └─► Pan aksen mengikuti layar; VO tetap tengah; uji mata tertutup
+└─ Kata harus ditebak
+    └─► Turunkan musik/pad/SFX di bawah VO; ini gagal lolos pertama
+```
+
+### Checklist pra-render [hati-hati]
+
+- [ ] Radio test lolos: struktur cerita/emosi terdengar tanpa gambar.
+- [ ] Tidak ada stock SFX mentah; semua ter-EQ/trim/level/pitch seperlunya.
+- [ ] Level diatur per bus; konsisten di awal, tengah, akhir video.
+- [ ] Tiap plugin punya masalah tertulis dan lolos uji bypass.
+- [ ] Pitch/speed menyamakan massa bunyi-visual; shift tonal dicek key-nya.
+- [ ] Pan mengikuti layar, VO tengah, informasi penting aman di satu speaker.
+- [ ] VO jelas di headphone dan speaker ponsel, tanpa kata yang ditebak.
+- [ ] Tidak ada detail skill ini dikutip sebagai isi tutorial Gaku Lange.
+
+### Anti-pattern tambahan (gejala → sebab → perbaikan)
+
+| Gejala | Sebab | Perbaikan |
+|---|---|---|
+| Musik terpotong paksa, SFX telat | Visual dikunci sebelum struktur bunyi | Radio edit dulu; visual mengejar beat bunyi |
+| Level tidak konsisten antar-bagian | Mengatur per klip, bukan per bus | Bus per keluarga; atur di bagian paling ramai dulu |
+| Plugin bertumpuk, bunyi sama saja | Alat sebelum keputusan | Satu masalah, satu alat, uji bypass; hapus yang tak terdengar bedanya |
+| Bunyi artifisial/fals sesudah shift | Pitch-shift terlalu besar / tonal tanpa cek key | Shift kecil; cek key; lebih besar ganti bahan |
+| Peristiwa kiri berbunyi kanan/tengah datar | Panning tidak mengikuti layar | Pan aksen terarah; uji mata tertutup |
+| Informasi hilang di earbud sebelah | Pan ekstrem bunyi penting | Pan moderat; makna tidak boleh hanya dibawa posisi stereo |
+| VO tenggelam demi bunyi keren | Hierarki terbalik | VO referensi 0; turunkan bus lain sampai kata jelas |
+
+### Latihan [hati-hati]
+
+1. **Radio edit 60 detik.** Ambil VO mentah satu bagian. Potong jeda/
+   pengulangan, tandai beat bunyi, kunci urutan emosi — tanpa menyentuh
+   gambar. Putar untuk pendengar yang belum tahu isinya; lolos bila ia
+   bisa menceritakan ulang struktur emosinya.
+2. **Rebuild bus.** Ambil timeline jadi yang levelnya per klip. Pindahkan
+   ke bus per keluarga dengan angka titik awal di atas, tanpa mengubah
+   pilihan bunyi. Bandingkan konsistensi awal–tengah–akhir sebelum/sesudah.
+3. **Peta pan.** Satu scene dengan tiga peristiwa di posisi layar berbeda.
+   Atur pan aksennya, dengarkan mata tertutup dan dengan satu earbud.
+   Lolos bila arah terbaca dan tidak ada informasi yang hilang.
