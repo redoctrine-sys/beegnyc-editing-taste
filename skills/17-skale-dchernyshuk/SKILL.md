@@ -5,11 +5,13 @@ description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, 
 
 # 17 — Skale: Hook Curve Launch Script
 
+**Urutan akhir [sintesis]:** bukti/proof ditahan sampai terbaca, lalu CTA, lalu payoff — payoff sesudah CTA hanya bila CTA ≤2 detik. Hook di 05 = Drop+Reveal di 17.
+
 ## Sumber dan status
 - https://x.com/dchernyshuk/status/2132843830336700657
 - Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22 (sesi ini): fetch teks x.com terblokir kebijakan,
-  jadi isi post **tidak terverifikasi ulang** di sesi ini. Status di atas
+- Cek ulang 2026-12-22: fetch teks x.com terblokir kebijakan,
+  jadi isi post **tidak terverifikasi ulang** pada 2026-12-22. Status di atas
   bertumpu pada cek Chrome PC yang tercatat di repo, bukan cek baru.
 - Struktur yang tercatat dari cek itu: Hook Curve — drop → reveal → name →
   pain → demo → proof → CTA → payoff. Penjelasan tiap tahap, langkah,
@@ -177,3 +179,8 @@ Produk buatan: aplikasi yang mengubah foto struk jadi tabel pengeluaran.
    tahap itu dekorasi.
 4. **Janji test** — janji drop ditunjuk pembayarannya di payoff.
    Tidak ketemu = drop ditulis ulang.
+
+
+## Anggaran 60 detik [usulan uji]
+
+Penskalakan anggaran 30 detik di atas, bukan dari tutorial: Drop 0–4, Reveal+Name 4–9, Pain 9–18, Demo 18–42, Proof 42–52, CTA+Payoff 52–60. Uji di footage sendiri; demo boleh meminjam dari pain, proof tidak boleh dipotong sebelum terbaca.

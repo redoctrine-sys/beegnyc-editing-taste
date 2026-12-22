@@ -29,14 +29,14 @@ untuk status sumber → skill per tutorial hanya untuk topik yang sedang dikerja
 `templates/decision-log.md` saat mencatat keputusan. Tidak perlu membaca 22 skill
 sekaligus.
 
-| Tingkat sumber | Nomor | Boleh dipakai sebagai |
-|---|---|---|
-| `transkrip_penuh` | 01, 02, 05, 12, 14 | Aturan kuat |
-| Pendukung (`transkrip_penuh_QA`, `transkrip_breakdown_probable`) | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
-| Deskripsi/chapter/judul/ringkasan | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
-| Artikel terbaca penuh via cermin ber-ID sama, belum dicocokkan ke X asli (wawancara) | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
-| Cek live Chrome PC tercatat 2026-12-22, tidak terverifikasi ulang pada sesi sintesis | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat, bukan kutipan isi sumber |
-| Belum terbaca | 09, 16 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
+| Tingkat sumber | Kode status mentah | Nomor | Boleh dipakai sebagai |
+|---|---|---|---|
+| `transkrip_penuh` | `transkrip_penuh` | 01, 02, 05, 12, 14 | Aturan kuat |
+| Pendukung | `transkrip_penuh_QA`, `transkrip_breakdown_probable` | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
+| Deskripsi/chapter/judul/ringkasan | `deskripsi_chapter_saja`, `deskripsi_chapter_preview`, `judul_dan_studi_turunan`, `judul_deskripsi`, `ringkasan_pihak_ketiga`, `metadata_chapter` | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
+| Artikel terbaca penuh via cermin ber-ID sama, belum dicocokkan ke X asli (wawancara) | `artikel_terbaca_penuh_via_cermin` | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
+| Cek live Chrome PC tercatat 2026-12-22, tidak terverifikasi ulang pada sesi sintesis | `cek_live_chrome_pc` | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat, bukan kutipan isi sumber |
+| Belum terbaca | `kandidat_judul_saja`, `pendekatan_kreator_bukan_video` | 09, 16 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
 
 `transkrip_penuh_QA` berarti transkrip penuh ada tetapi videonya Q&A, bukan
 tutorial terstruktur, jadi lebih lemah dari `transkrip_penuh`. `ditonton_momen`
@@ -48,22 +48,30 @@ Presedensi bila beda: (1) status lebih kuat menang atas lebih lemah;
 detail dan batas pakai topiknya; (3) dua sumber kuat yang bertabrakan tidak
 dipilih diam-diam — catat konfliknya di decision log, pilih yang melayani beat
 video ini, dan tandai pilihan itu **[opini editor]**; (4) **[opini editor]**
-tidak pernah mengalahkan aturan kuat.
+tidak pernah mengalahkan aturan kuat; (5) bila tugas bergantung pada sumber lemah (mis. kerangka launch 17), pakai strukturnya sebagai rencana kerja, tandai **[hati-hati]** di decision log, dan jangan jadikan alasan menolak aturan kuat.
 
-Peta topik ke skill per tutorial: pacing/sequence/musik 01, flow/beat accent
-02, musik generik/narasi 03, checklist cut 04, beats/muted/hook 05, transisi
-bertujuan 06, match cut 07, kesederhanaan transisi 09, motion graphics 10,
-warna 11, palet SFX 12, pad/key 13, hierarki/kontras spektrum 14, radio
-edit/bus/panning 15. Skill 08 flow speed ramp, 17 Hook Curve, 18 retention/taste, 20 contact sheet, 21 profil gaya, 22 milestone; 19 prinsip rasa.
+Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
+
+| Tugas | Urutan skill |
+|---|---|
+| Launch/demo pendek, penonton bisu | 05 beats/muted/hook → 17 Hook Curve [hati-hati] → 02 flow/beat accent → 14 hierarki audio → 12 palet SFX |
+| Sambungan layar ↔ manusia | 04 checklist cut → 07 match cut / 06 transisi bertujuan → 02 aliran mata |
+| Pacing/sequence/musik | 01 → 02 → 03 pendukung |
+| Speed ramp/flow gerak | 08 [hati-hati] → 02 |
+| Transisi sederhana | 06 → 09 hipotesis → 07 |
+| Motion graphics/kode | 10 [hati-hati] → 11 warna pendukung |
+| Warna/grade | 11 pendukung, jangan menopang sendirian |
+| Sound design | 14 hierarki/kontras → 12 palet → 13 pad/key, 15 radio edit/bus/panning, 16 hipotesis |
+| Rasa/taste dan retensi | 18, 19 prinsip rasa [hati-hati] |
+| Audit referensi/breakdown | 20 contact sheet → 21 profil gaya → 22 milestone/counter [hati-hati] |
 
 ## Glosarium tag dan istilah
 
-- **[hati-hati]** prinsip dari sumber lemah. **[opini editor]** keputusan
+- **[hati-hati]** prinsip dari sumber lemah. **[usulan uji]** angka/anggaran buatan penulis untuk diuji, bukan dari tutorial. **[contoh buatan]** contoh karangan penulis. **[sintesis/opini editor]** gabungan sumber sekaligus keputusan penulis; perlakukan sebagai [opini editor]. **[opini editor]** keputusan
   penulis skill, bukan isi tutorial. **[sintesis]** gabungan beberapa sumber
   yang dinyatakan. **[hipotesis]/[inferensi]** dugaan yang wajib diuji di
   footage sendiri sebelum jadi kebiasaan.
-- **Beat**: perubahan tahu/rasa penonton. **Beat accent**: aksi/kata penting
-  mendarat di beat musik. **Chapter**: fase struktur video ini, bukan chapter
+- **Beat cerita**: perubahan tahu/rasa penonton. **Ketukan musik**: denyut lagu; jangan dicampur dengan beat cerita. **Beat accent**: aksi/kata penting mendarat di ketukan musik. **Drop/reveal/name/pain** [17]: klaim pembuka / bukti yang menjawabnya / nama konsep / masalah spesifik. **Dip waveform**: lekuk turun energi lagu tempat pergantian scene alami. **Attention box** [14]: rentang frekuensi yang sedang memimpin perhatian pendengar. **Figure-out** [20]: hal yang penonton simpulkan sendiri pada momen itu. **Time Remap** [08]: istilah After Effects untuk speed ramp/velocity. **Cek live Chrome PC**: pengecekan lewat browser di PC pemilik repo pada 2026-12-22, tercatat, tidak bisa diulang agent berikutnya. **Cermin publik**: salinan artikel ber-ID sama di situs lain, belum dicocokkan ke X asli. **Sesi sintesis**: sesi penulisan skill ini (2026-12-22). **Chapter**: fase struktur video ini, bukan chapter
   YouTube kecuali disebut begitu. **Radio edit**: susunan audio (VO/dialog +
   musik) yang sudah bercerita sebelum gambar dipoles. **Jangkar**: bentuk/
   gerak/posisi layar yang menyambung dua sisi cut. **Pop**: warna yang sengaja
@@ -241,10 +249,13 @@ Aturan harmoni dan campuran:
 - Emosi versus kontinuitas [04] peringkatnya belum terverifikasi. Jangan
   mengorbankan aliran mata demi emosi tanpa mencatat faktor yang dikorbankan
   di decision log.
+- Penonton bisu versus hierarki audio [14]: VO tetap primer di audio mix.
+  Yang berbalik hanya pembawa informasi — setiap informasi VO wajib punya
+  padanan visual/label [05]. Audio mix tidak berubah.
 
 ## Penonton bisu, VO, dan screen recording **[opini editor]**
 
-Bila kebanyakan penonton bisu, hierarki berbalik untuk gambar: beat wajib
+Bila kebanyakan penonton bisu, pembawa informasi berbalik: beat wajib
 terbaca dari visual + label pendek [05], VO menjadi penguat bagi yang
 menyalakan suara, bukan satu-satunya pembawa informasi. Informasi yang hanya
 ada di VO harus punya padanan visual atau label; caption penuh adalah pilihan
@@ -257,9 +268,21 @@ geraknya mengikuti aliran mata; sambungan layar ke b-roll dijembatani audio
 bridge atau jangkar bentuk; warna layar dinilai apa adanya, grade tidak
 menggeser warna UI yang bermakna.
 
+Resep video pendek ber-VO + screen recording + footage manusia **[opini editor, menyatukan 05/17/02/14]**:
+
+1. Tulis payoff satu kalimat dan rantai pertanyaan penonton.
+2. Skrip VO; baca keras-keras, potong kata yang gambar sudah katakan.
+3. Radio edit VO + musik; tandai beat accent dan hening.
+4. Rencanakan crop/zoom statis tiap shot layar sebelum assembly; kursor adalah subjek.
+5. Assembly: hook manusia/hasil → layar menjawab → pain → demo → proof ditahan → CTA singkat → payoff.
+6. Sambungan layar↔manusia: checklist 04, jangkar bentuk atau audio bridge; eyeline manusia menuntun ke titik layar berikutnya.
+7. Label pendek satu ide untuk tiap informasi VO; caption penuh bila distribusi menuntutnya, bukan pengganti beat visual.
+8. Grade tanpa menggeser warna UI bermakna; wajah di mid-tone bersih [11 pendukung].
+9. SFX seperlunya: click UI, riser ke proof, satu impact payoff [12, 14].
+10. QC: mute test, audio-only, SFX-only, small-screen; catat keputusan besar di decision log.
+
 Angka uji berikut **[opini editor]**, bukan gerbang dari tutorial: uji
-small-screen pada lebar ±360 px; hold reveal minimal selama labelnya selesai
-dibaca sekali; impact dihitung, bila terasa di semua momen berarti terlalu
+small-screen pada lebar ±360 px; hold reveal label N kata minimal N/3 detik + 1 detik [opini editor]; impact dihitung, bila terasa di semua momen berarti terlalu
 banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
 
 ## QC wajib

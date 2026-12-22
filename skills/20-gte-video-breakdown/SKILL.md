@@ -8,12 +8,12 @@ description: GTE video breakdown — metode contact sheet: bedah video jadi lemb
 ## Sumber dan status
 - https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379
 - Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22 (sesi ini, fetch teks halaman yang sama):
+- Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   terkonfirmasi judul "GTE video breakdown", catatan soal relaunch
   AI video labs, dan satu file video bernama "Breaking Down the GTE
   Polymarket Video Production Process.mp4". **Isi video itu tidak
   terbaca lewat fetch teks**, jadi metode contact sheet dan
-  figure-out di bawah tidak terverifikasi ulang di sesi ini; keduanya
+  figure-out di bawah tidak terverifikasi ulang pada 2026-12-22; keduanya
   bertumpu pada cek Chrome PC yang tercatat di repo.
 - Seluruh rincian operasional, angka, dan contoh di bawah
   [sintesis]/[usulan uji]; jangan kutip sebagai kata persis pembuatnya

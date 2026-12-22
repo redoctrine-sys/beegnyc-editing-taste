@@ -340,3 +340,6 @@ hanya di beat terbesar.
 Sampai cek itu dilakukan, skill ini adalah teknik terverifikasi di level
 "speed ramp dibentuk curve Time Remap" plus sintesis operasional berlabel
 — bukan ringkasan langkah tutorialnya.
+
+
+Catatan istilah: Time Remap adalah istilah After Effects; padanan di software lain adalah speed ramp/velocity. Skill ini tidak terikat software.

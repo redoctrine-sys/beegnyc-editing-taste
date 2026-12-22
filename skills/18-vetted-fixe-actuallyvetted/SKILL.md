@@ -8,8 +8,8 @@ description: VETTED Fixe — editing retention dan taste: menahan penonton denga
 ## Sumber dan status
 - https://x.com/actuallyvetted/status/2068044580822368455
 - Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22 (sesi ini): fetch teks x.com terblokir kebijakan,
-  jadi isi post **tidak terverifikasi ulang** di sesi ini. Status di atas
+- Cek ulang 2026-12-22: fetch teks x.com terblokir kebijakan,
+  jadi isi post **tidak terverifikasi ulang** pada 2026-12-22. Status di atas
   bertumpu pada cek Chrome PC yang tercatat di repo, bukan cek baru.
   Kemiripan label dengan sumber 19 bukan bukti isi keduanya berhubungan.
 - Isi yang tercatat dari cek itu: editing retention dan taste. Seluruh

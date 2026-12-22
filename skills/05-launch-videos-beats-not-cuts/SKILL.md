@@ -345,3 +345,6 @@ Shot demo panjang terasa "kurang dinamis"?
   vertikal vs 16:9 secara spesifik, hiring.
 - Thread asal daftar tutorial:
   https://x.com/beegnyc/status/2134363157141582132
+
+
+Catatan silang: hook di skill ini = Drop+Reveal di skill 17 [hati-hati].

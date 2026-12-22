@@ -28,3 +28,5 @@ tidak boleh ditulis sebagai aturan.
 - [ ] Small-screen test (lebar ponsel, teks dan subjek memimpin)
 - [ ] What-breaks test (hapus sementara tiap keputusan besar)
 - [ ] Hold hasil akhir cukup lama untuk didaftarkan penonton
+
+Contoh tambahan: sambungan layar → manusia — jangkar posisi kursor ke eyeline, sumber 04 hati-hati, faktor dikorbankan: kontinuitas ruang. Contoh sumber lemah: kerangka launch dari 17 · hati-hati, dipakai sebagai rencana kerja, bukan aturan kuat.

@@ -8,7 +8,7 @@ description: Whop 2b video breakdown (label sumber; "2b" bukan klaim $2B terveri
 ## Sumber dan status — baca sebelum memakai
 - https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6
 - Status tercatat: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22 (sesi ini, fetch teks halaman yang sama):
+- Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   halaman hanya memuat judul "Whop 2b video breakdown" dan satu file
   video bernama "Behind the Scenes of the Warp Ad Project.mp4".
   **Tidak ada teks milestone, counter, atau angka $2B yang terbaca**,

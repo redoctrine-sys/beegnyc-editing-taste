@@ -8,12 +8,12 @@ description: GTA video breakdown — prompt replikasi gaya: profil konteks gaya 
 ## Sumber dan status
 - https://quickest-seed-e77.notion.site/GTA-video-breakdown-23801074825d80b6b155f1571f27f653
 - Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22 (sesi ini, fetch teks halaman yang sama):
+- Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   terkonfirmasi satu file video bernama "Creating engaging GTA cuts
   (1).mp4" dan satu heading "Style replicating context profile".
   **Isi video dan isi profil di bawah heading itu tidak terbaca lewat
   fetch teks**, jadi rincian template di bawah tidak terverifikasi
-  ulang di sesi ini; ia bertumpu pada cek Chrome PC yang tercatat.
+  ulang pada 2026-12-22; ia bertumpu pada cek Chrome PC yang tercatat.
 - Seluruh template, angka, dan contoh di bawah [sintesis]/[usulan uji];
   jangan kutip sebagai isi profil sumber dan jangan sebut angka di
   skill ini sebagai angka sumber. "GTA" di sini nama label sumber;
