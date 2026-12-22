@@ -10,12 +10,14 @@ dan frame pertama B (subjek, arah gerak, titik mata). **Alasan** = kenapa
 pilihan ini melayani beat. **What breaks** = apa yang rusak bila dihapus.
 **Faktor dikorbankan** = Movement/Rhythm/Story/Emotion yang kalah [04].
 **Audio** = bunyi yang masuk/keluar/melintasi cut. **Sumber + status** =
-format `02 · transkrip_penuh` atau `06 · hati-hati` atau `opini editor`.
+format `02 · Kuat` atau `06 · Hati-hati` atau `opini editor` — tingkatnya
+salin dari `skills/beegnyc-editing-taste/references/status-sumber.md`,
+satu-satunya sumber kebenaran status; jangan menulis kode status sendiri.
 
 | Beat | Sebelum | Sesudah | Cut/transisi | Dua sisi cut | Alasan | What breaks bila dihapus | Faktor dikorbankan | Audio | Sumber + status |
 |---|---|---|---|---|---|---|---|---|---|
-| Hook ke masalah | Belum tahu masalahnya | Tahu siapa yang repot | Cut di tengah gerakan | A: tangan meraih alat, gerak ke kanan. B: wajah menoleh ke kanan | Gerak menyambung, mata tidak mencari ulang | Cut terasa lompat, sebab-akibat putus | — | Musik melintasi cut | 02 · transkrip_penuh |
-| Bukti hasil | Ragu cara ini bekerja | Melihat hasil sebelum/sesudah | Hold + volume musik turun | A: layar proses. B: hasil ditahan, label pendek | Perubahan audio adalah beat; hold memberi waktu mendaftar | Reveal lewat sebelum terbaca | Rhythm | Musik turun, hening singkat | 05 · transkrip_penuh |
+| Hook ke masalah | Belum tahu masalahnya | Tahu siapa yang repot | Cut di tengah gerakan | A: tangan meraih alat, gerak ke kanan. B: wajah menoleh ke kanan | Gerak menyambung, mata tidak mencari ulang | Cut terasa lompat, sebab-akibat putus | — | Musik melintasi cut | 02 · Kuat |
+| Bukti hasil | Ragu cara ini bekerja | Melihat hasil sebelum/sesudah | Hold + volume musik turun | A: layar proses. B: hasil ditahan, label pendek | Perubahan audio adalah beat; hold memberi waktu mendaftar | Reveal lewat sebelum terbaca | Rhythm | Musik turun, hening singkat | 05 · Kuat |
 
 Contoh di atas contoh bentuk, bukan aturan isi. Baris bersumber status lemah
 tidak boleh ditulis sebagai aturan.

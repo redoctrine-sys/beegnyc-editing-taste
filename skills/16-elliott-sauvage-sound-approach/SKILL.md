@@ -3,28 +3,38 @@ name: 16-elliott-sauvage-sound-approach
 description: Pendekatan sound Elliott Sauvage dari materi publik kreatornya — stack ambience, whoosh, click, build, crash, swell dan dua kategori impact; BUKAN isi video yang ditunjuk link, judul dan momen belum terverifikasi, tidak boleh menjadi dasar aturan.
 ---
 
-# 16 — Elliott Sauvage, Pendekatan Sound [belum terverifikasi dari videonya]
+# 16 — Elliott Sauvage, Pendekatan Sound
 
-## Sumber dan status jujur — baca dulu, ini yang terpenting
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Stack bunyi yang dilaporkan dari materi publik kreatornya (ambience, whoosh, click, build, crash, swell, dua kategori impact) — hipotesis uji, bukan isi video sumber dan bukan dasar aturan |
+| Kapan pakai | Menguji apakah lapisan ambience kontinu + impact ganda membuat montage terasa hidup di satu ruang |
+| Use case | Montage travel energi tinggi diuji dua versi: dengan dan tanpa ambience tidak putus di bawah whoosh/click/crash |
+| Input | Montage uji dua versi dan satu hipotesis lapisan bunyi yang diuji per giliran |
+| Output | Hasil uji dengar per lapisan (diterima/ditolak dari hasil, dicatat sebagai opini editor bila dipakai); kalah dari 12/14 bila bertabrakan |
+| Skill terkait | 14/12 aturan kuat pembanding uji |
+| Status sumber | Baris 16 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=1SzotB2c7m8&t=646s
 - Momen yang ditunjuk link: **10:46**.
-- Status verifikasi: **`pendekatan_kreator_bukan_video`**.
 - **Judul video belum terverifikasi.** Kandidat judul "The Key to Powerful
   Film Moments" belum terbukti adalah video ini. Isi momen 10:46 belum
   terbaca.
 - Yang tercatat di bawah ini adalah **pendekatan publik kreatornya dari
   materi lain** (contoh-contoh yang terbaca: air terjun, ND filter, setir
   flicker, danau, underwater), **bukan bukti isi video yang ditunjuk link**.
-- Daftar sumber repo: [`../beegnyc-editing-taste/references/22-tutorial.md`](../beegnyc-editing-taste/references/22-tutorial.md)
+- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Konsekuensi status, tanpa pengecualian:
   - Skill ini **tidak boleh menjadi dasar aturan** editing.
   - Jangan mengutipnya sebagai "Elliott Sauvage mengajarkan X di video ini".
   - Fungsinya hanya dua: (1) mencatat pendekatan yang dilaporkan agar tidak
     hilang, (2) menyediakan hipotesis yang boleh **diuji** pada video
     sendiri dan dinilai dari hasil ujinya, bukan dari otoritas sumbernya.
-  - Bila hipotesis di sini bertabrakan dengan skill 12/14 yang berstatus
-    `transkrip_penuh`, skill 12/14 yang menang.
+  - Bila hipotesis di sini bertabrakan dengan skill 12/14 yang tingkatnya Kuat di registry status, skill 12/14 yang menang.
 - Promosi Lens Distortions/Firefly dan konteks travel/commercial/iklan
   olahraga dari materi kreator tidak diambil.
 - Untuk menaikkan status: tonton video ini langsung, verifikasi judul dan
@@ -64,7 +74,7 @@ Di bawah ini cara menguji tiap lapisan pada video sendiri. Semua
 Layer tanpa ambience/music bed terasa tempelan: SFX melayang di ruang
 hampa. Hipotesisnya: ambience dasar yang kontinu melewati cut membuat
 whoosh/click/crash terasa hidup di tempat yang sama. Ini sejalan dengan
-ambience ring out skill 14 (`transkrip_penuh`) — di titik ini hipotesis
+ambience ring out skill 14 (tingkat Kuat di registry status) — di titik ini hipotesis
 Sauvage hanya menggemakan sumber yang lebih kuat, jadi pakai skill 14
 sebagai dasarnya.
 
@@ -74,7 +84,7 @@ spektrum.
 
 ### Whoosh gerak + click momen kunci [hipotesis]
 
-Pembagian tugas yang sama dengan palet skill 12 (`transkrip_penuh`): whoosh
+Pembagian tugas yang sama dengan palet skill 12 (tingkat Kuat di registry status): whoosh
 untuk perpindahan, click untuk detail yang harus terdaftar tanpa menghentikan
 aliran — gerbang terbuka, item pertama muncul, mekanisme terkunci, label
 menyala. Pakai skill 12 sebagai dasar; bagian ini tidak menambah aturan baru.
@@ -170,32 +180,32 @@ membawa informasi yang belum diketahui penonton, informasi itu hilang.
 
 ## Hubungan dengan skill sound lain
 
-- Skill **12 (Tim Runia, `transkrip_penuh`)** adalah dasar palet
+- Skill **12 (Tim Runia, (tingkat Kuat di registry status)** adalah dasar palet
   whoosh/riser/impact/click; stack di sini hanya variasi hipotetisnya.
-- Skill **14 (Skymography, `transkrip_penuh`)** adalah dasar hierarki,
+- Skill **14 (Skymography, (tingkat Kuat di registry status)** adalah dasar hierarki,
   ambience, dan kontras spektrum.
-- Skill **13 (Balladarez, `ringkasan_pihak_ketiga`)** dan **15 (Gaku Lange,
-  `metadata_chapter`)** sama-sama hati-hati; ketiganya tidak saling
+- Skill **13 (Balladarez, tingkat Hati-hati di registry status)** dan **15 (Gaku Lange,
+  tingkat Hati-hati di registry status)** sama-sama hati-hati; ketiganya tidak saling
   menguatkan.
 - Skill ini menunggu verifikasi langsung sebelum boleh naik kelas.
 
 ## Pendalaman operasional: protokol uji hipotesis [hipotesis]
 
 Bagian ini **bukan** pendalaman aturan. Status sumber tidak berubah:
-`pendekatan_kreator_bukan_video`, judul dan momen 10:46 belum terverifikasi,
+tingkat Bukan dasar aturan di registry status, judul dan momen 10:46 belum terverifikasi,
 skill ini tidak boleh menjadi dasar aturan/checklist wajib/gerbang QC.
 Yang diperdalam di sini hanya cara **menguji** hipotesisnya pada video
 sendiri dan mencatat hasilnya. Angka bertanda [dilaporkan] berasal dari
 pendekatan publik yang tercatat di badan skill; angka lain titik awal uji
 kami. Hasil uji — bukan otoritas sumber — yang menentukan dipakai/tidak.
 
-### Langkah kerja uji (per hipotesis, satu per satu)
+### Workflow — langkah kerja uji (per hipotesis, satu per satu)
 
 1. **Pilih satu hipotesis saja** (ambience kontinu, dive-bomb→crash,
    swell transisi, dua kategori impact, klip 3–5 frame). Menguji stack
    enam lapis sekaligus membuat sebab-akibat tidak terbaca.
 2. **Cek konflik dulu**: bila hipotesis bertabrakan dengan skill 12/14
-   (`transkrip_penuh`), keputusan 12/14 yang dipakai dan konfliknya
+   (tingkat Kuat di registry status), keputusan 12/14 yang dipakai dan konfliknya
    dicatat — uji tidak jalan untuk mengalahkan sumber terverifikasi.
 3. **Buat versi A/B pada potongan yang sama** (15–30 detik cukup):
    A = cara sekarang menurut skill 12/14, B = dengan hipotesis.
@@ -248,7 +258,7 @@ skill) — pada 100–208 ms informasi baru hilang, sepadat apa pun bunyinya.
 
 ```text
 Hipotesis dari skill ini mau dipakai?
-├─ Bertabrakan dengan skill 12/14 (transkrip_penuh)?
+├─ Bertabrakan dengan skill 12/14 (tingkat Kuat)?
 │   └─► Ya ──► pakai 12/14, catat konflik, berhenti
 ├─ Membawa informasi baru yang harus dibaca (klip 3–5 frame)?
 │   └─► Ya ──► tolak sebagai default; gambar harus sempat terdaftar
@@ -297,3 +307,17 @@ render — menjadikannya gerbang melanggar batas status skill ini.
    label baru di montage, putar untuk pendengar yang belum tahu isinya,
    tanya kata apa yang terbaca. Hasilnya adalah batas empiris materimu —
    catat, dan jangan generalisasi ke genre lain.
+
+## Tabel konflik 16 vs 12/14 [sintesis]
+
+| Hipotesis 16 | Aturan pembanding | Yang menang |
+|---|---|---|
+| Ambience tidak putus | 14: ambience/ring out menyambung shot | Prinsip 14; 16 tidak menambah otoritas |
+| Impact ganda punchy+atmosferik | 12: impact tanda baca, dianggarkan hemat | 12; impact ganda hanya lolos lewat uji A/B |
+| Build/crash di banyak momen | 14: attention box, visual cepat = audio menipis | 14 |
+| Klip 3–5 frame | 12/14: informasi baru butuh waktu terbaca/terdengar | Ditolak sebagai default naratif |
+
+Prinsip tingkat Kuat di 12/14 menang atas hipotesis 16. Angka [sintesis]
+di 12/14 (anggaran impact, dB) boleh kalah oleh hasil uji dengar yang
+tercatat; prinsipnya tidak. **Tanpa waktu untuk uji A/B, default-nya
+menolak hipotesis 16** dan memakai 12/14 apa adanya.

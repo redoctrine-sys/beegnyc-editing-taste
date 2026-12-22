@@ -1,18 +1,27 @@
 ---
 name: 07-karl-shakur-match-cut
-description: Merancang match cut — jangkar bentuk/gerak/komposisi yang sama di posisi layar yang sama, dipotong saat gerakan berjalan. Dari tutorial 07 Karl Shakur yang baru terverifikasi di level judul plus studi turunan; momen persisnya belum terverifikasi.
+description: Merancang match cut — jangkar bentuk/gerak/komposisi yang sama di posisi layar yang sama, dipotong saat gerakan berjalan.
 ---
 
 # 07 — Match Cut (Karl Shakur)
 
-## Sumber dan status verifikasi
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Menyambung dua shot lewat jangkar bentuk/gerak/komposisi yang sama di posisi layar yang sama, dipotong di tengah gerakan |
+| Kapan pakai | Dua tempat/waktu/subjek paralel harus terasa satu gerakan mengalir |
+| Use case | Roda sepeda yang berputar diluruskan posisinya dengan roda bus; matahari terbenam menjadi lampu jalan menyala |
+| Input | Dua shot yang mau disambung dan kandidat jangkar bentuk/gerak/komposisinya |
+| Output | Pasangan shot terjangkar (posisi, skala, arah gerak cocok) yang lulus uji geser |
+| Skill terkait | 06 tujuan transisi · 02 aliran mata |
+| Status sumber | Baris 07 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Tutorial: *The PERFECT Match Cut Transition (Tutorial)* — Karl Shakur
 - URL: https://www.youtube.com/watch?v=CWb6ldBOhNE&t=184s
 - Momen yang ditunjuk link: 3:04 — **isi momen ini tidak terverifikasi**.
-- Status: `judul_dan_studi_turunan` — **lemah–sedang**. Definisi teknik di
-  bawah berasal dari judul video dan studi turunan pihak lain (Lemonbrand),
-  bukan dari menonton tutorialnya.
 - Yang tercatat dari studi turunan: match cut menyambung elemen yang sama
   bentuk/gerak/komposisinya di posisi layar yang sama, dan cut dilakukan
   saat gerakan masih berjalan. Contohnya roda bus yang diluruskan dengan
@@ -71,7 +80,7 @@ Uji ini murah dan menentukan: **uji geser**.
 Satu match cut cukup satu jangkar utama. Dua jangkar yang sama-sama menuntut
 cocok biasanya tidak ada yang cocok sempurna.
 
-## Prosedur [opini editor]
+## Workflow — prosedur [opini editor]
 
 1. **Pilih pasangan shot dari jangkarnya, bukan dari urutan cerita dulu.**
    Tulis: jangkar apa, di posisi layar mana, bergerak ke mana.

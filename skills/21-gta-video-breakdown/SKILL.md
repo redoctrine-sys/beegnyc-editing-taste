@@ -5,9 +5,20 @@ description: GTA video breakdown — prompt replikasi gaya: profil konteks gaya 
 
 # 21 — GTA: Style Replicating Prompt
 
-## Sumber dan status
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Profil konteks gaya tertulis (cut, kamera, warna, bunyi, teks, larangan) agar gaya bisa direproduksi editor/agent lain |
+| Kapan pakai | Seri bergaya tetap; delegasi ke editor/agent lain; gaya hanya hidup di kepala satu orang |
+| Use case | Seri mingguan yang produksinya bergantian tangan: profil satu halaman ditempel sebagai prompt sebelum edit |
+| Input | Contoh gaya yang mau direproduksi dan keputusan cut/kamera/warna/bunyi/teksnya |
+| Output | Profil gaya ≤1 halaman berisi keputusan yang bisa dilanggar + hasil uji buta (potongan baru dikenali satu dunia) |
+| Skill terkait | 20 contact sheet · 09 grammar |
+| Status sumber | Baris 21 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/GTA-video-breakdown-23801074825d80b6b155f1571f27f653
-- Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   terkonfirmasi satu file video bernama "Creating engaging GTA cuts
   (1).mp4" dan satu heading "Style replicating context profile".
@@ -56,7 +67,7 @@ kata sifat ("dinamis", "sinematik"). Baris yang tidak bisa dilanggar
 tidak mengarahkan siapa pun. Tiap aturan menunjuk frame contoh
 (contact sheet skill 20); aturan tanpa penunjuk ditandai [dugaan].
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 1. **Pilih contoh yang mewakili**, bukan yang terbaik: 2–3 video/potongan
    yang gayanya memang mau dipertahankan, termasuk bagian biasa saja.
    Profil dari satu video terbaik menghasilkan gaya yang tidak bisa

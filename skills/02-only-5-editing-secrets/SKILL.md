@@ -5,6 +5,18 @@ description: Flow, beat accent, audio-first, pacing denyut, dan assembly sebelum
 
 # 02 — The ONLY 5 Editing Secrets You Need to Tell Any Story (Tim Runia)
 
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Flow aliran mata, beat accent (aksi mendarat di beat, bukan cut di beat), audio sebelum klip, pacing berdenyut, assembly sebelum polish |
+| Kapan pakai | Cut mekanis mengikuti beat; mata penonton tersesat antar-shot; pacing datar; polish mendahului bentuk cerita |
+| Use case | Explainer ber-VO yang tiap cut-nya jatuh tepat di beat musik sampai terasa seperti metronom |
+| Input | Assembly kasar atau daftar shot, audio skeleton (VO/musik), beat yang harus dilayani |
+| Output | Audio skeleton (VO/musik/SFX penanda) + assembly kasar mengikuti aksen + hasil audit aliran mata per pasangan shot |
+| Skill terkait | 01 sequence · 04 titik cut · 14 hierarki audio |
+| Status sumber | Baris 02 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
 Inti skill ini: flow bukan cut on beat. Cut yang baik mengikuti aliran mata
 penonton; beat musik dipakai sebagai tempat aksi mendarat (beat accent),
 bukan sebagai perintah memotong kamera. Audio diletakkan sebelum klip,
@@ -315,16 +327,12 @@ Bentuk belum ketemu tapi edit sudah dipoles?
    musik sesaat sebelumnya. A/B dengan versi musik penuh; catat apakah
    momennya membesar atau justru terasa putus.
 
-## Sumber
+## Sumber dan batas klaim
 
 - Tutorial 02: "The ONLY 5 Editing Secrets You Need to Tell Any Story" —
   Tim Runia.
 - Link persis: https://www.youtube.com/watch?v=dhpazqW_OaU&t=529s
 - Timestamp momen yang ditunjuk link: **8:49**.
-- Status verifikasi: **`transkrip_penuh`** — isi dibaca dari transkrip
-  penuh, boleh menjadi dasar aturan. Batasnya: pengelompokan "empat gugus
-  keputusan" adalah cara skill ini menyusun isi terbaca; daftar persis lima
-  butir versi kreator tidak diklaim di sini.
 - Tidak diwarisi dari sumber: sponsor stem separation, story starter kit.
 - Thread asal daftar tutorial:
   https://x.com/beegnyc/status/2134363157141582132

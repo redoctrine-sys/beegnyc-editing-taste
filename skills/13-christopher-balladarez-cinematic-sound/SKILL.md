@@ -1,21 +1,32 @@
 ---
 name: 13-christopher-balladarez-cinematic-sound
-description: Sound design sinematik Christopher Balladarez menurut ringkasan pihak ketiga — pad sebagai fondasi emosi, tonal riser, SFX dan lagu dijaga se-key, lagu tidak dipakai utuh; prinsip hati-hati, bukan aturan kuat.
+description: Sound design sinematik Christopher Balladarez — pad sebagai fondasi emosi, tonal riser, SFX dan lagu dijaga se-key, lagu tidak dipakai utuh.
 ---
 
-# 13 — Christopher Balladarez, Sound Design Sinematik [hati-hati]
+# 13 — Christopher Balladarez, Sound Design Sinematik
 
-## Sumber dan status jujur — baca dulu
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Pad berkelanjutan sebagai fondasi emosi, tonal riser, SFX dan lagu dijaga se-key, lagu tidak dipakai utuh (prinsip hati-hati dari ringkasan pihak ketiga) |
+| Kapan pakai | Emosi scene jatuh ke nol di antara peristiwa; bunyi tonal terasa fals terhadap musik |
+| Use case | Film lanskap drone pegunungan: pad hangat menahan rasa kagum antar-shot, riser tonal membangun menuju reveal puncak |
+| Input | Keadaan emosi tiap bagian, key musik, momen besar yang butuh pelepasan |
+| Output | Lapisan pad per keadaan emosi + riser se-key yang mendarat di momen besar + lagu yang diolah mengikuti struktur narasi |
+| Skill terkait | 14 hierarki · 12 palet · 15 radio edit |
+| Status sumber | Baris 13 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=MrDjaN-Fos0&t=286s
 - Momen yang ditunjuk link: **4:46**.
-- Status verifikasi: **`ringkasan_pihak_ketiga`**.
 - Judul kandidat "Cinematic sound design, from start to finish" **belum
   terikat pasti ke ID video ini**, dan isi momen 4:46 **belum terverifikasi**
   dari video itu sendiri. Yang terbaca adalah ringkasan pihak ketiga tentang
   pendekatan kreatornya, dengan contoh visual footage gunung/satwa/lanskap
   dan timeline Resolve bertrack Pad/Riser menurut ringkasan tersebut.
-- Daftar sumber repo: [`../beegnyc-editing-taste/references/22-tutorial.md`](../beegnyc-editing-taste/references/22-tutorial.md)
+- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Konsekuensi status: isi skill ini adalah **prinsip hati-hati**, bukan
   aturan kuat dan bukan kutipan Balladarez. Jangan mengatribusikan kalimat
   atau teknik spesifik di bawah ini kepadanya. Butir **[sintesis]** adalah
@@ -156,7 +167,7 @@ Urutan uji yang disarankan **[sintesis]**:
 
 Teori adalah alat diagnosis saat emosi gagal, bukan hakim di atas emosi.
 
-## Workflow ringkas [hati-hati]
+## Workflow — ringkas [hati-hati]
 
 1. Petakan keadaan emosi per bagian; tentukan pad fondasinya.
 2. Catat key lagu/pad per bagian sebelum memilih SFX tonal.
@@ -210,7 +221,7 @@ Teori adalah alat diagnosis saat emosi gagal, bukan hakim di atas emosi.
 Bagian ini pengembangan operasional kami dari prinsip ringkasan pihak
 ketiga di atas — **bukan isi tutorial, bukan kutipan Balladarez**. Status
 sumber tidak berubah karena bagian ini ditambah: tetap
-`ringkasan_pihak_ketiga`, judul kandidat dan momen 4:46 tetap belum
+tingkat Hati-hati di registry status, judul kandidat dan momen 4:46 tetap belum
 terverifikasi. Angka di bawah titik awal uji, bukan angka dari sumber.
 
 ### Langkah kerja per bagian video

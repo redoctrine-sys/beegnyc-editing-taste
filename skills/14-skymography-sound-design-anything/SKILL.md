@@ -5,15 +5,25 @@ description: Sound design Skymography — attention box visual+audio, hierarki d
 
 # 14 — How To Sound Design ANYTHING (Skymography)
 
-## Sumber dan status jujur
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Attention box visual+audio, hierarki dialog > musik > SFX, kontras spektrum lows/mids/highs antar-bagian, timing mengikuti ritme terdengar |
+| Kapan pakai | VO tertutup SFX; semua bagian sama keras; visual dan audio sama-sama penuh terus |
+| Use case | Dokumenter ber-VO dengan montage ramai: saat visual cepat audio menipis, bass ditahan sampai momen kontak |
+| Input | Peta momen primer (dialog/VO) vs aksen, bagian-bagian video dan profil energinya |
+| Output | Peta hierarki per momen + profil spektrum per bagian (pembuka tipis → momen besar penuh → aftermath berdering hilang) |
+| Skill terkait | 12 palet · 13 pad/key · 15 workflow |
+| Status sumber | Baris 14 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=c0YINYT4Ozw&t=777s
 - Momen yang ditunjuk link: **12:57** — click shutter di-EQ muffled dan
   digeser satu frame mengikuti ritme yang terdengar, walau tidak persis di
   cut visual.
-- Status verifikasi: **`transkrip_penuh`**. Isi tutorial ini boleh menjadi
-  aturan kuat.
-- Daftar sumber repo: [`../beegnyc-editing-taste/references/22-tutorial.md`](../beegnyc-editing-taste/references/22-tutorial.md)
+- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Sponsor Artlist/masterclass dan contoh bunyi spesifik video ini tidak
   diambil sebagai aturan. Yang diambil adalah kerangka keputusannya.
 - Butir bertanda **[sintesis]** adalah pengembangan operasional dari prinsip
@@ -202,7 +212,7 @@ Aturan pakai **[sintesis]**:
 - Perubahan ambience adalah penanda perubahan tempat/waktu yang lebih halus
   dan lebih murah daripada efek transisi visual.
 
-## Workflow ringkas
+## Workflow — ringkas
 
 1. **Petakan attention box per bagian** — visual memimpin atau audio
    memimpin?

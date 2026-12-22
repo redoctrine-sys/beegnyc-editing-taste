@@ -5,6 +5,18 @@ description: Beats not cuts, keep story moving, hook sebelum produksi, dan keter
 
 # 05 — How You Should Actually Make Launch Videos (Y Combinator / Farza Majeed)
 
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Cerita yang bergerak lewat beat (bukan jumlah cut), hook diskrip sebelum produksi, keterbacaan muted saat scroll |
+| Kapan pakai | Video demo/produk/launch; video feed tanpa suara; edit sibuk cut cepat tapi penonton tetap pergi |
+| Use case | Demo aplikasi 30 detik yang harus terbaca bisu: hook hasil akhir → cara kerja → bukti dashboard, dalam satu shot pun sah |
+| Input | Produk/demo yang ditunjukkan, payoff satu kalimat, platform dan kondisi tonton (bisu/bersuara) |
+| Output | Rantai pertanyaan penonton + skrip hook yang dilatih + urutan beat yang lulus uji baca muted |
+| Skill terkait | 17 Hook Curve · 02 flow · 14/12 sound |
+| Status sumber | Baris 05 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
 Inti skill ini: **beats, not cuts**. Yang harus terus bergerak adalah
 cerita, bukan kamera. Penonton bertahan bukan karena cut-nya cepat, tetapi
 karena mereka terus bertanya "ini mau ke mana?" — dan video terus menjawab
@@ -330,17 +342,13 @@ Shot demo panjang terasa "kurang dinamis"?
    Rentang terpanjang tanpa beat baru dipotong atau diberi beat; bandingkan
    rasa videonya sebelum menambah efek apa pun.
 
-## Sumber
+## Sumber dan batas klaim
 
 - Tutorial 05: "This Is How You Should Actually Make Launch Videos" —
   Y Combinator / Farza Majeed.
 - Link persis: https://www.youtube.com/watch?v=v12aSIZIXUs&t=2001s
 - Timestamp momen yang ditunjuk link: **33:21** (format platform dan
   keterbacaan muted saat scroll).
-- Status verifikasi: **`transkrip_penuh`** — isi dibaca dari transkrip
-  penuh, boleh menjadi dasar aturan. Contoh visual Blackboard AI
-  (±2 detik terbaca muted) dan dashboard Stripe dicatat dari sumber
-  mentah; angka ±2 detik adalah pengamatan contoh, bukan gerbang universal.
 - Tidak diwarisi dari sumber: strategi launch/conversion, keputusan
   vertikal vs 16:9 secara spesifik, hiring.
 - Thread asal daftar tutorial:

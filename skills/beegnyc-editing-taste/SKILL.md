@@ -10,38 +10,24 @@ dokumenter, launch, iklan, vlog, motion graphics, atau explainer. Software
 tidak menentukan: Premiere, DaVinci, After Effects, Remotion, atau kode semua
 tunduk pada keputusan yang sama.
 
-Sumber dan status verifikasinya ada di `references/22-tutorial.md`. Dari 22
-sumber, 5 berstatus transkrip penuh (01, 02, 05, 12, 14) dan menjadi dasar
-aturan kuat. Sumber 03 (Q&A) dan 11 (probable) hanya pendukung, tidak
-menopang aturan sendirian. Sumber deskripsi/chapter/judul adalah prinsip
-hati-hati dan ditandai **[hati-hati]** di bawah. Status 08, 17, 18, 20–22
-tercatat dari cek live Chrome PC 2026-12-22 dan tidak terverifikasi ulang
-pada sesi sintesis — rincian operasionalnya [sintesis], prinsip hati-hati.
-Sumber 19 artikel terbaca penuh via cermin publik ber-ID sama, belum
-dicocokkan ke X asli. Kedalaman skill per tutorial bukan kedalaman
-sumbernya. Sumber belum terbaca tidak menjadi aturan. Butir tanpa sumber
-tutorial ditandai **[opini editor]**.
+Status verifikasi tiap sumber hanya dinyatakan di
+`references/status-sumber.md` — satu-satunya sumber kebenaran status.
+Skill ini tidak mengulang status per nomor; cek baris sumbernya di sana
+sebelum mengutip aturan. Butir bertanda **[hati-hati]** mengikuti tingkat
+sumbernya di registry itu. Butir tanpa sumber tutorial ditandai
+**[opini editor]**.
 
 ## Cara pakai dan presedensi
 
-Urutan baca agent baru: README repo → skill utama ini → `references/22-tutorial.md`
-untuk status sumber → skill per tutorial hanya untuk topik yang sedang dikerjakan →
+Urutan baca agent baru: README repo → skill utama ini → `references/status-sumber.md`
+untuk status sumber (satu-satunya sumber kebenaran) → skill per tutorial hanya untuk topik yang sedang dikerjakan →
 `templates/decision-log.md` saat mencatat keputusan. Tidak perlu membaca 22 skill
 sekaligus.
 
-| Tingkat sumber | Kode status mentah | Nomor | Boleh dipakai sebagai |
-|---|---|---|---|
-| `transkrip_penuh` | `transkrip_penuh` | 01, 02, 05, 12, 14 | Aturan kuat |
-| Pendukung | `transkrip_penuh_QA`, `transkrip_breakdown_probable` | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
-| Deskripsi/chapter/judul/ringkasan | `deskripsi_chapter_saja`, `deskripsi_chapter_preview`, `judul_dan_studi_turunan`, `judul_deskripsi`, `ringkasan_pihak_ketiga`, `metadata_chapter` | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
-| Artikel terbaca penuh via cermin ber-ID sama, belum dicocokkan ke X asli (wawancara) | `artikel_terbaca_penuh_via_cermin` | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
-| Cek live Chrome PC tercatat 2026-12-22, tidak terverifikasi ulang pada sesi sintesis | `cek_live_chrome_pc` | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat, bukan kutipan isi sumber |
-| Belum terbaca | `kandidat_judul_saja`, `pendekatan_kreator_bukan_video` | 09, 16 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
-
-`transkrip_penuh_QA` berarti transkrip penuh ada tetapi videonya Q&A, bukan
-tutorial terstruktur, jadi lebih lemah dari `transkrip_penuh`. `ditonton_momen`
-adalah status masa depan: momen yang ditunjuk link sudah benar-benar ditonton
-dan dicatat; sebelum itu status tidak boleh dinaikkan.
+Tingkat sumber (Kuat / Pendukung / Hati-hati / Bukan dasar aturan), kode
+status tiap nomor, dan izin pakainya hanya ada di
+`references/status-sumber.md`. Jangan menebak tingkat dari panjang skill
+per tutorial — kedalaman skill bukan kedalaman sumber.
 
 Presedensi bila beda: (1) status lebih kuat menang atas lebih lemah;
 (2) skill utama mengatur urutan kerja dan QC, skill per tutorial mengatur
@@ -55,15 +41,34 @@ Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 | Tugas | Urutan skill |
 |---|---|
 | Launch/demo pendek, penonton bisu | 05 beats/muted/hook → 17 Hook Curve [hati-hati] → 02 flow/beat accent → 14 hierarki audio → 12 palet SFX |
-| Sambungan layar ↔ manusia | 04 checklist cut → 07 match cut / 06 transisi bertujuan → 02 aliran mata |
+| Sambungan layar ↔ manusia | 04 checklist cut [hati-hati] → 07 match cut / 06 transisi bertujuan [hati-hati] → 02 aliran mata |
 | Pacing/sequence/musik | 01 → 02 → 03 pendukung |
 | Speed ramp/flow gerak | 08 [hati-hati] → 02 |
 | Transisi sederhana | 06 → 09 hipotesis → 07 |
 | Motion graphics/kode | 10 [hati-hati] → 11 warna pendukung |
 | Warna/grade | 11 pendukung, jangan menopang sendirian |
-| Sound design | 14 hierarki/kontras → 12 palet → 13 pad/key, 15 radio edit/bus/panning, 16 hipotesis |
+| Sound design | 14 hierarki/kontras → 12 palet → 13 pad/key [hati-hati], 15 radio edit/bus/panning [hati-hati], 16 hipotesis (bukan dasar aturan) |
 | Rasa/taste dan retensi | 18, 19 prinsip rasa [hati-hati] |
 | Audit referensi/breakdown | 20 contact sheet → 21 profil gaya → 22 milestone/counter [hati-hati] |
+
+## Kerangka baku 22 skill
+
+Semua skill per tutorial (01–22) memakai kerangka yang sama, agar agent baru
+selalu tahu di mana mencari apa tanpa membaca semuanya:
+
+1. **Kartu skill** — fungsi, kapan pakai, use case, input, output, skill
+   terkait, penunjuk status sumber.
+2. **Sumber dan batas klaim** — link/momen dan yang tidak boleh diklaim.
+   Statusnya sendiri hanya di `references/status-sumber.md`.
+3. **Prinsip / kapan pakai–jangan pakai** — keputusan inti skill itu.
+4. **Workflow** — langkah kerja berurutan.
+5. **Decision / decision tree** — cara memilih saat ragu.
+6. **Contoh sebelum–sesudah** dan **angka uji** — angka adalah titik mulai
+   [opini editor]/[usulan uji] kecuali dinyatakan dari sumber kuat.
+7. **Anti-pattern, checklist, latihan, QC** — cara memeriksa hasil sendiri.
+
+Urutan baca satu skill: kartu → workflow → QC. Buka bagian lain hanya bila
+keputusanmu mentok di sana.
 
 ## Glosarium tag dan istilah
 
@@ -274,12 +279,20 @@ Resep video pendek ber-VO + screen recording + footage manusia **[opini editor, 
 2. Skrip VO; baca keras-keras, potong kata yang gambar sudah katakan.
 3. Radio edit VO + musik; tandai beat accent dan hening.
 4. Rencanakan crop/zoom statis tiap shot layar sebelum assembly; kursor adalah subjek.
-5. Assembly: hook manusia/hasil → layar menjawab → pain → demo → proof ditahan → CTA singkat → payoff.
+5. Assembly: drop manusia bereaksi pada hasil → reveal layar menjawab → pain → demo → proof ditahan → CTA singkat → payoff. Manusia dulu karena wajah/reaksi terbaca bisu lebih cepat daripada UI; layar menjawab pertanyaan yang drop buka.
 6. Sambungan layar↔manusia: checklist 04, jangkar bentuk atau audio bridge; eyeline manusia menuntun ke titik layar berikutnya.
 7. Label pendek satu ide untuk tiap informasi VO; caption penuh bila distribusi menuntutnya, bukan pengganti beat visual.
 8. Grade tanpa menggeser warna UI bermakna; wajah di mid-tone bersih [11 pendukung].
-9. SFX seperlunya: click UI, riser ke proof, satu impact payoff [12, 14].
+9. SFX seperlunya: click UI, riser menuju proof, **satu impact besar di pendaratan proof** (bukan di payoff) [12, 14]; payoff ditutup ring out/hening, bukan impact kedua.
 10. QC: mute test, audio-only, SFX-only, small-screen; catat keputusan besar di decision log.
+
+Anggaran kata VO **[usulan uji]**: ±130–150 kata per menit bicara tenang,
+jadi video 60 detik ≈ 110–140 kata sesudah jeda hening/reveal dikurangkan;
+tulis di bawah itu, gambar dan label memikul sisanya. Caption vs label:
+label pendek adalah pembawa beat untuk penonton bisu; caption penuh hanya
+bila distribusi/aksesibilitas menuntutnya, dan bila keduanya tampil label
+dipindah agar tidak menumpuk caption — jangan tampilkan kalimat yang sama
+dua kali di layar kecil.
 
 Angka uji berikut **[opini editor]**, bukan gerbang dari tutorial: uji
 small-screen pada lebar ±360 px; hold reveal label N kata minimal N/3 detik + 1 detik [opini editor]; impact dihitung, bila terasa di semua momen berarti terlalu

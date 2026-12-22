@@ -5,13 +5,23 @@ description: Palet sound design 3+1 Tim Runia — whoosh untuk gerak, riser untu
 
 # 12 — The ONLY 3 Sound Effects You Need to Tell Any Story (Tim Runia)
 
-## Sumber dan status jujur
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Palet grammar bunyi 3+1: whoosh = gerak, riser = antisipasi, impact = penekanan, click = ketukan kecil; dipilih menurut massa, kecepatan, fungsi |
+| Kapan pakai | SFX diambil acak dari pack; tiap gerak berbunyi beda-beda; momen penting tidak punya tanda baca |
+| Use case | Explainer UI: panel meluncur (light whoosh), menuju reveal (riser), hasil muncul (impact), detail kecil terdaftar (click) |
+| Input | Daftar beat gerak/antisipasi/penekanan dan massa-kecepatan tiap gerakan |
+| Output | Peta fungsi bunyi per beat + pilihan whoosh sesuai massa/kecepatan gerak, konsisten sepanjang video |
+| Skill terkait | 14 hierarki · 13 pad/key · 15 bus |
+| Status sumber | Baris 12 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=JOm_EqBoW0M&t=584s
 - Momen yang ditunjuk link: **9:44** — demo hook hanya SFX sekitar **9:43–10:12**.
-- Status verifikasi: **`transkrip_penuh`**. Isi tutorial ini boleh menjadi
-  aturan kuat.
-- Daftar sumber repo: [`../beegnyc-editing-taste/references/22-tutorial.md`](../beegnyc-editing-taste/references/22-tutorial.md)
+- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Batas klaim: judul "only 3" adalah retorika. Palet nyatanya **3+1**
   (whoosh, riser, impact, plus clicks). Skill ini tidak mengklaim empat bunyi
   ini cukup untuk semua genre; klaimnya lebih sempit dan lebih berguna:

@@ -5,15 +5,24 @@ description: Kesederhanaan sebagai grammar transisi yang konsisten — dari tuto
 
 # 09 — Transisi Sederhana sebagai Grammar (aaronWORLDD)
 
-## Sumber dan status verifikasi
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Satu cara berpindah sederhana yang diulang konsisten mengalahkan variasi efek per shot (teknik persis sumber belum terverifikasi) |
+| Kapan pakai | Tiap perpindahan memakai efek berbeda; video terasa kumpulan klip dari editor berbeda |
+| Use case | Seri tutorial mingguan: lanjut aksi selalu cut di gerakan, pindah bab selalu hold + musik menipis, sepanjang seri |
+| Input | Inventaris semua perpindahan dalam video/seri dan jenis perpindahan yang berulang |
+| Output | Tabel grammar: jenis perpindahan → satu alat, dikunci di assembly + satu pengecualian untuk momen puncak |
+| Skill terkait | 06 tujuan transisi · 07 match cut |
+| Status sumber | Baris 09 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Entri: aaronWORLDD — kandidat *My Favourite Transition is Stupidly Simple*
   (**belum terbukti** bahwa ID ini adalah video tersebut)
 - URL: https://www.youtube.com/watch?v=XWalJh17XPQ&t=248s
 - Momen yang ditunjuk link: 4:08 — **isi momen tidak terverifikasi**.
-- Status: `kandidat_judul_saja` — **lemah**. Kandidat judul di atas adalah
-  video transisi terpopuler di channel itu; kaitan kandidat ↔ ID ini belum
-  dibuktikan.
 - Yang bisa dipegang hanya sikap dari judul kandidat: transisi favorit
   kreatornya "stupidly simple" — kesederhanaan sebagai pilihan sadar, bukan
   keterbatasan. Itu pun bersyarat: berlaku bila kandidat judulnya benar.
@@ -58,7 +67,7 @@ variasi** kecil dan disengaja:
 Angka 1+1 itu **[opini editor]** sebagai titik mulai audit, bukan aturan
 dari sumber.
 
-## Prosedur membangun grammar sederhana [opini editor]
+## Workflow — prosedur membangun grammar sederhana [opini editor]
 
 1. **Daftarkan jenis perpindahan dalam videomu.** Tonton assembly kasar;
    kelompokkan cut menurut tujuannya: lanjut aksi, pindah tempat/waktu,

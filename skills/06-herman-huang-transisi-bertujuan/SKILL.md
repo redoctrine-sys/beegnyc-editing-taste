@@ -5,14 +5,24 @@ description: Menilai dan memilih transisi berdasarkan tujuan cerita, bukan efek/
 
 # 06 — Transisi Bertujuan, Bukan Dekorasi (Herman Huang)
 
-## Sumber dan status verifikasi
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Menilai transisi dari tujuan ceritanya (kontinuitas, pindah waktu, sebab-akibat, reveal, emosi, tanda baca, sembunyi cut), bukan dari efek/plugin |
+| Kapan pakai | Transisi terasa "off"; godaan menambah plugin untuk menambal cut yang belum beres |
+| Use case | Vlog pindah kota yang memakai zoom-blur di semua perpindahan padahal sebagian cukup cut bersih + ambience masuk duluan |
+| Input | Daftar cut/transisi bermasalah dan tujuan cerita tiap perpindahan |
+| Output | Klasifikasi tujuan tiap cut bermasalah + transisi paling sederhana yang lulus uji hapus (dihapus, tidak ada yang rusak = dekorasi) |
+| Skill terkait | 09 grammar sederhana · 07 match cut · 04 cut |
+| Status sumber | Baris 06 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Tutorial: *Why Your Video Transitions SUCK (And How to FIX IT)* — Herman Huang
 - URL: https://www.youtube.com/watch?v=FZS0olGLPIw&t=65s
 - Momen yang ditunjuk link: 1:05, berada di dalam segmen Fix 1 (0:31–1:47)
   menurut chapter.
-- Status: `deskripsi_chapter_preview` — **lemah**. Yang terbaca hanya
-  deskripsi, chapter, dan preview. Isi Fix 1–3 **tidak terverifikasi**.
 - Yang terverifikasi dari premisnya: transisi yang terasa "off" bukan karena
   kurang efek/plugin; video menjanjikan tiga perubahan sederhana; perubahan
   terakhir bukan soal VFX/tren. Framing-nya adalah transisi sebagai dekorasi
@@ -75,7 +85,7 @@ Kalau tujuanmu tidak masuk daftar ini dan bunyinya "biar keren / biar tidak
 bosan / lagi tren", itu sinyal dekorasi. Kebosanan biasanya soal beat yang
 tidak bergerak, bukan soal transisi yang kurang ramai.
 
-## Prosedur memilih [opini editor]
+## Workflow — prosedur memilih [opini editor]
 
 1. **Kunci assembly dulu.** Susun semua shot dengan cut bersih. Transisi
    tidak boleh dipakai untuk menambal urutan shot yang belum beres.
@@ -141,7 +151,7 @@ tidak bergerak, bukan soal transisi yang kurang ramai.
 Bagian ini prosedur kerja penulis skill untuk menguji premis deskripsi
 **[hati-hati: premis deskripsi]** "tujuan dulu, efek kemudian". Status
 sumber tidak naik karena pendalaman ini: tetap
-`deskripsi_chapter_preview`, isi Fix 1–3 tetap tidak terverifikasi, dan
+tingkat Hati-hati di registry status, isi Fix 1–3 tetap tidak terverifikasi, dan
 tidak ada langkah, taksonomi, atau angka di bawah yang boleh disebut isi
 atau kata Herman Huang. Angka-angkanya **angka uji awal [opini editor]**.
 

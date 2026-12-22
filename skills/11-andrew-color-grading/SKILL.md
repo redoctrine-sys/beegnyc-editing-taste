@@ -1,11 +1,23 @@
 ---
 name: 11-andrew-color-grading
-description: Urutan keputusan color grading — color management dulu, tahan highlights, mute warna lingkungan, pop satu-dua warna, grain jauh dari mid-tone. Dari tutorial 11 Andrew yang pemetaan ID dan momennya probable; angka slider-nya tidak boleh disalin mentah.
+description: Urutan keputusan color grading — color management dulu, tahan highlights, mute warna lingkungan, pop satu-dua warna, grain jauh dari mid-tone.
 ---
 
 # 11 — Color Grading: Muted Semua, Pop Satu Warna (Andrew)
 
-## Sumber dan status verifikasi
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Urutan keputusan grade: color management dulu, highlights ditahan, lingkungan di-mute, satu-dua warna di-pop, grain jauh dari mid-tone |
+| Kapan pakai | Footage datar; semua warna berebut perhatian; LUT dipakai menambal cahaya/kontras yang belum beres |
+| Use case | Iklan produk merah di pasar yang ramai: pasar di-mute, merah produk satu-satunya yang pop |
+| Input | Footage yang cahaya/kontrasnya sudah dinilai, warna yang harus memimpin, layar tujuan |
+| Output | Grade akhir: lingkungan muted, 1–2 hue memimpin, highlights terkendali, wajah/teks di mid-tone bersih dari grain |
+| Skill terkait | 01 cahaya/kontras · 10 motion graphics |
+| Status sumber | Baris 11 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Entri: Andrew color — kandidat *Cinematic Color Grading Made Simple*
   (**probable**, belum pasti ID ini adalah video tersebut)
@@ -13,10 +25,6 @@ description: Urutan keputusan color grading — color management dulu, tahan hig
 - Momen yang ditunjuk link: 3:06 — **probable** berada di antara pembahasan
   contrast/color boost (2:58) dan warna muted dengan satu-dua warna pop
   (3:11) menurut breakdown transkrip kandidat.
-- Status: `transkrip_breakdown_probable` — **sedang-lemah**. Isi urutan
-  grading di bawah terbaca dari breakdown transkrip video kandidat, tetapi
-  pemetaan kandidat ↔ ID dan posisi momennya belum dibuktikan dari halaman
-  video langsung. Karena itu skill ini **pendukung**, bukan aturan kuat.
 - Contoh visual tercatat: halaman color DaVinci Resolve, contrast/color
   boost, grain; contoh hue pop adalah merah.
 - Keputusan audio: tidak ada. Catatan samping sumber: sketch LUT
@@ -75,7 +83,7 @@ yang benar di gambar asal mengalahkan grade apa pun; grade yang dipakai
 untuk menyelamatkan gambar gelap/kontras rusak biasanya hanya memindahkan
 masalahnya.
 
-## Prosedur menerapkan [opini editor]
+## Workflow — prosedur menerapkan [opini editor]
 
 1. **Tetapkan layar tujuan** dan color management-nya. Semua penilaian
    sesudah ini mengacu ke sana.

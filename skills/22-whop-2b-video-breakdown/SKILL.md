@@ -1,13 +1,24 @@
 ---
 name: 22-whop-2b-video-breakdown
-description: Whop 2b video breakdown (label sumber; "2b" bukan klaim $2B terverifikasi) — teknik milestone [sintesis]: counter naik, angka akhir ditahan, payoff angka. Pakai saat video harus membangun ketegangan menuju satu angka milestone yang jujur dan terbukti.
+description: Whop 2b video breakdown (label sumber) — teknik milestone counter naik, angka akhir ditahan, payoff angka. Pakai saat video harus membangun ketegangan menuju satu angka milestone yang jujur dan terbukti.
 ---
 
-# 22 — Whop 2b (label sumber): Milestone Frames [sintesis]
+# 22 — Whop 2b (label sumber): Milestone Frames
 
-## Sumber dan status — baca sebelum memakai
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Membangun ketegangan menuju satu angka milestone: counter naik ber-beat, pendekatan diperlambat, angka akhir di-hold sebagai payoff |
+| Kapan pakai | Video berpuncak pada satu angka nyata dan terbukti yang bermakna bagi penonton |
+| Use case | Video pencapaian 100 ribu pengguna: counter mulai sebelum target, melambat di pendekatan terakhir, angka akhir ditahan bersih satu frame |
+| Input | Satu angka milestone nyata dan terbukti, makna angka itu bagi penonton, bukti pendukungnya |
+| Output | Urutan frame milestone (jarak → pendekatan → sentuhan + hold) + angka terbukti beserta makna satu kalimatnya |
+| Skill terkait | 17 proof/payoff · 05 beat · 20 frame |
+| Status sumber | Baris 22 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6
-- Status tercatat: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   halaman hanya memuat judul "Whop 2b video breakdown" dan satu file
   video bernama "Behind the Scenes of the Warp Ad Project.mp4".
@@ -45,7 +56,7 @@ angka hanya pengumuman.
   Milestone tanpa makna bagi penonton (angka internal perusahaan)
   harus diterjemahkan dulu: angka ini mengubah apa bagi siapa.
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 1. **Kunci angkanya dan buktinya dulu.** Tulis angka akhir persis,
    sumbernya, dan tanggalnya. Angka yang tidak bisa ditunjuk buktinya
    tidak boleh jadi milestone, seberapa pun bagus frame-nya.
@@ -165,3 +176,15 @@ catatan kasir.
 4. **Bukti test** — angka bisa ditunjuk sumbernya di luar video?
 5. **Menunggu test** — penonton menunggu angka menyentuh target, atau
    hanya menunggu video selesai?
+
+## Angka dari klien [sintesis]
+
+Angka milestone boleh berasal dari bukti klien sendiri — dokumen, dashboard,
+atau laporan bertanggal yang bisa ditunjuk — bukan dari label sumber 22.
+Prosedurnya: (1) minta bukti dan tanggalnya sebelum script ditulis;
+(2) angka di layar sama persis dengan bukti, tidak dibulatkan ke atas;
+(3) bila bukti hanya klaim lisan klien, labeli di decision log sebagai
+klaim klien dan kecilkan kalimat di video menjadi klaim itu ("menurut
+[perusahaan]"), bukan fakta; (4) bila tidak ada bukti dan tidak ada label
+klaim yang jujur, berhenti — perkecil ke angka terbukti atau batalkan
+format milestone.

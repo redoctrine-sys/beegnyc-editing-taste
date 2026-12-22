@@ -5,6 +5,18 @@ description: Narasi sebelum filming, musik sebagai potongan puzzle terpenting, d
 
 # 03 — How to Edit like a GOD (Sleepy Charlie)
 
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Narasi direkam sebelum filming, musik spesifik sebagai potongan puzzle terpenting, silsilah referensi rasa yang bernama |
+| Kapan pakai | Video narasi yang gambarnya selalu mengejar kata; musik terasa tempelan stok; pacing buntu |
+| Use case | Profil pengrajin: scratch narration direkam dulu, daftar shot ditulis menjawab napas dan penekanan narasi itu |
+| Input | Topik narasi, draf narasi, kandidat musik, referensi rasa yang bisa disebut namanya |
+| Output | Rekaman narasi awal + shot list yang melayaninya + daftar 2–4 referensi bernama (yang diambil / tidak diambil) + musik terpilih |
+| Skill terkait | 01 musik/sequence · 02 audio-first |
+| Status sumber | Baris 03 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
 Inti skill ini: audio memimpin gambar. Narasi direkam sebelum filming,
 musik adalah potongan puzzle terpenting yang memberi ide pacing, dan rasa
 dibangun dari silsilah referensi yang bernama — bukan dari gear, bukan dari
@@ -193,7 +205,7 @@ bagian itu hidup tanpa satu pun shot tambahan.
 
 Bagian ini prosedur kerja penulis skill untuk menjalankan prinsip pendukung
 dari sumber Q&A di atas. Status sumber tidak naik karena pendalaman ini:
-tetap **`transkrip_penuh_QA`**, pendukung prinsip, bukan resep teknis, dan
+tetap tingkat Pendukung di registry status, pendukung prinsip, bukan resep teknis, dan
 tetap tanpa keputusan SFX spesifik. Angka-angkanya **angka uji awal [opini
 editor]**, bukan dari tutorial.
 
@@ -318,16 +330,12 @@ Rasa sulit dijelaskan ke tim?
    cahaya saja, tanpa grade dan tanpa gear baru. Nilai perbedaan rasanya
    seperti contoh A/B sumber.
 
-## Sumber
+## Sumber dan batas klaim
 
 - Tutorial 03: "How to Edit like a GOD" — Sleepy Charlie.
 - Link persis: https://www.youtube.com/watch?v=D6N_0QChktI&t=137s
 - Timestamp momen yang ditunjuk link: **2:17** (silsilah inspirasi: Gawx,
   Jake Frew).
-- Status verifikasi: **`transkrip_penuh_QA`** — transkrip penuh tersedia,
-  tetapi formatnya Q&A sehingga lebih lemah sebagai tutorial; dipakai
-  sebagai pendukung prinsip, bukan resep teknis. Tidak ada SFX spesifik
-  yang terbaca dari sumber.
 - Tidak diwarisi dari sumber: room tour, burnout, gear, sponsor.
 - Thread asal daftar tutorial:
   https://x.com/beegnyc/status/2134363157141582132

@@ -1,20 +1,28 @@
 ---
 name: 10-creative-mind-motion-graphics-claude
-description: Motion graphics hibrida AI/kode — fondasi desain dan aset kustom dulu, AI/kode menggerakkan, polish terakhir. Dari tutorial 10 Creative Mind yang baru terverifikasi di level judul/deskripsi; momen persis dan detail workflow-nya belum terbaca.
+description: Motion graphics hibrida AI/kode — fondasi desain dan aset kustom dulu, AI/kode menggerakkan, polish terakhir.
 ---
 
 # 10 — Motion Graphics dengan AI/Kode (Creative Mind)
 
-## Sumber dan status verifikasi
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Workflow hibrida: fondasi desain dan aset kustom dulu, AI/kode menggerakkan, polish manusia terakhir |
+| Kapan pakai | Explainer grafis/data yang butuh animasi konsisten banyak scene; hasil generate terasa slop generik |
+| Use case | Animasi peta dan angka untuk video sejarah: token palet/tipografi/grid dikunci, kode menggerakkan panah dan label |
+| Input | Brief satu scene, token desain, aset kustom, hierarki informasi yang harus terbaca |
+| Output | Token desain tertulis + aset kustom + scene motion yang hierarkinya tetap terbaca saat frame dibekukan |
+| Skill terkait | 11 warna · 05 beat |
+| Status sumber | Baris 10 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Tutorial: *Create Insane Motion Graphics With Claude Better Than 89% Of
   The Editors* — Creative Mind
 - URL: https://www.youtube.com/watch?v=tsGB-DIwZbo&t=316s
 - Momen yang ditunjuk link: 5:16 — **isi momen tidak terbaca**.
-- Status: `judul_deskripsi` — **lemah**. Yang terverifikasi hanya dari judul
-  dan deskripsi: workflow-nya hibrida Claude + Remotion + After Effects,
-  dipasangkan dengan design fundamentals dan custom visuals — bukan
-  "prompt jadi video".
 - Urutan yang tercatat dari deskripsi: fondasi desain dan aset kustom dulu,
   AI/kode menggerakkan, After Effects memoles. **[hati-hati: level deskripsi]**
 - Contoh visual spesifik terverifikasi: tidak ada. Contoh audio: tidak
@@ -55,7 +63,7 @@ AI/kode paling kuat di lapis 2 (menghasilkan dan mengulang gerakan secara
 konsisten) dan membantu lapis 1 bila diberi token yang jelas. Lapis 1 dan
 penilaian akhir lapis 3 tetap keputusan manusia.
 
-## Prosedur [opini editor]
+## Workflow — prosedur [opini editor]
 
 ### 1. Kunci token desain sebelum generate apa pun
 

@@ -1,16 +1,27 @@
 ---
 name: 15-gaku-lange-improved-sound-design
-description: Workflow sound design Gaku Lange menurut metadata chapter — radio edit audio-first, menyesuaikan stock SFX, mixer per track/keluarga, speed/pitch, panning, dan melindungi VO; prinsip hati-hati dari nama bab, isi bab belum terverifikasi.
+description: Workflow sound design Gaku Lange — radio edit audio-first, menyesuaikan stock SFX, mixer per track/keluarga, speed/pitch, panning, dan melindungi VO; prinsip hati-hati dari nama bab, isi bab belum terverifikasi.
 ---
 
-# 15 — How I Improved My Sound Design (and you can too) — Gaku Lange [hati-hati]
+# 15 — How I Improved My Sound Design (and you can too) — Gaku Lange
 
-## Sumber dan status jujur — baca dulu
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Workflow dari urutan chapter: radio edit audio-first → olah stock SFX → mixer per keluarga → plugin → speed/pitch → panning → lindungi VO |
+| Kapan pakai | Struktur bunyi berantakan; stock SFX dipakai mentah; level antar-track berebut dan VO kalah |
+| Use case | Video VO panjang yang transisi dan SFX-nya selalu mengejar beat yang sudah lewat |
+| Input | VO/dialog, musik, stok SFX, dan struktur cerita yang harus terdengar tanpa gambar |
+| Output | Radio edit terkunci (cerita terdengar tanpa gambar) + SFX stok terolah + bus per keluarga bunyi + VO terlindungi |
+| Skill terkait | 14 hierarki · 12 palet · 02 audio-first |
+| Status sumber | Baris 15 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=x7DITSVQChM&t=416s
 - Momen yang ditunjuk link: **6:56**, yang jatuh di dalam bab **Audio Track
   Mixer** (mulai 6:02).
-- Status verifikasi: **`metadata_chapter`**.
 - Yang terverifikasi adalah **daftar chapter**-nya:
 
   | Chapter | Mulai |
@@ -28,7 +39,7 @@ description: Workflow sound design Gaku Lange menurut metadata chapter — radio
   dari **nama dan urutan bab** ditambah praktik umum yang konsisten dengan
   nama itu — semuanya **[hati-hati]** dan **[sintesis]**, bukan kutipan isi
   tutorial dan bukan klaim "Gaku Lange mengajarkan X" untuk detail apa pun.
-- Daftar sumber repo: [`../beegnyc-editing-taste/references/22-tutorial.md`](../beegnyc-editing-taste/references/22-tutorial.md)
+- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Plugin spesifik dan workflow Premiere dari video ini tidak diambil; yang
   diambil adalah urutan keputusan yang berlaku di software apa pun.
 - Untuk menaikkan status, isi bab harus ditonton/ditranskrip langsung.
@@ -204,7 +215,7 @@ Praktik **[sintesis]**:
    kebanyakan penonton mendengar, dan di sanalah bass SFX hilang tapi kata
    harus tetap utuh.
 
-## Workflow ringkas [hati-hati]
+## Workflow — ringkas [hati-hati]
 
 1. **Radio edit** — struktur VO/musik/beat bunyi dikunci tanpa gambar.
 2. **Olah stock SFX** — EQ, level, trim, pitch kecil; tidak ada bunyi mentah.

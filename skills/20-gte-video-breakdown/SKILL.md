@@ -5,9 +5,20 @@ description: GTE video breakdown — metode contact sheet: bedah video jadi lemb
 
 # 20 — GTE: Contact Sheet Method
 
-## Sumber dan status
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Membedah video jadi lembar frame per beat agar struktur terbaca bisu dan penonton menyimpulkan sendiri (figure-out) |
+| Kapan pakai | Membedah referensi sebelum meniru rasanya; mengaudit edit sendiri yang terasa bagus tapi penonton pergi |
+| Use case | Mencari kenapa hook video referensi menahan: frame per beat disusun berurutan, dibaca sebagai komik bisu |
+| Input | Video referensi atau edit sendiri yang dibedah, frame per beat bertimestamp |
+| Output | Contact sheet bertimestamp + kesimpulan sebagai aturan yang bisa diuji + frame mati sebagai kandidat potong |
+| Skill terkait | 21 profil gaya · 05 beat |
+| Status sumber | Baris 20 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379
-- Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):
   terkonfirmasi judul "GTE video breakdown", catatan soal relaunch
   AI video labs, dan satu file video bernama "Breaking Down the GTE
@@ -40,7 +51,7 @@ description: GTE video breakdown — metode contact sheet: bedah video jadi lemb
 - Jangan pakai frame terbaik saja. Sheet yang hanya memuat frame
   cantik adalah portofolio, bukan breakdown.
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 1. **Tentukan pertanyaan breakdown dulu**, satu kalimat: "kenapa hook
    ini menahan?", "di mana struktur editku bocor?", "pola apa yang
    membuat gaya ini dikenali?" Sheet tanpa pertanyaan menghasilkan

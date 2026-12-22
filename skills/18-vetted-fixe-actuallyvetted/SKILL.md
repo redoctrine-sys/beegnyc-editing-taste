@@ -5,12 +5,20 @@ description: VETTED Fixe — editing retention dan taste: menahan penonton denga
 
 # 18 — VETTED Fixe: Editing, Retention, Taste
 
-## Sumber dan status
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Retention sebagai alasan lanjut tiap detik, taste sebagai pagar dunia video; diagnosis titik bocor: kosong, berulang, bingung, atau datar |
+| Kapan pakai | Penonton pergi di tengah padahal hook bekerja; trik retention pinjaman mulai merusak rasa video sendiri |
+| Use case | Video 8 menit yang hook-nya kuat tapi bocor di menit ketiga karena satu rentang berulang tanpa informasi baru |
+| Input | Peta retensi atau daftar rentang yang terasa bocor, rasa target video |
+| Output | Peta titik bocor terklasifikasi + satu perbaikan per titik (potong/gerak/pertanyaan/bunyi) yang lolos pagar taste |
+| Skill terkait | 17 struktur launch · 19 rasa · 05 beat |
+| Status sumber | Baris 18 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 - https://x.com/actuallyvetted/status/2068044580822368455
-- Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22: fetch teks x.com terblokir kebijakan,
-  jadi isi post **tidak terverifikasi ulang** pada 2026-12-22. Status di atas
-  bertumpu pada cek Chrome PC yang tercatat di repo, bukan cek baru.
   Kemiripan label dengan sumber 19 bukan bukti isi keduanya berhubungan.
 - Isi yang tercatat dari cek itu: editing retention dan taste. Seluruh
   rincian operasional, angka, dan contoh di bawah [sintesis]/[usulan uji];
@@ -36,7 +44,7 @@ Dua kata kerja yang berbeda, jangan dicampur:
 - Jangan pakai untuk membenarkan hook clickbait: menahan dengan janji
   yang tidak dibayar adalah retention pinjaman, dibayar kepercayaan.
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 1. **Tulis dunia video dalam 3 baris sebelum menyentuh timeline:**
    rasa dominan, palet/ritme/bunyi khas, dan 3 hal yang tidak akan
    dilakukan walau terbukti menahan di video lain. Ini pagar taste-nya.

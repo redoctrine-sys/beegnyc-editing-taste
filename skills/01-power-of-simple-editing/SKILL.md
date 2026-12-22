@@ -5,6 +5,18 @@ description: Editing sederhana berbasis shot sequence, musik sebelum syuting, da
 
 # 01 — The Power of SIMPLE Editing (Andrew)
 
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Memecah satu aksi jadi shot sequence berdurasi mirip, musik dipilih sebelum syuting dari BPM/dip waveform, SFX sebagai separuh gambar |
+| Kapan pakai | Pembuka lambat; proses harus diringkas; edit ramai efek tapi terasa kosong |
+| Use case | Hook video membuka kedai: fase masuk → menyalakan lampu → menggiling kopi → cangkir pertama disajikan, tanpa intro terpisah |
+| Input | Satu aksi/proses nyata, daftar fase geraknya, kandidat musik beserta waveform-nya |
+| Output | Shot sequence per fase gerak + musik per chapter (titik dip = batas scene) + daftar SFX dari bunyi aksi nyata |
+| Skill terkait | 02 flow/beat accent · 12 SFX · 11 warna |
+| Status sumber | Baris 01 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
 Inti skill ini: kesederhanaan bukan kekurangan teknik. Satu aksi dipecah
 menjadi beberapa klip berdurasi mirip, dijahit mengikuti gerak yang sama,
 digerakkan musik yang dipilih sejak sebelum syuting, dan diberi bobot oleh
@@ -317,16 +329,13 @@ Gambar terasa belum "sinematik"?
    musik dipilih sebelum assembly, sekali sesudah. Catat berapa kali frasa
    musik terpaksa dipotong paksa di versi kedua.
 
-## Sumber
+## Sumber dan batas klaim
 
 - Tutorial 01: "The Power of SIMPLE Editing" — Andrew.
 - Link persis: https://www.youtube.com/watch?v=pdLEHfkwgV8&t=43s
 - Timestamp momen yang ditunjuk link: **0:43**. Contoh visual yang dicatat
   sumber mentah: sequence pembuka dan hasil jahitan ±0:55; practical
   light/warna objek.
-- Status verifikasi: **`transkrip_penuh`** — isi dibaca dari transkrip
-  penuh, boleh menjadi dasar aturan. Batasnya: nama SFX yang tampil di
-  layar tidak terbaca transkrip, jadi tidak dikutip di skill ini.
 - Tidak diwarisi dari sumber: LUT satu klik, blueprint berbayar, genre
   musik spesifik sebagai aturan, framing lifestyle.
 - Thread asal daftar tutorial:

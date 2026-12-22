@@ -1,111 +1,35 @@
 ---
 name: 19-vetted-red5-actuallyvetted
-description: Wawancara Red5 di artikel VETTED actuallyvetted, terbaca penuh 2026-12-22 lewat cermin publik artikel yang sama. Prinsip rasa motion/simbolisme; bukan tutorial teknis.
+description: Wawancara Red5 di artikel VETTED actuallyvetted. Prinsip rasa motion/simbolisme; bukan tutorial teknis.
 ---
 
-# 19. VETTED Red5 — actuallyvetted [ARTIKEL TERBACA PENUH]
+# 19 — VETTED Red5 (actuallyvetted)
 
-## Status sumber
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Prinsip rasa dari wawancara: motion mengantar emosi, simbolisme/motif longgar, sedikit referensi besar dipakai berulang, garis taste vs revisi (bukan tutorial teknis) |
+| Kapan pakai | Gerakan terasa dekoratif; launch meniru video orang lain; revisi klien bertabrakan dengan rasa inti |
+| Use case | Launch aplikasi jurnal mimpi: motif pintu yang makin terbuka membawa tema tanpa VO, teks + pacing + jazz yang membawa urutan |
+| Input | Rasa target per beat, motif yang bisa berulang, daftar revisi yang masuk |
+| Output | Rasa target satu kata per beat + motif berulang yang dibayar di akhir + pilahan revisi rasa inti vs pelaksanaan |
+| Skill terkait | 18 retensi/taste · 17 launch |
+| Status sumber | Baris 19 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - Sumber: https://x.com/actuallyvetted/status/2052724566179610766
 - Label dalam daftar: `VETTED Red5 — actuallyvetted`
-- Status: `artikel_terbaca_penuh` sejak 2026-12-22 (sebelumnya `terblokir_X`).
-- Bukti: https://www.nitter.gq/actuallyvetted/article/2052724566179610766
-  diakses 2026-12-22 09:47 WIB; ID artikel sama dengan ID status X sumber.
-  Kesamaan isi dengan X asli belum dicek di Chrome PC.
 
 Label "VETTED Red5" dan nama akun hanya penunjuk dalam daftar. Keduanya bukan
 bukti isi, dan kemiripan label dengan sumber 18 bukan bukti bahwa isi kedua
 post sama atau saling melengkapi.
 
-## Larangan lama (riwayat, sudah tidak berlaku untuk artikel)
+## Prinsip
 
-- Dilarang menurunkan aturan editing, struktur script, hook, urutan scene,
-  pacing, VO, CTA, durasi, atau klaim hasil dari kata "VETTED" atau "Red5".
-- Dilarang menebak apa itu VETTED atau Red5 — produk, brand, seri, warna,
-  angka versi, istilah, atau hal lain — sebelum post itu sendiri
-  menjelaskannya. Angka "5" pada label bukan bukti urutan, versi, atau jumlah
-  apa pun.
-- Dilarang meminjam isi, dugaan isi, atau status verifikasi dari sumber 18
-  (atau sumber mana pun) untuk mengisi sumber ini. Tiap post diverifikasi
-  sendiri-sendiri.
-- Dilarang mengarang kutipan, timestamp, contoh visual/audio, angka, atau
-  langkah kerja yang seolah berasal dari post ini.
-- Dilarang memakai ringkasan mesin pencari, ringkasan AI, atau ingatan umum
-  sebagai pengganti membaca/menonton sumbernya.
-- Bila diminta saran editing atas nama tutorial ini sebelum verifikasi:
-  jawab bahwa isinya belum terverifikasi, lalu tawarkan cek live. Jangan
-  mengisi kekosongan dengan aturan dari tutorial lain dan mengatasnamakannya
-  ke sumber ini.
-
-## Kerangka cek live
-
-1. Buka URL di atas secara langsung. Catat tanggal, jam, dan zona waktu cek,
-   serta hasil aksesnya apa adanya: terbuka, terblokir, meminta login,
-   tidak ditemukan, atau dialihkan ke alamat lain.
-2. Bila terblokir: berhenti di situ. Laporkan hambatan persisnya dan minta
-   akses, tangkapan layar, atau file dari pengguna. Jangan melewati
-   pembatasan akses dengan cara apa pun.
-3. Bila terbuka, catat yang benar-benar tampil: nama akun, teks post persis,
-   media terlampir (video/gambar), durasi video bila ada, caption/subtitle
-   bila ada, apakah post ini bagian dari thread, dan tautan keluar bila ada.
-4. Tonton/baca sampai selesai, bukan hanya pembuka. Catat dengan timestamp
-   (video) atau urutan bagian (teks/thread) untuk setiap klaim penting.
-5. Pisahkan tiga lapis catatan dan jangan dicampur:
-   - **Kutipan/observasi** — kata yang benar-benar tertulis/terucap, gambar
-     dan bunyi yang benar-benar terlihat/terdengar.
-   - **Klaim pembuat** — penilaian atau janji hasil dari pembuatnya.
-   - **Inferensi saya** — tafsir saya, ditandai eksplisit sebagai tafsir.
-6. Simpan bukti cek: URL final, tanggal cek, dan catatan timestamp. Bukti
-   ini yang menentukan status, bukan kesan sesudah menonton.
-
-## Pertanyaan verifikasi
-
-Jawab hanya dari isi post; bila post tidak menjawab, tulis "tidak disebut".
-
-1. Apa itu "VETTED" dan apa itu "Red5" menurut post ini sendiri? Ejaan
-   persisnya bagaimana, termasuk angka dan huruf kapitalnya?
-2. Format aslinya apa: teks, video, thread, tautan ke tempat lain, atau
-   gabungan? Berapa durasi/panjangnya?
-3. Siapa yang berbicara/menulis, dan dalam kapasitas apa — pembuat karya,
-   pengulas, atau pihak lain?
-4. Karya/contoh apa yang benar-benar ditampilkan, dan bagian mana yang hanya
-   diceritakan tanpa ditunjukkan?
-5. Klaim eksplisit apa yang dibuat pembuatnya? Di timestamp/bagian mana?
-6. Langkah atau keputusan konkret apa yang didemonstrasikan, bukan sekadar
-   disebut namanya?
-7. Konteks apa yang disebut sendiri oleh post: tujuan video, audiens, batasan
-   produksi, atau hasil yang diklaim?
-8. Apakah post ini menyebut hubungannya dengan karya/post lain? Hubungan itu
-   dinyatakan sendiri atau hanya dugaan dari kemiripan label?
-9. Bagian mana yang opini/preferensi, dan bagian mana yang bisa diuji ulang
-   pada edit lain?
-
-## Workflow sesudah ditonton/dibaca
-
-1. **Tetapkan status baru secara jujur.** Terbaca/ditonton penuh dengan
-   catatan timestamp → status boleh naik. Terbaca sebagian → status parsial,
-   sebut bagian yang belum terbaca. Tetap terblokir → status tidak berubah.
-2. **Tulis aturan hanya dari bukti.** Setiap aturan baru wajib menunjuk
-   timestamp/bagian dan kutipan atau observasi yang mendukungnya. Aturan
-   tanpa penunjuk bukti tidak boleh masuk.
-3. **Batasi cakupan aturan.** Tulis untuk konteks apa aturan itu ditunjukkan
-   di sumber, dan tandai bila penerapannya ke konteks lain adalah inferensi.
-4. **Uji sebelum menggeneralisasi.** Terapkan aturan kandidat pada satu
-   potongan edit nyata, bandingkan sebelum/sesudah, dan catat hasilnya.
-   Aturan yang belum diuji ditandai sebagai belum teruji.
-5. **Perbarui skill ini, bukan ingatan.** Ganti status di kepala file, simpan
-   riwayat status lama beserta tanggal perubahannya, dan hapus larangan
-   hanya untuk bagian yang sudah benar-benar terverifikasi.
-6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
-   sumber ini dipakai dalam pekerjaan lain.
-
-## Isi terverifikasi live 2026-12-22
-
-Artikel X @actuallyvetted dibaca penuh lewat cermin publik di atas;
-"how to stand out as a video editor in 2026", wawancara Red5 (@Red5djedi).
-Status naik: `artikel_terbaca_penuh`. Aturan di bawah hanya dari artikel itu,
-bukan dari video Red5 yang tidak ditonton di cek ini.
+Wawancara Red5 (@Red5djedi), "how to stand out as a video editor in 2026".
+Prinsip di bawah hanya dari artikel itu, bukan dari video Red5.
 
 ### Dua kekuatan: motion dan symbolism
 
@@ -168,7 +92,7 @@ tidak ada verifikasi baru yang diklaim di sini. Angka di bawah
 [usulan uji], bukan angka artikel — satu-satunya angka dari artikel
 adalah klaim 1,5 jt views yang sudah ditandai [opini editor] di atas.
 
-### Langkah kerja per beat
+### Workflow — langkah kerja per beat
 1. **Tulis rasa target satu kata per beat** sebelum memilih gerakan:
    tegang, kagum, geli, lega, jijik, rindu. Beat tanpa rasa target
    adalah beat informasi murni — perlakukan sebagai itu, jangan beri
@@ -264,3 +188,11 @@ tenang, motif = pintu yang makin terbuka.
 - [ ] Revisi dipilah rasa inti vs pelaksanaan sebelum dijawab.
 - [ ] Versi tanpa VO diuji baca tanpa pause, atau VO dipertahankan
       dengan alasan hasil uji.
+
+## QC
+
+1. Tiap beat punya rasa target satu kata; gerakan yang tidak mengantar rasa itu dipotong atau diganti arahnya.
+2. Motif berulang konsisten dan dibayar di akhir; motif yang tidak dibayar dihapus, bukan dibiarkan menggantung.
+3. Mute test: tema terbaca dari motion/motif tanpa VO; bila hanya terbaca dari teks, motion belum bekerja.
+4. Pilahan revisi tercatat: mana rasa inti yang dipertahankan, mana pelaksanaan yang boleh berubah.
+5. Tidak ada klaim views/hasil dari artikel dikutip sebagai janji; angka artikel adalah klaim artikel.

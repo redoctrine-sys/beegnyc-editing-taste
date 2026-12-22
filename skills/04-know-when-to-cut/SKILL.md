@@ -1,9 +1,21 @@
 ---
 name: 04-know-when-to-cut
-description: Checklist empat faktor cut — Movement, Rhythm, Story, Emotion — dari chapter tutorial Tommy DeWitt "My Edits Have 100M+ Views. Here's How I Know When to Cut". Pakai saat memutuskan titik cut yang ragu, menimbang konflik antara kontinuitas gerak dan rasa, atau mengaudit cut yang terasa asal. Status sumber hanya deskripsi+chapter, jadi skill ini checklist hati-hati, bukan kutipan isi video.
+description: Checklist empat faktor cut — Movement, Rhythm, Story, Emotion — dari chapter tutorial Tommy DeWitt "My Edits Have 100M+ Views. Here's How I Know When to Cut". Pakai saat memutuskan titik cut yang ragu, menimbang konflik antara kontinuitas gerak dan rasa, atau mengaudit cut yang terasa asal.
 ---
 
 # 04 — How I Know When to Cut (Tommy DeWitt)
+
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Checklist empat faktor titik cut: Movement, Rhythm, Story, Emotion (dari nama chapter; isi video belum terverifikasi) |
+| Kapan pakai | Ragu memilih titik cut; cut terasa asal; kontinuitas gerak bertabrakan dengan rasa momen |
+| Use case | Memilih cut reaksi narasumber: tepat saat alis naik, atau sesudah kalimat selesai — ditimbang empat faktornya |
+| Input | Dua sisi kandidat cut (frame akhir A, frame awal B) dan beat yang dilayani cut itu |
+| Output | Keputusan titik cut + alasan Movement/Rhythm/Story/Emotion untuk tiap cut yang bermasalah |
+| Skill terkait | 02 aliran mata · 06/07 transisi |
+| Status sumber | Baris 04 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
 Inti skill ini: cut yang baik bisa menjawab empat pertanyaan — gerak apa
 yang menyambung, ritme apa yang dilayani, cerita apa yang maju, rasa apa
@@ -224,7 +236,7 @@ ini; audio transition suara klik menjembatani kekosongan Movement.
 
 Bagian ini prosedur kerja penulis skill di atas empat nama chapter yang
 terverifikasi. Status sumber tidak naik karena pendalaman ini: tetap
-**`deskripsi_chapter_saja`**, isi video dan menit 8:40 tetap belum
+tingkat Hati-hati di registry status, isi video dan menit 8:40 tetap belum
 terverifikasi, dan tidak ada prosedur/angka di bawah yang boleh dikutip
 sebagai isi atau kata Tommy DeWitt. Angka-angkanya **angka uji awal [opini
 editor]**.
@@ -349,7 +361,7 @@ Sambungan terasa asal/janggal?
    yang mengatribusikan isi ke tutorial yang belum ditonton, ganti dengan
    tag [hati-hati]/[opini editor] yang jujur.
 
-## Sumber
+## Sumber dan batas klaim
 
 - Tutorial 04: "My Edits Have 100M+ Views. Here's How I Know When to Cut" —
   Tommy DeWitt.
@@ -357,11 +369,6 @@ Sambungan terasa asal/janggal?
 - Timestamp momen yang ditunjuk link: **8:40**, di dalam bab Emotion
   (8:14). Chapter terverifikasi: Movement 0:55, Rhythm 3:25, Story 5:41,
   Emotion 8:14.
-- Status verifikasi: **`deskripsi_chapter_saja`** — hanya deskripsi dan
-  chapter yang terbaca. Isi menit 8:40, isi contoh dokumenter SuperNova,
-  dan contoh audio **tidak terverifikasi**. Penjabaran empat faktor di
-  skill ini adalah penalaran hati-hati dari nama chapter, ditandai
-  **[hati-hati]**/**[opini editor]**, bukan kutipan isi.
 - Untuk menaikkan status skill ini, isi video (terutama bab Emotion)
   harus ditonton/dibaca transkripnya langsung; sampai saat itu jangan
   naikkan klaimnya.

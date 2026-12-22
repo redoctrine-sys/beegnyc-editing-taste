@@ -5,15 +5,22 @@ description: Flow editing After Effects dari HOBO Ae — speed ramp dengan curve
 
 # 08 — HOBO Ae: Flow Speed Ramp, Curve Time Remap
 
-## Sumber dan status
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Speed ramp dengan curve Time Remap agar kecepatan, arah, dan akselerasi gerakan menyambung melewati cut |
+| Kapan pakai | Dua shot satu aksi terasa patah energinya; satu aksi butuh aksen kecepatan di titik kontak |
+| Use case | Ayunan palu melambat sesaat sebelum paku masuk, lalu shot berikut melanjutkan energi benturannya |
+| Input | Dua shot satu aksi atau satu aksi beraksen, frame kontak, beat tujuan |
+| Output | Curve ramp di kedua sisi cut (ease-in keluar, ease-out masuk, atau lembah di kontak) tanpa rasa rem mendadak |
+| Skill terkait | 02 beat accent · 06 transisi |
+| Status sumber | Baris 08 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
+## Sumber dan batas klaim
 
 - https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s · momen 2:52
-- Status tercatat: `cek_live_chrome_pc` 2026-12-22 via Chrome PC. Yang
-  tercatat dari cek itu: flow editing memakai speed ramp yang dibentuk
-  curve pada Time Remap.
-- Status itu **tidak terverifikasi ulang** pada sesi sintesis; ia bertumpu
-  pada cek Chrome PC yang tercatat, bukan cek baru. Itu saja yang tercatat
-  dari sumbernya. Seluruh langkah, angka,
+- Seluruh langkah, angka,
   contoh, dan latihan di bawah adalah **[sintesis]** cara menerapkan teknik
   tersebut — bukan kutipan, bukan langkah persis, dan bukan angka curve
   dari tutorial HOBO Ae. Jangan mengutip angka di skill ini sebagai
@@ -88,7 +95,7 @@ lambat pada lembah, paling cepat pada puncak/hentakan), bukan titik tengah
 ramp secara membabi buta. Bila aksen bunyi dan titik ekstrem curve tidak
 bertemu di frame yang sama, salah satunya yang digeser — biasanya curve.
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 
 ### 1. Tandai beat dan frame kontak sebelum menyentuh curve
 

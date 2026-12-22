@@ -5,14 +5,22 @@ description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, 
 
 # 17 — Skale: Hook Curve Launch Script
 
+## Kartu skill
+
+| | |
+|---|---|
+| Fungsi | Struktur script launch: drop → reveal → name → pain → demo → proof → CTA → payoff |
+| Kapan pakai | Menulis script launch/demo pendek yang harus menahan penonton dari detik pertama sampai satu tindakan |
+| Use case | Launch fitur aplikasi 30 detik: dibuka momen paling aneh dari hasil akhir, nama disebut sesudah penonton peduli, ditutup payoff yang menggemakan drop |
+| Input | Produk/fitur, klaim pembuka yang bisa dibuktikan, demo, proof, dan satu tindakan akhir |
+| Output | Script delapan beat tertulis + anggaran durasi per tahap untuk diuji (bukan gerbang) |
+| Skill terkait | 05 beats/muted · 02 flow · 18 retensi |
+| Status sumber | Baris 17 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
+
 **Urutan akhir [sintesis]:** bukti/proof ditahan sampai terbaca, lalu CTA, lalu payoff — payoff sesudah CTA hanya bila CTA ≤2 detik. Hook di 05 = Drop+Reveal di 17.
 
-## Sumber dan status
+## Sumber dan batas klaim
 - https://x.com/dchernyshuk/status/2132843830336700657
-- Status: `cek_live_chrome_pc` 2026-12-22 via Chrome PC.
-- Cek ulang 2026-12-22: fetch teks x.com terblokir kebijakan,
-  jadi isi post **tidak terverifikasi ulang** pada 2026-12-22. Status di atas
-  bertumpu pada cek Chrome PC yang tercatat di repo, bukan cek baru.
 - Struktur yang tercatat dari cek itu: Hook Curve — drop → reveal → name →
   pain → demo → proof → CTA → payoff. Penjelasan tiap tahap, langkah,
   angka, dan contoh di bawah [sintesis]/[usulan uji] dari nama tahapnya;
@@ -49,7 +57,7 @@ Kurva hook menahan penonton dengan urutan janji yang dibayar bertahap:
 - Jangan pakai bila proof belum ada. Kurva tanpa proof adalah janji;
   lebih jujur potong CTA dan akhiri di demo, atau tunda launch.
 
-## Langkah kerja [sintesis]
+## Workflow — langkah kerja [sintesis]
 1. **Tulis payoff dulu, satu kalimat.** Hasil akhir apa yang membuat
    penonton merasa dibayar? Bila payoff tidak bisa ditulis, drop belum
    bisa dipilih — drop adalah janji yang payoff bayar.
