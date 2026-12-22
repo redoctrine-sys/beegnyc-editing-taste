@@ -1,6 +1,6 @@
 # Worksheet long-form — beat map, kurva pace, spotting, ukur referensi
 
-Template isian pendamping [`README.md`](README.md). Salin per video.
+Template isian pendamping case long-form di folder ini: [case 04 dokumenter](cases/04-dokumenter-long-form.md), [case 05 map/timeline](cases/05-map-timeline-long-form.md), dan overlay explainer panjang [case 03](cases/03-explainer-vo.md). Salin per video.
 Status sumber tidak dinyatakan di sini; lihat registry
 [`status-sumber.md`](../skills/beegnyc-editing-taste/references/status-sumber.md)
 baris LF.

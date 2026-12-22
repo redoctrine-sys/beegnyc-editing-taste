@@ -44,8 +44,9 @@ style replication, audit). Ia memetakan skill 01–22 menjadi
 inti/pendukung/hindari per case **[opini editor]**, tidak menggantikan
 routing di bawah, dan tidak menyatakan status sumber (itu tetap di
 `references/status-sumber.md`). Tiap case punya bagian pengayaan
-lintas-format; case 04/05 (dokumenter/map long-form) lanjut ke add-on
-`../../long-form-documentary/README.md` + worksheet-nya.
+lintas-format. Long-form masuk tree case dibagi per model: dokumenter
+case 04, map case 05, explainer panjang overlay 03, seri overlay 13,
+ukur referensi 14, isian `../../tree-case-model-video/worksheet-long-form.md`.
 
 Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 
@@ -359,7 +360,7 @@ Routing kelompok format → pengayaan yang dibuka:
 |---|---|---|
 | Launch/iklan/short/milestone | 01, 02, 11, 12 | LF-08, LF-20 hipotesis, LF-21 snippet, LF-12 peak |
 | Explainer/tutorial/data | 03, 08, 16 | LF-11, LF-07, LF-09, LF-19 hipotesis |
-| Dokumenter/map long-form | 04, 05 | Add-on `long-form-documentary/` (LF-10, LF-11, LF-12, LF-24) |
+| Dokumenter/map long-form | 04, 05 | Workflow long-form di dalam case 04/05 tree case (LF-10, LF-11, LF-12, LF-24) |
 | Montage/musik/mood | 06, 09, 17 | LF-03, LF-01, LF-15, LF-16 |
 | Vlog/wawancara | 07, 10 | LF-14, LF-11, LF-09 |
 | Seri/audit | 13, 14, 15 | LF-07, LF-22, LF-08 |

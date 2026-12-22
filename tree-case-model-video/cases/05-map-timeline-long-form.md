@@ -82,8 +82,83 @@ Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
 baris LF. Angka [usulan uji], bukan gerbang.
 
 - **Sumber baru relevan:** LF-05 satu kalimat satu gerakan; LF-19 satu peta satu pertanyaan (hipotesis); LF-24 toggle darat; LF-18 humanize lines; LF-06 format teramati saja.
-- **Workflow tambahan:** Workflow peta di dalam add-on [`long-form-documentary/`](../../long-form-documentary/README.md): satu peta satu pertanyaan, label tampil=diucapkan, zoom bertahap kembali wide, toggle peta↔darat/manusia, garis dihidupkan manusia di ujungnya.
+- **Workflow tambahan:** Workflow peta ada di bagian "Long-form map di dalam case ini" di bawah; workflow dokumenter umum overlay dari [case 04](04-dokumenter-long-form.md).
 - **Angka uji [usulan uji]:** Label N kata/3 + 1 dtk; uji batas peta terus 60–90 dtk; satu perubahan peta satu beat.
 - **Anti-pattern tambahan:** Peta 10 menit tanpa manusia; label tak diucapkan; zoom saat membaca; format channel besar ditiru tanpa mengukur pace-nya.
 - **Contoh [ilustratif]:** Orient wilayah wide → zoom bertahap ke rute → darat: manusia di pelabuhan → kembali wide akibat wilayah.
-- **Kaitan skill:** Skill 10, 14, 15, 11, 02 + add-on long-form.
+- **Kaitan skill:** Skill 10, 14, 15, 11, 02 + workflow long-form case ini/04.
+
+---
+
+## Long-form map di dalam case ini
+
+Bagian ini rumah workflow long-form untuk **model peta/kronologi**.
+Workflow dokumenter umum (radio cut, beat map, kurva pace, spotting)
+ada di [case 04](04-dokumenter-long-form.md) dan dipakai sebagai overlay
+bila video peta juga multi-bab; aturan khusus peta di sini menang untuk
+segmen peta. Isian: [`../worksheet-long-form.md`](../worksheet-long-form.md).
+Status LF hanya registry.
+
+### Prinsip peta [sintesis sumber LF]
+
+- **Satu peta satu pertanyaan; label tampil = label diucapkan; zoom
+  bertahap lalu kembali wide** [LF-19, hipotesis vendor].
+- **Peta tidak membawa 10 menit sendirian:** toggle peta ↔ darat/manusia
+  [LF-24].
+- **Satu kalimat VO = satu gerakan kamera; label terpin** [LF-05].
+- **Garis dihidupkan manusia di kedua ujungnya** [LF-18].
+- Format channel sejarah besar hanya bukti format, bukan aturan/angka
+  [LF-06]; ukur pace referensi sendiri [LF-07, case 14].
+
+### Workflow segmen peta
+
+1. Tulis pertanyaan segmen sebelum menggambar peta; satu perubahan
+   wilayah/rute = satu beat.
+2. Orient wide → zoom bertahap ke rute/wilayah → tahan label terbaca →
+   toggle darat/manusia di ujung garis → kembali wide untuk akibat.
+3. Label hanya yang diucapkan VO; label ditahan N kata/3 + 1 dtk
+   [usulan uji]; jangan zoom saat penonton membaca.
+4. Whoosh hanya gerak besar; hening sebelum titik balik; musik menipis
+   di kalimat padat nama/tanggal (overlay case 04 untuk spotting).
+5. QC freeze-frame hierarki, layar kecil, bisu sebab-akibat, fakta
+   nama/tanggal/batas dicek terpisah.
+
+### Decision tree peta
+
+```text
+Peta datar? → toggle darat/manusia [LF-24].
+Label tak terbaca? → tahan kamera, kurangi label.
+Dua pertanyaan dalam satu peta? → pecah dua segmen [LF-19].
+Garis tanpa manusia? → tambah ujung manusia [LF-18].
+Data belum pasti? → tandai skematik/hedge, jangan animasikan fakta.
+```
+
+### Angka uji peta [usulan uji]
+
+Label N/3+1 dtk; batas peta terus-menerus diuji 60–90 dtk sebelum
+toggle [prinsip LF-24]; satu perubahan = satu beat; satu kalimat =
+satu gerakan [LF-05].
+
+### Anti-pattern peta
+
+Peta 10 menit tanpa manusia [LF-24]; label tak pernah diucapkan; zoom
+saat membaca [LF-19]; whoosh tiap gerak kamera; meniru format channel
+besar tanpa mengukur [LF-06]; batas wilayah karangan dianimasikan pasti.
+
+### Contoh [ilustratif]
+
+Orient wilayah wide → zoom bertahap ke rute pelabuhan → darat: manusia
+di dermaga → kembali wide: akibat wilayah berubah, hold.
+
+### Sumber pengayaan model peta
+
+URL dari riset, belum dicek ulang; status hanya registry.
+
+| Kode | Sumber | Yang diambil |
+|---|---|---|
+| LF-05 | Johnny Harris — https://www.youtube.com/watch?v=GsojLuJpe_0 | Kalimat=gerakan, label terpin |
+| LF-06 | Epic History/Kings and Generals/Historia Civilis/Fall of Civilizations | Bukti format saja |
+| LF-07 | Kevin Tabares — https://umbrellacreators.com/blog/how-to-edit-documentary-youtube-videos | Ukur pace referensi |
+| LF-18 | Nieman/Vox Borders — https://www.niemanlab.org/2018/08/explanatory-video-engagement-how-voxs-borders-series-is-humanizing-the-map-and-building-local-source-networks/ | Humanize lines |
+| LF-19 | openCanviz (vendor) | Satu peta satu pertanyaan, hipotesis |
+| LF-24 | Sam Ellis/Vox (Storybench) | Toggle peta↔darat |

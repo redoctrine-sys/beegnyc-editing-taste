@@ -61,17 +61,17 @@ bertanda **[hati-hati]** dan jangan jadikan alasan menolak aturan kuat.
 
 ## Tabel status pengayaan LF (di luar 22 tutorial)
 
-Sumber pengayaan untuk add-on `long-form-documentary/`, pendalaman case,
+Sumber pengayaan untuk long-form di dalam `tree-case-model-video/` (dibagi per model video), pendalaman case,
 dan pengayaan skill 01–22. Risetnya campuran ringkasan video, artikel,
 format teramati, snippet/mirror X, dan hipotesis vendor/SEO. Kriteria
 tingkat LF: sumber bernama yang isinya terbaca/terringkas riset =
 Hati-hati; format teramati tanpa isi, materi vendor, hipotesis SEO, dan
 snippet engagement = Bukan dasar aturan. Belum ada sumber LF yang
-ditonton/dibaca ulang penuh oleh penyusun add-on, jadi tidak ada baris
+ditonton/dibaca ulang penuh oleh penyusun case, jadi tidak ada baris
 LF yang berstatus Kuat; label "terbaca via riset" berarti terbaca oleh
 riset pengayaan, belum diverifikasi ulang. Angka views dari riset tidak
 dikutip sebagai bukti kualitas. URL yang tidak terverifikasi tidak
-dikarang; URL yang tertulis di add-on adalah URL dari riset, belum
+dikarang; URL yang tertulis di case adalah URL dari riset, belum
 dicek ulang.
 
 | Kode | Sumber | Tingkat | Bukti / batas yang mengikat |

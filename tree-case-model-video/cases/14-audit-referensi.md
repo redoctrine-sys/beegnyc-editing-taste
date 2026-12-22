@@ -76,3 +76,16 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Meniru permukaan satu video; mengarang engagement; menyimpulkan sebab dari korelasi format.
 - **Contoh [ilustratif]:** Dua explainer diukur: pola hold dan info baru yang sama jadi calon aturan; sisanya opini.
 - **Kaitan skill:** Skill 20, 02, 18, 21.
+
+---
+
+## Latihan ukur referensi long-form
+
+1. Pilih referensi long-form; ukur frame-by-frame [LF-07]: tiap cut,
+   ASL per bab, hold terpanjang + yang berubah di frame.
+2. Gambar kurva pace referensi (ASL + info-baru/menit) dan assembly
+   sendiri di sumbu sama; beda terbesar = hipotesis perbaikan pertama.
+3. Sepuluh baris VO: gambar mengulang kata atau menambah bukti/rasa?
+4. Ulangi format berbeda (dokumenter wawancara vs video peta). Aturan
+   muncul di keduanya baru calon aturan; sisanya [opini editor].
+Isian: [`../worksheet-long-form.md`](../worksheet-long-form.md) bagian 4.

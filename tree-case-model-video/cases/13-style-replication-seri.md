@@ -77,3 +77,13 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Profil kata sifat; gaya berubah diam-diam; angka format lain diimpor.
 - **Contoh [ilustratif]:** Episode baru dipotong editor lain hanya dengan profil; penonton lama mengenali dunia yang sama.
 - **Kaitan skill:** Skill 21, 09, 11, 20.
+
+---
+
+## Overlay seri long-form
+
+Seri dokumenter/map memakai case 04/05 per episode; yang dikunci antar-
+episode di case ini: profil gaya, variasi tema musik per bab [LF-10],
+motif dibayar (sumber 19), dan catatan keputusan diubah jadi aturan
+angka yang diuji di seri sendiri [LF-22] — angka konteks lain tidak
+diimpor mentah. Ukur episode sendiri seperti referensi [LF-07, case 14].

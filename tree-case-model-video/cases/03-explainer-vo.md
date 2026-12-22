@@ -80,3 +80,14 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** VO membaca teks layar; gambar stok pengisi; grafik berjalan saat harus dibaca.
 - **Contoh [ilustratif]:** Orient masalah 30 dtk → Prove data+contoh manusia → Move keputusan/aturan baru → penutup satu kalimat.
 - **Kaitan skill:** Skill 02, 03, 10, 14, 15, 18.
+
+---
+
+## Overlay explainer panjang (>10 menit)
+
+Bila explainer melewati 10 menit/multi-bab, jangan membuat workflow
+sendiri: pakai workflow dokumenter [case 04](04-dokumenter-long-form.md)
+diperkecil — radio cut, beat Orient/Prove/Move [LF-09], haiku narration
+[LF-11], gambar per baris VO [LF-07], kurva info-baru [LF-08] — tanpa
+arsip/wawancara wajib. Segmen peta/grafik mengikuti case 05/16. Isian
+[`../worksheet-long-form.md`](../worksheet-long-form.md).

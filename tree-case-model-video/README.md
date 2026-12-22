@@ -31,9 +31,11 @@ ke jenis video.
   pertunjukan. Case 9 dan 10 memakai prinsip umum dan menandainya
   **[opini editor]**; jangan mengutipnya sebagai isi tutorial.
 - Tiap case punya bagian **Pengayaan case** (sumber LF, workflow, angka
-  uji, anti-pattern, contoh, kaitan skill). Case 04/05 lanjut ke add-on
-  root [`../long-form-documentary/README.md`](../long-form-documentary/README.md)
-  untuk workflow long-form utuh + worksheet.
+  uji, anti-pattern, contoh, kaitan skill). Long-form documentary
+  **masuk folder ini dan dibagi per model video**, bukan folder root
+  terpisah: dokumenter di case 04, peta/kronologi di case 05, explainer
+  panjang overlay case 03, seri overlay case 13, ukur referensi case 14,
+  isian bersama [`worksheet-long-form.md`](worksheet-long-form.md).
 - Angka (durasi, kata, hold) adalah **[usulan uji]**, titik mulai, bukan
   gerbang. Contoh dan nilai default lain: `../skills/beegnyc-editing-taste/references/mulai-cepat.md`,
   `../skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md`.
@@ -137,6 +139,18 @@ map, lalu catat di decision log bahwa jenis video ini belum punya case.
 (+ overlay bila perlu). 3. Buka file case itu: ciri, skill
 inti/pendukung/hindari, catatan tempo/audio/visual/QC, risiko, output,
 varian, beat map, decision tree mini, angka uji, anti-pattern, checklist,
-dan latihan. 4. Buka skill dalam urutan case. 5. Catat keputusan di
+dan latihan. 4. Buka skill dalam urutan case. Video long-form isi
+[`worksheet-long-form.md`](worksheet-long-form.md). 5. Catat keputusan di
 [`templates/decision-log.md`](../templates/decision-log.md).
+
+## Long-form dibagi per model video
+
+| Model | Rumahnya | Isi |
+|---|---|---|
+| Dokumenter multi-bab | [Case 04](cases/04-dokumenter-long-form.md) | Radio cut, beat map, kurva pace, spotting, QC, contoh 24 mnt |
+| Map/timeline | [Case 05](cases/05-map-timeline-long-form.md) | Satu peta satu pertanyaan, toggle darat, label, zoom |
+| Explainer panjang | [Case 03](cases/03-explainer-vo.md) overlay 04 | Workflow 04 diperkecil, haiku, gambar/baris VO |
+| Seri multi-episode | [Case 13](cases/13-style-replication-seri.md) overlay 04/05 | Profil gaya, motif, aturan angka seri sendiri |
+| Audit/ukur referensi | [Case 14](cases/14-audit-referensi.md) | Frame-by-frame, ASL, kurva pace referensi |
+| Isian per video | [`worksheet-long-form.md`](worksheet-long-form.md) | Beat map, kurva, spotting, ukur, QC |
 

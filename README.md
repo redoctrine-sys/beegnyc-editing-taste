@@ -17,9 +17,10 @@ apakah sebuah cut benar-benar bekerja.
    untuk memilih case dan urutan skill; status sumber tetap di registry.
    Tiap case dan tiap skill 01–22 punya bagian pengayaan lintas-format
    (sumber LF, workflow, angka uji, anti-pattern, contoh).
-0c. Video dokumenter/map >10 menit: lanjut ke add-on root
-   `long-form-documentary/README.md` (radio cut → beat map → kurva pace
-   → sound spotting → QC) + `long-form-documentary/worksheet.md`.
+0c. Video long-form: tetap di dalam `tree-case-model-video/`, dibagi per
+   model — dokumenter case 04, map case 05, explainer panjang overlay
+   case 03, seri overlay case 13, ukur referensi case 14 — plus
+   `tree-case-model-video/worksheet-long-form.md`.
 1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — urutan baca,
    routing tugas, glosarium, workflow, dan QC ada di sana.
 2. Cek status sumber di
@@ -33,18 +34,13 @@ apakah sebuah cut benar-benar bekerja.
 
 ## Isi
 
-- `long-form-documentary/` — **folder add-on di root**: pengayaan
-  long-form (dokumenter/explainer panjang, termasuk peta) dari riset
-  YouTube/artikel/X — fungsi/use case, tabel sumber berkode LF, workflow
-  radio cut → beat map → kurva pace → sound spotting → QC, decision
-  tree, angka uji [usulan], anti-pattern transfer launch, contoh
-  timeline, checklist, latihan ukur referensi, dan `worksheet.md`.
-  Status sumber LF hanya di registry.
 - `tree-case-model-video/` — **folder add-on di root**: `README.md` berisi
   intake + decision tree, dan `cases/01-…` sampai `cases/17-…` berisi
   pendalaman tiap case model video (varian, beat map, decision tree mini,
   angka uji, anti-pattern, checklist, latihan) beserta urutan skill 01–22
-  inti/pendukung/hindari. Tidak menyatakan status sumber.
+  inti/pendukung/hindari. Long-form documentary masuk folder ini dibagi
+  per model (case 03/04/05/13/14) + `worksheet-long-form.md`. Tidak
+  menyatakan status sumber.
 - `skills/beegnyc-editing-taste/SKILL.md` — skill utama.
 - `skills/beegnyc-editing-taste/references/status-sumber.md` — **satu-satunya
   sumber kebenaran status verifikasi** 22 sumber dan izin pakainya.
@@ -80,10 +76,11 @@ Folder [`tree-case-model-video/`](tree-case-model-video/README.md) di root, seja
 
 ## Pengayaan long-form dan lintas-format
 
-Add-on [`long-form-documentary/`](long-form-documentary/README.md) di root
-(sejajar README, `skills/`, `tree-case-model-video/`, `templates/`)
-mensintesis riset long-form untuk case 04/05 dan prinsip yang berlaku
-lintas-format. Pengayaan yang sama diterapkan per file: **tiap skill
+Riset long-form **tidak lagi folder root terpisah**: ia masuk
+[`tree-case-model-video/`](tree-case-model-video/README.md) dan dibagi
+sesuai model video — dokumenter case 04, map case 05, explainer panjang
+overlay case 03, seri overlay case 13, ukur referensi case 14 — plus
+prinsip lintas-format. Pengayaan yang sama diterapkan per file: **tiap skill
 01–22** punya bagian "Pengayaan lintas use case" dan **tiap case 01–17**
 punya bagian "Pengayaan case" — sumber LF relevan, workflow tambahan,
 angka uji [usulan], anti-pattern, contoh, dan kaitan case/skill. Skill
@@ -92,8 +89,9 @@ hanya ada di registry; README ini tidak menyatakan tingkat sumber.
 
 | Add-on | Fungsi | Use case |
 |---|---|---|
-| [Long-form documentary](long-form-documentary/README.md) | Workflow >10 mnt multi-bab: radio cut, beat map, kurva pace, spotting, QC | Dokumenter, explainer panjang, video peta/kronologi |
-| [Worksheet long-form](long-form-documentary/worksheet.md) | Template beat map, kurva pace, spotting sheet, ukur referensi | Diisi per video long-form |
+| [Case 04 dokumenter](tree-case-model-video/cases/04-dokumenter-long-form.md) | Workflow >10 mnt multi-bab: radio cut, beat map, kurva pace, spotting, QC | Dokumenter sejarah/biografi/investigasi/alam |
+| [Case 05 map](tree-case-model-video/cases/05-map-timeline-long-form.md) | Satu peta satu pertanyaan, toggle darat, label/zoom | Video peta/kronologi panjang |
+| [Worksheet long-form](tree-case-model-video/worksheet-long-form.md) | Template beat map, kurva pace, spotting sheet, ukur referensi | Diisi per video long-form |
 
 ## Peta 22 skill per tutorial (01–22)
 
