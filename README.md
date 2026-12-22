@@ -12,6 +12,9 @@ apakah sebuah cut benar-benar bekerja.
 0. Baca `skills/beegnyc-editing-taste/references/mulai-cepat.md` (5 menit:
    default, gejala→tindakan, sub-beat demo, checklist 1 halaman), lalu
    `references/contoh-tugas-nyata.md` contoh paling mirip tugasmu.
+0b. Bila belum yakin jenis videonya, jalankan decision tree di add-on
+   `skills/beegnyc-editing-taste/references/tree-case-model-video.md`
+   untuk memilih case dan urutan skill; status sumber tetap di registry.
 1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — urutan baca,
    routing tugas, glosarium, workflow, dan QC ada di sana.
 2. Cek status sumber di
@@ -32,6 +35,12 @@ apakah sebuah cut benar-benar bekerja.
   link, timestamp momen, dan isi ringkas yang tercatat.
 - `skills/beegnyc-editing-taste/references/mulai-cepat.md` — mulai cepat 5 menit.
 - `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 4 contoh tugas utuh.
+- `skills/beegnyc-editing-taste/references/tree-case-model-video.md` —
+  **add-on**: decision tree memilih jenis/model video (launch/demo, iklan,
+  explainer VO, dokumenter, map/timeline, montage, vlog, tutorial, musik,
+  wawancara, short vertical, milestone, style replication, audit) beserta
+  urutan skill 01–22 inti/pendukung/hindari per case. Tidak menyatakan
+  status sumber; hanya memetakan skill yang sudah ada.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
 
 ## Peta 22 skill per tutorial (01–22)

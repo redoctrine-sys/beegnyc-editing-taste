@@ -36,6 +36,15 @@ dipilih diam-diam — catat konfliknya di decision log, pilih yang melayani beat
 video ini, dan tandai pilihan itu **[opini editor]**; (4) **[opini editor]**
 tidak pernah mengalahkan aturan kuat; (5) bila tugas bergantung pada sumber lemah (mis. kerangka launch 17), pakai strukturnya sebagai rencana kerja, tandai **[hati-hati]** di decision log, dan jangan jadikan alasan menolak aturan kuat.
 
+**Add-on pemilihan model video:** bila jenis videonya belum jelas atau
+campuran, pakai decision tree di `references/tree-case-model-video.md`
+(case: launch/demo, iklan, explainer VO, dokumenter, map/timeline,
+montage, vlog, tutorial, musik, wawancara, short vertical, milestone,
+style replication, audit). Ia memetakan skill 01–22 menjadi
+inti/pendukung/hindari per case **[opini editor]**, tidak menggantikan
+routing di bawah, dan tidak menyatakan status sumber (itu tetap di
+`references/status-sumber.md`).
+
 Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 
 | Tugas | Urutan skill |
