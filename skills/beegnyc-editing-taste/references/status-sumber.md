@@ -215,6 +215,8 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 - DP-53: https://digitals.live/how-to-repurpose-livestreams-into-content
 - DP-54: https://slimer.live/post-stream-repurposing-workflow
 - DP-55: https://refinery.live/content-repurposing-workflow-from-one-livestream
+- DP-56: https://x.com/startupideaspod/status/2129985935358279849
+- DP-57: https://www.youtube.com/watch?v=i0cssE-j33c
 
 | Kode | Sumber | Cakupan baca | E/T/I |
 |---|---|---|---|
@@ -273,7 +275,7 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 | DP-53 | digitals.live repurpose | artikel penuh vendor | E1/T1/I3 |
 | DP-54 | slimer.live workflow | artikel penuh vendor | E1/T1/I3 |
 | DP-55 | refinery.live repurpose | artikel penuh vendor | E1/T1/I3 |
-| DP-56 | X @startupideaspod "How to Go Viral (Without Getting Lucky)" https://x.com/startupideaspod/status/2129985935358279849 (8 Des 2026; 44.618 views, 396 likes, 818 bookmarks saat cek Chrome PC 2026-12-22) | artikel penuh dibaca di Chrome PC | E1/T1/I1 |
-| DP-57 | YouTube Abdullah "How to Develop Better Editing Taste!" https://www.youtube.com/watch?v=i0cssE-j33c (0:56, 1.242 views, 19 Des 2026) | deskripsi + transkrip penuh 0:00-0:51 via browser | E1/T1/I1 |
+| DP-56 | X @startupideaspod How to Go Viral (ringkasan metode tamu Victor Guo; 8 Des 2026; 44.618 views/396 likes/818 bookmarks) | artikel penuh, dicek 2026-12-22 oleh Kowalski via Chrome PC Skipper, locator bagian create/measure | E1/T1/I1 |
+| DP-57 | YouTube Abdullah How to Develop Better Editing Taste (0:56, 1.242 views, 19 Des 2026) | deskripsi penuh + transkrip parsial 0:00-0:51, dicek 2026-12-22 oleh Kowalski via browser | E2/T2/I1 |
 
 Syarat naik tingkat: URL/ID persis, tanggal cek + pembaca, cakupan baca, locator klaim, engagement apa adanya bila disebut, arsip bukti, pisah observasi/inferensi; angka platform ditinjau ulang ≤90 hari. Satu sumber satu baris; bundel LF/TC lama wajib dipecah pada audit berikutnya.

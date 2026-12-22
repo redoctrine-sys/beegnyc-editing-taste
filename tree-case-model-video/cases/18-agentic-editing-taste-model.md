@@ -55,12 +55,12 @@ Lahir dari audit X; temuan/batasnya hanya di registry TC-33 (plus LF-22). tingka
 
 ## Pendalaman sumber penuh 2026-12-22
 
-Case ini overlay workflow; bukti X sebelumnya belum digantikan sumber penuh pada pengayaan ulang ini — statusnya di registry, tidak dinaikkan. Praktik satu variabel per iterasi dan akhir dirancang dipinjam sebagai [sintesis/opini editor] dari case lain, bukan bukti agentic editing. Prinsip taste model tetap [sintesis/opini editor] sampai ada sumber primer penuh yang dibaca.
+Case ini overlay workflow; bukti X sebelumnya belum digantikan sumber penuh pada pengayaan ulang ini — statusnya di registry, tidak dinaikkan. Praktik satu variabel per iterasi dan akhir dirancang dipinjam sebagai [sintesis/opini editor] dari case lain, bukan bukti agentic editing. Prinsip taste model tetap [sintesis/opini editor]; DP-56/57 di bawah menopang metode, bukan membuktikan hasil.
 
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
 
 
-## Sumber primer baca penuh (2026-12-22)
+## Sumber baca penuh/parsial (2026-12-22)
 
-- DP-56 (X @startupideaspod): sistem ideate-create-measure; editing taste ditulis jadi skill dan diberi video referensi; uji banyak hook, ubah satu variabel. Status di registry.
-- DP-57 (YouTube Abdullah): taste tumbuh dari tontonan yang dianalisis (film, dokumenter, musik, SFX, hening, transisi), bukan sekadar ditonton; terapkan ke edit sendiri. Status di registry.
+- DP-56 (X @startupideaspod, sekunder): ideate-create-measure; editing taste ditulis jadi skill + video referensi berlabel; satu variabel per iterasi [DP-56]. Uji hook viral TIDAK diimpor ke long-form. Measure dihubungkan ke case 15, bukan berhenti di engagement.
+- DP-57 (YouTube Abdullah, primer parsial): analisis referensi per lapisan musik/SFX/hening/transisi sebelum menulis aturan [DP-57]; penguat skill 27/34.
