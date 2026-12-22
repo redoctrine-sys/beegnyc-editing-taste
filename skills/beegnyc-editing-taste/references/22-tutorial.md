@@ -97,7 +97,7 @@ hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
 - Pendekatan publik: ambience + whoosh + click + build + crash + swell.
 - Bukan bukti isi video ini.
 
-## Launch scripts — belum terverifikasi isi
+## Belum terbaca (terblokir / judul file saja)
 
 ### 17. Skale — dchernyshuk
 - https://x.com/dchernyshuk/status/2132843830336700657 · `terblokir_X`

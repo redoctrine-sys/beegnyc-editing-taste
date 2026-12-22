@@ -28,7 +28,7 @@ tutorial ditandai **[opini editor]**.
    kamera di setiap beat membuat ritme mekanis dan mudah ditebak.
 4. **Aliran mata menyambung.** Arah gerak, posisi subjek, dan titik perhatian
    di akhir shot harus menuntun mata ke awal shot berikutnya.
-5. **Transisi punya tujuan atau tidak ada.** Transisi dekoratif terasa murah
+5. **[hati-hati] Transisi punya tujuan atau tidak ada.** Transisi dekoratif terasa murah
    walau mulus. Cut bersih yang tepat mengalahkan efek tanpa alasan.
 6. **[hati-hati] Emosi dan kontinuitas dipertimbangkan bersama.** Nama chapter
    sumber 04 menyebut keduanya; peringkat di antara keduanya tidak
@@ -104,6 +104,11 @@ Urutan berikut adalah **[opini editor]** yang konsisten dengan premis sumber 06 
 **[opini editor]** Satu grammar transisi sederhana yang diulang konsisten
 cenderung lebih baik daripada efek baru tiap shot. Hindari blur, shake, dan
 zoom cepat saat penonton harus membaca teks atau memahami detail.
+
+**[opini editor]** Velocity/blur/shake: puncak kecepatan tepat di cut lalu
+settle di shot berikutnya; arah mengikuti gerak; tidak pernah saat penonton
+harus membaca teks/detail; shake dosis kecil pada impact saja. Uji hapus:
+ganti cut bersih, bila tidak ada yang rusak versi bersih menang.
 
 ### 6. Warna **[hati-hati: sumber 11 probable]**
 

@@ -14,6 +14,36 @@ apakah sebuah cut benar-benar bekerja.
   timestamp momen dan status verifikasi.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
 
+## Skill per tutorial (01–22)
+
+Tiap tutorial punya skill sendiri-sendiri, diperdalam dari source terbaca
+(5 transkrip penuh: 01, 02, 05, 12, 14). Skill 08 dan 17–22 hanya kerangka
+verifikasi karena isinya belum terbaca. Status verifikasi tiap sumber dicatat
+jujur di dalam skillnya; sumber lemah tidak menjadi aturan kuat.
+
+- `skills/01-power-of-simple-editing/SKILL.md`
+- `skills/02-only-5-editing-secrets/SKILL.md`
+- `skills/03-edit-like-a-god/SKILL.md`
+- `skills/04-know-when-to-cut/SKILL.md`
+- `skills/05-launch-videos-beats-not-cuts/SKILL.md`
+- `skills/06-herman-huang-transisi-bertujuan/SKILL.md`
+- `skills/07-karl-shakur-match-cut/SKILL.md`
+- `skills/08-hobo-ae-belum-terverifikasi/SKILL.md`
+- `skills/09-aaronworldd-transisi-sederhana/SKILL.md`
+- `skills/10-creative-mind-motion-graphics-claude/SKILL.md`
+- `skills/11-andrew-color-grading/SKILL.md`
+- `skills/12-tim-runia-only-3-sound-effects/SKILL.md`
+- `skills/13-christopher-balladarez-cinematic-sound/SKILL.md`
+- `skills/14-skymography-sound-design-anything/SKILL.md`
+- `skills/15-gaku-lange-improved-sound-design/SKILL.md`
+- `skills/16-elliott-sauvage-sound-approach/SKILL.md`
+- `skills/17-skale-dchernyshuk/SKILL.md`
+- `skills/18-vetted-fixe-actuallyvetted/SKILL.md`
+- `skills/19-vetted-red5-actuallyvetted/SKILL.md`
+- `skills/20-gte-video-breakdown/SKILL.md`
+- `skills/21-gta-video-breakdown/SKILL.md`
+- `skills/22-whop-2b-video-breakdown/SKILL.md`
+
 ## Kejujuran sumber
 
 Tidak semua sumber terverifikasi pada tingkat yang sama. Transkrip penuh boleh

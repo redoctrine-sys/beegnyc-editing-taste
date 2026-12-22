@@ -1,0 +1,204 @@
+---
+name: 03-edit-like-a-god
+description: Narasi sebelum filming, musik sebagai potongan puzzle terpenting, dan silsilah referensi bernama, dari tutorial Sleepy Charlie "How to Edit like a GOD". Pakai saat memilih musik yang tidak generik, memutuskan urutan narasi-gambar, mencatat referensi rasa secara eksplisit, atau menahan grade dan gear agar tidak menggantikan cahaya dan emosi.
+---
+
+# 03 — How to Edit like a GOD (Sleepy Charlie)
+
+Inti skill ini: audio memimpin gambar. Narasi direkam sebelum filming,
+musik adalah potongan puzzle terpenting yang memberi ide pacing, dan rasa
+dibangun dari silsilah referensi yang bernama — bukan dari gear, bukan dari
+grade berlebihan, bukan dari musik generik.
+
+Peringatan status sejak awal: sumber ini video Q&A, bukan tutorial langkah
+demi langkah. Ia lebih lemah sebagai tutorial dibanding sumber transkrip
+penuh lain dalam daftar yang sama, dan skill ini memperlakukannya sebagai
+**pendukung**: prinsip arah (audio dulu, musik spesifik, less is more),
+bukan resep teknis. Judul "like a GOD" adalah bahasa kreator, bukan klaim
+yang diwarisi.
+
+## Apa yang sebenarnya ada di momen link
+
+Timestamp momen 2:17 adalah **silsilah inspirasi**: Gawx dipuji karena
+pilihan musik dan pacing yang impeccable; Jake Frew disebut honorable
+mention. Itu saja yang terbaca tentang keduanya di momen tersebut. Skill
+ini tidak mengatribusikan teknik spesifik apa pun kepada Gawx atau Jake
+Frew selain pujian yang tercatat itu. Yang diwarisi adalah kebiasaannya:
+menyebut referensi rasa dengan nama dan alasan spesifik (musik, pacing),
+bukan "terinspirasi banyak kreator".
+
+Keputusan lain yang terbaca dari transkrip Q&A:
+
+- Narasi direkam sebelum filming; audio memimpin gambar.
+- Rough cut menyatukan organizing, pacing, sound, dan musik; musik memberi
+  ide pacing.
+- Musik potongan puzzle terpenting; tolak musik generik yang cheesy.
+- Grade less is more; lighting sebelum gear.
+
+## Kapan pakai
+
+- Video digerakkan narasi (essay, profil, dokumenter pendek, explainer
+  bercerita) dan gambar selalu terasa mengejar kata-kata.
+- Musik terasa seperti tempelan stok: gambar bagus, emosi datar, terasa
+  tidak autentik.
+- Pacing buntu — tidak tahu shot mana dipendekkan/dipanjangkan — dan butuh
+  struktur luar yang memberi ide: musik.
+- Tim/penonton bertanya "rasanya mau seperti apa?" dan jawabannya masih
+  kata sifat kabur, belum referensi bernama.
+- Godaan membeli gear atau menaikkan grade untuk menambal gambar yang
+  cahayanya belum beres.
+
+## Kapan jangan pakai (atau pakai sebagian saja)
+
+- Peristiwa spontan/dokumenter observasional yang narasinya tidak bisa
+  ditulis sebelum kejadian: rekam dulu, narasi menyusul; yang tetap berlaku
+  adalah musik spesifik dan lighting sebelum gear.
+- Adegan dialog/aktig yang bunyinya lahir dari permainan, bukan narasi.
+- Liputan yang tenggatnya memaksa gambar dulu; gunakan versi ringkasnya:
+  scratch narration direkam kasar sebelum assembly, bukan sebelum filming.
+- Jangan pakai skill ini sebagai sumber teknik SFX: sumber tidak memuat
+  keputusan SFX spesifik. Argumen audionya adalah musik emosional yang
+  autentik, titik.
+
+## Workflow
+
+### 1. Tulis silsilah referensi bernama
+
+Sebelum produksi, catat 2–4 referensi rasa dengan format ketat:
+
+- Nama kreator/karya.
+- Satu hal spesifik yang diambil (pilihan musik, pacing, cara membuka,
+  cara menahan shot) — bukan "gayanya bagus".
+- Satu hal yang sengaja tidak diambil.
+
+Silsilah yang eksplisit membuat keputusan rasa bisa diperiksa dan
+dipertahankan; silsilah kabur membuat semua keputusan jadi selera sesaat.
+Contoh dari sumber: Gawx = pilihan musik + pacing impeccable; Jake Frew =
+honorable mention (tanpa rincian teknik terbaca, jadi tidak dirinci di sini).
+
+### 2. Rekam narasi sebelum filming
+
+- Tulis dan rekam narasi (boleh scratch voice dulu) sebelum gambar diambil.
+- Dengarkan rekaman itu sebagai struktur: di mana napas, di mana penekanan,
+  di mana hening. Daftar shot ditulis menjawab bunyi tersebut.
+- Saat filming, gambar melayani narasi yang sudah ada; bukan mengumpulkan
+  gambar bagus lalu berharap narasi menempel.
+
+### 3. Pilih musik sebagai potongan puzzle terpenting
+
+- Uji kandidat musik dengan pertanyaan emosi spesifik: rasa persis apa yang
+  dibawa lagu ini, dan apakah rasa itu milik cerita ini atau rasa stok
+  generik yang bisa menempel di video apa pun?
+- Musik generik cheesy membunuh emosi dan autentisitas walau produksinya
+  rapi. Tolak, walau mudah dilisensikan.
+- Biarkan musik memberi ide pacing: frasa, naik-turun, dan titik napas lagu
+  mengusulkan panjang shot dan tempat hening. Pacing yang buntu sering
+  selesai bukan dengan menambah cut, tetapi mengganti musik.
+
+### 4. Lighting sebelum gear
+
+- Perbaiki cahaya dulu: arah, kelembutan, kontras terhadap latar. Contoh
+  visual sumber: shot sama sebelum/sesudah cahaya — perbedaan rasa datang
+  dari cahaya, bukan kamera.
+- Gear baru hanya dibenarkan bila cahaya yang benar sudah tidak bisa dicapai
+  dengan alat yang ada. Gear tanpa cahaya tetap jelek.
+
+### 5. Rough cut sebagai penyatuan empat pekerjaan
+
+Rough cut di skill ini bukan sekadar "susun kasar". Ia menyatukan empat
+pekerjaan sekaligus dan dinilai dari keempatnya:
+
+1. **Organizing** — materi terpilih dan terurut mengikuti narasi.
+2. **Pacing** — panjang shot mengikuti napas narasi dan frasa musik.
+3. **Sound** — narasi, musik, dan bunyi ruangan sudah hidup bersama.
+4. **Musik** — lagu terpilih membuktikan dirinya memberi pacing, bukan
+   sekadar mengisi latar.
+
+Bila rough cut terasa datar, diagnosis berurutan: musik salah? narasi
+belum memimpin? baru kemudian shot.
+
+### 6. Grade less is more
+
+- Grade menahan diri: koreksi secukupnya, flavor tipis. Grade berlebihan
+  adalah tanda cahaya dan musik belum bekerja dan warna disuruh menambal.
+- Lip-sync gaya Wes Anderson yang muncul sebagai contoh visual sumber
+  adalah contoh gaya spesifik kreator, bukan kewajiban; ambil hanya bila
+  memang bahasa video yang sedang dibuat.
+
+## Decision
+
+| Situasi | Keputusan | Alasan / what-breaks |
+|---|---|---|
+| Gambar selalu mengejar kata-kata | Rekam narasi sebelum filming; shot list menjawab rekaman | Audio memimpin gambar; sebaliknya narasi jadi tempelan |
+| Musik terasa stok dan cheesy | Ganti musik sebelum mengubah edit | Musik generik membunuh emosi/autentisitas; cut baru tidak menyembuhkannya |
+| Pacing buntu | Minta ide pacing dari frasa dan napas musik terpilih | Musik memberi ide pacing; struktur lagu adalah struktur waktu |
+| Rasa video sulit dijelaskan ke tim | Tulis silsilah referensi bernama + satu hal spesifik per referensi | Referensi bernama bisa diperiksa; kata sifat kabur tidak |
+| Gambar kurang "sinematik" | Perbaiki lighting sebelum mempertimbangkan gear | Lighting sebelum gear; gear tanpa cahaya tetap jelek |
+| Warna terasa kurang berani | Tahan grade; periksa cahaya dan musik dulu | Grade less is more; grade berlebihan menambal masalah lain |
+| Rough cut datar | Diagnosis: musik → narasi → shot, berurutan | Empat pekerjaan rough cut; yang paling menentukan adalah musik |
+| Narasi tidak bisa ditulis sebelum peristiwa | Rekam peristiwa dulu, scratch narration sebelum assembly **[opini editor]** | Prinsip audio memimpin dipertahankan di tahap yang masih mungkin |
+
+## Contoh umum
+
+Contoh berikut buatan untuk latihan, bukan dari video sumber.
+
+**Profil pengrajin sepatu.** Silsilah dicatat: satu referensi untuk pilihan
+musik akustik yang tidak cheesy, satu referensi untuk pacing shot tangan
+bekerja yang ditahan lama. Narasi direkam dulu: tiga kalimat tentang
+tangan, kulit, dan waktu. Shot list menjawab rekaman — close-up tangan
+pada kata "tangan", hening narasi diisi bunyi ruangan dan musik yang
+menipis. Musik kandidat pertama ditolak karena terasa seperti iklan bank;
+kandidat kedua, gitar tunggal yang tidak rapi sempurna, memberi pacing:
+shot dipanjangkan mengikuti frasanya. Lighting jendela diperbaiki sebelum
+memikirkan lensa baru. Grade nyaris tidak disentuh.
+
+**Video essay hobi.** Narasi scratch direkam di ponsel sebelum syuting
+apa pun. Saat assembly, bagian yang terasa datar ternyata bukan kurang
+cut: musiknya generik. Musik diganti, pacing shot mengikuti lagu baru,
+bagian itu hidup tanpa satu pun shot tambahan.
+
+## Anti-pattern
+
+- Mengutip judul "edit like a GOD" sebagai standar atau janji hasil.
+- Mengatribusikan teknik rinci kepada Gawx/Jake Frew melebihi pujian yang
+  tercatat (pilihan musik, pacing impeccable, honorable mention).
+- Musik generik cheesy dipasang karena lisensinya mudah.
+- Membeli/menyewa gear untuk menambal lighting yang belum dikerjakan.
+- Grade dinaikkan untuk menciptakan emosi yang musiknya tidak bawa.
+- Narasi ditulis setelah gambar terkumpul, lalu dipaksa menempel.
+- Mengambil room tour, burnout, gear talk, dan sponsor dari video sumber
+  sebagai bahan skill — semua itu tidak relevan dan tidak diwarisi.
+- Memakai skill ini untuk keputusan SFX spesifik; sumber tidak memuatnya.
+
+## QC
+
+1. **Swap-musik test** — ganti musik dengan kandidat generik sementara.
+   Bila rasa video tidak berubah, musik terpilih selama ini belum bekerja
+   sebagai potongan puzzle; bila runtuh, musik memang memimpin dan harus
+   dijaga.
+2. **Narasi-saja test** — dengarkan narasi + musik tanpa gambar. Struktur
+   emosi harus utuh; gambar menambahkan, bukan menyelamatkan.
+3. **Lighting A/B test** — bandingkan shot sama sebelum/sesudah perbaikan
+   cahaya, seperti contoh sumber. Perbaikan harus terlihat tanpa grade.
+4. **Silsilah test** — untuk tiap keputusan rasa besar, tunjuk referensi
+   bernama dan hal spesifik yang diambil. Keputusan tanpa silsilah boleh
+   ada, tetapi harus diakui sebagai keputusan baru, bukan warisan referensi.
+5. **Grade-off test** — matikan grade. Bila emosi hilang, masalahnya di
+   cahaya/musik, bukan di grade yang kurang kuat.
+6. **Empat-pekerjaan test** — nilai rough cut terpisah: organizing, pacing,
+   sound, musik. Jangan menyatakan rough cut gagal tanpa menyebut pekerjaan
+   mana yang gagal.
+
+## Sumber
+
+- Tutorial 03: "How to Edit like a GOD" — Sleepy Charlie.
+- Link persis: https://www.youtube.com/watch?v=D6N_0QChktI&t=137s
+- Timestamp momen yang ditunjuk link: **2:17** (silsilah inspirasi: Gawx,
+  Jake Frew).
+- Status verifikasi: **`transkrip_penuh_QA`** — transkrip penuh tersedia,
+  tetapi formatnya Q&A sehingga lebih lemah sebagai tutorial; dipakai
+  sebagai pendukung prinsip, bukan resep teknis. Tidak ada SFX spesifik
+  yang terbaca dari sumber.
+- Tidak diwarisi dari sumber: room tour, burnout, gear, sponsor.
+- Thread asal daftar tutorial:
+  https://x.com/beegnyc/status/2134363157141582132

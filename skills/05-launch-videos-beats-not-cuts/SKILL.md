@@ -1,0 +1,215 @@
+---
+name: 05-launch-videos-beats-not-cuts
+description: Beats not cuts, keep story moving, hook sebelum produksi, dan keterbacaan muted, dari tutorial Y Combinator/Farza Majeed "This Is How You Should Actually Make Launch Videos". Pakai saat membuat video demo/produk/launch atau video pendek apa pun yang harus terbaca saat scroll tanpa suara, dan saat godaan menambah cut cepat demi retensi padahal cerita tidak bergerak.
+---
+
+# 05 — How You Should Actually Make Launch Videos (Y Combinator / Farza Majeed)
+
+Inti skill ini: **beats, not cuts**. Yang harus terus bergerak adalah
+cerita, bukan kamera. Penonton bertahan bukan karena cut-nya cepat, tetapi
+karena mereka terus bertanya "ini mau ke mana?" — dan video terus menjawab
+sambil membuka pertanyaan berikutnya.
+
+Walaupun sumbernya video launch produk, prinsipnya berlaku umum untuk
+video demo, tutorial produk, iklan pendek, dan video penjelasan apa pun
+yang ditonton sambil scroll, sering tanpa suara. Strategi launch/
+conversion dan urusan hiring dari sumber tidak diwarisi; yang diwarisi
+adalah keputusan editingnya.
+
+## Keputusan sumber yang menjadi tulang skill
+
+1. **Beats, not cuts** — contoh sumber: demo no-hands tanpa cut sama
+   sekali, tetapi beat-nya bergerak: hook → lagu → volume turun →
+   dashboard. Satu shot panjang sah selama beat di dalamnya berubah.
+2. **Keep story moving, bukan keep attention** — targetnya bukan menahan
+   mata dengan rangsangan, tetapi membuat penonton bertanya mau ke mana
+   cerita ini.
+3. **Keterbacaan muted saat scroll** — momen yang ditunjuk link (33:21)
+   adalah soal format platform dan keterbacaan tanpa suara dalam hitungan
+   detik. Teks yang harus dibaca saat scroll tidak akan dibaca.
+4. **Hook dipikir sebelum produksi** — diskrip dan dilatih, bukan ditemukan
+   belakangan di timeline.
+5. **Perubahan audio adalah beat** — musik yang volumenya diturunkan di
+   dalam cerita adalah peristiwa, bukan sekadar mixing.
+
+Contoh visual yang dicatat sumber: Blackboard AI menggambar panah/poligon
+yang terbaca muted dalam ±2 detik; dashboard Stripe sebagai bukti hasil.
+Angka ±2 detik adalah pengamatan atas contoh itu, bukan gerbang universal;
+yang diwarisi adalah uji keterbacaan muted dalam hitungan detik.
+
+## Kapan pakai
+
+- Video produk/demo/launch: menunjukkan sesuatu bekerja, bukan menceritakan
+  fitur.
+- Video pendek untuk feed: penonton scroll, suara mati, keputusan menonton
+  dibuat dalam hitungan detik pertama.
+- Edit terasa "sibuk" (cut cepat, zoom, whoosh) tetapi penonton tetap
+  pergi — biasanya karena beat cerita tidak bergerak.
+- Hook selalu dibuat terakhir dan terasa ditempel.
+- Shot demo kontinu yang bagus terancam dipotong-potong hanya karena
+  takut penonton bosan.
+
+## Kapan jangan pakai (atau pakai sebagian saja)
+
+- Film/narasi panjang yang kontraknya perendaman, bukan scroll: beats not
+  cuts dan keep story moving tetap berlaku, uji muted-scroll tidak.
+- Materi yang memang harus dibaca detailnya (dokumen, kode, tabel):
+  keterbacaan muted diganti keterbacaan pada ukuran layar tujuan dengan
+  waktu baca yang cukup; jangan memaksa semuanya jadi ikon.
+- Jangan menyalin keputusan format platform sumber secara mentah
+  (vertikal vs 16:9 dan sejenisnya adalah konteks platform mereka);
+  yang diwarisi adalah prinsip format mengikuti tempat penonton menonton,
+  diputuskan sebelum produksi.
+
+## Definisi kerja: beat
+
+Beat adalah perubahan yang bisa disebutkan dalam satu kalimat: penonton
+sebelumnya tahu/merasa X, sesudah beat ini tahu/merasa Y. Informasi baru,
+keputusan baru, bukti baru, emosi baru. Bila satu rentang video tidak
+mengubah apa pun, rentang itu tidak punya beat — seberapa pun banyak
+cut-nya. Sebaliknya satu shot tanpa cut bisa memuat banyak beat.
+
+## Workflow
+
+### 1. Tulis rantai pertanyaan penonton
+
+Sebelum produksi, tulis urutan pertanyaan yang akan hidup di kepala
+penonton, misalnya: "Ini apa? → Kok bisa? → Buktinya mana? → Hasilnya
+seberapa?" Tiap beat menjawab satu pertanyaan dan membuka berikutnya.
+Bila rantai ini tidak bisa ditulis, video belum punya cerita yang bergerak,
+hanya punya materi.
+
+### 2. Skrip dan latih hook sebelum produksi
+
+- Hook adalah beat pertama dari rantai pertanyaan, bukan judul yang
+  dibacakan. Ia menunjukkan hasil/keanehan/janji yang membuat pertanyaan
+  pertama muncul.
+- Tulis kata dan gambar hook persisnya, latih penyampaiannya (termasuk
+  demo tangannya) sebelum syuting. Hook yang dilatih terdengar yakin;
+  hook improvisasi terdengar seperti pembukaan biasa.
+- Janji hook wajib dibayar beat-beat berikutnya. Hook yang tidak dibayar
+  adalah clickbait dan merusak kepercayaan untuk video berikutnya.
+
+### 3. Rancang beat map, izinkan shot tanpa cut
+
+- Petakan beat ke waktu secara kasar: beat apa, berubah apa, buktinya
+  terlihat/terdengar dari apa.
+- Untuk demo, rancang kemungkinan satu shot kontinu no-hands seperti
+  contoh sumber: aksi berjalan sendiri, beat berubah di dalam shot
+  (hook terlihat → musik masuk → volume turun saat hasil muncul →
+  dashboard/bukti ditahan).
+- Cut hanya ditambahkan bila beat berikutnya memang butuh gambar baru.
+  Jumlah cut bukan metrik kualitas di skill ini.
+
+### 4. Rancang keterbacaan muted
+
+- Tiap beat harus terbaca tanpa suara dalam hitungan detik: siapa/apa yang
+  berubah, dan ke arah mana. Gambar yang menggambar dirinya sendiri
+  (panah, poligon, progres, sebelum→sesudah) terbaca muted; paragraf teks
+  di layar tidak.
+- Teks di layar hanya untuk label pendek yang memperkuat gambar, bukan
+  menggantikan gambar.
+- Format (rasio, ukuran teks, posisi subjek) diputuskan mengikuti platform
+  tujuan sebelum syuting. Format yang salah membuat video mati sebelum
+  isinya sempat bekerja.
+
+### 5. Pakai perubahan audio sebagai beat
+
+- Musik masuk, volume turun, hening sesaat, bunyi hasil muncul: semua itu
+  beat yang menandai perubahan cerita, seperti volume yang diturunkan di
+  dalam contoh demo sumber.
+- Rancang titik-titik perubahan audio di beat map, bukan dirapikan
+  belakangan. Penonton bersuara mendapat struktur kedua yang sejalan
+  dengan gambar; penonton muted tetap mendapat gambarnya.
+
+### 6. Tahan bukti hasil
+
+- Beat bukti (dashboard, hasil akhir, sebelum→sesudah) ditahan cukup lama
+  untuk didaftarkan penonton sebelum video bergerak lagi. Bukti yang lewat
+  sekilas sama dengan tidak ada bukti.
+- Urutan beat menutup rantai pertanyaan: pertanyaan terakhir yang dibuka
+  hook dijawab paling akhir, bukan di tengah lalu video mengambang.
+
+## Decision
+
+| Situasi | Keputusan | Alasan / what-breaks |
+|---|---|---|
+| Penonton pergi walau cut cepat | Perbaiki rantai beat/pertanyaan, bukan tambah cut | Cut cepat tanpa cerita bergerak tetap ditinggal |
+| Shot demo panjang tanpa cut | Pertahankan bila beat berubah di dalamnya | Beats, not cuts; demo no-hands sumber membuktikannya |
+| Beat tidak terbaca muted | Ganti teks penjelasan dengan gambar yang berubah (panah, progres, sebelum→sesudah) | Teks yang harus dibaca saat scroll tidak dibaca |
+| Hook terasa ditempel | Tulis ulang hook sebagai beat pertama rantai pertanyaan, latih sebelum syuting ulang | Hook dipikir sebelum produksi; hook belakangan tidak membuka pertanyaan |
+| Bagian terasa datar | Tambah beat (informasi/bukti/keputusan baru) atau perubahan audio, bukan whoosh/zoom | Keep story moving; rangsangan tanpa perubahan tidak menggerakkan cerita |
+| Musik datar sepanjang demo | Rancang volume turun/hening sebagai beat di titik hasil | Perubahan audio adalah beat, bukan sekadar mixing |
+| Bukti hasil lewat sekilas | Tahan shot bukti lebih lama | Bukti yang tidak sempat didaftarkan tidak membuktikan apa pun |
+| Format belum diputuskan | Putuskan format platform sebelum produksi | Format salah mati sebelum isi bekerja |
+
+## Contoh umum
+
+Contoh berikut buatan untuk latihan, mengikuti pola contoh sumber
+(hook → lagu → volume turun → dashboard) tanpa menyalin produknya.
+
+**Aplikasi catatan suara.** Satu shot kontinu layar ponsel, no-hands:
+hook — rekaman suara berantakan berubah jadi daftar tugas rapi dengan
+sendirinya (terbaca muted: gelombang suara → centang-centang muncul);
+lagu masuk saat daftar tersusun; volume turun saat satu tugas ditandai
+selesai dan kalender terisi; beat terakhir menahan layar ringkasan minggu
+sebagai bukti. Tanpa satu pun cut, empat beat bergerak. Rantai pertanyaan:
+"Ini apa? → Kok bisa rapi? → Terus dipakai buat apa? → Hasilnya?"
+
+**Alat dapur.** Hook dilatih: bahan mentah masuk, hasil jadi keluar —
+satu gerakan, terbaca muted. Beat berikutnya bukan cut cepat ke fitur,
+tetapi bukti: timbangan menunjukkan hasil, volume musik turun, bunyi
+selesai. Fitur yang tidak menjawab pertanyaan penonton tidak ditampilkan,
+seberapa pun dibanggakan pembuatnya.
+
+**Kursus online.** Hook: kesalahan umum yang dikenali penonton dalam
+hitungan detik tanpa suara (gambar salah vs benar). Beat bergerak:
+kesalahan → sebabnya terlihat → perbaikan → hasil akhir ditahan. Bukan
+daftar kurikulum yang dibacakan cepat.
+
+## Anti-pattern
+
+- Menambah cut/zoom/whoosh demi retensi tanpa beat cerita baru.
+- Hook clickbait yang janjinya tidak dibayar beat berikutnya.
+- Paragraf teks di layar sebagai pengganti demo visual.
+- Memotong shot demo kontinu yang beat-nya hidup hanya karena takut
+  "kurang dinamis".
+- Musik volume tetap dari awal sampai akhir; tidak ada perubahan audio
+  yang menandai beat.
+- Format diputuskan setelah syuting, lalu gambar dipotong paksa mengikuti
+  platform.
+- Mengimpor strategi launch/conversion atau urusan hiring dari sumber
+  sebagai aturan editing; keduanya di luar skill ini.
+
+## QC
+
+1. **Muted scroll test** — tonton tanpa suara, seolah sambil scroll.
+   Dalam hitungan detik pertama harus jelas ini apa dan kenapa menarik;
+   tiap beat berikutnya harus terbaca perubahannya.
+2. **Rantai pertanyaan test** — tulis pertanyaan penonton per beat.
+   Beat tanpa pertanyaan yang dijawab/dibuka adalah beat mati.
+3. **Beat-count, bukan cut-count test** — hitung beat yang berubah, bukan
+   jumlah cut. Rentang tanpa perubahan beat adalah kandidat potong,
+   seberapa pun ramai cut-nya.
+4. **Audio beat test** — dengarkan tanpa gambar. Perubahan musik/volume/
+   hening harus menandai struktur yang sama dengan gambar.
+5. **Hook payoff test** — janji hook ditunjuk pembayarannya di beat
+   tertentu. Tidak ketemu = hook ditulis ulang atau beat ditambah.
+6. **Bukti hold test** — shot bukti/hasil ditahan cukup lama untuk dibaca
+   penonton muted sebelum video bergerak lagi.
+
+## Sumber
+
+- Tutorial 05: "This Is How You Should Actually Make Launch Videos" —
+  Y Combinator / Farza Majeed.
+- Link persis: https://www.youtube.com/watch?v=v12aSIZIXUs&t=2001s
+- Timestamp momen yang ditunjuk link: **33:21** (format platform dan
+  keterbacaan muted saat scroll).
+- Status verifikasi: **`transkrip_penuh`** — isi dibaca dari transkrip
+  penuh, boleh menjadi dasar aturan. Contoh visual Blackboard AI
+  (±2 detik terbaca muted) dan dashboard Stripe dicatat dari sumber
+  mentah; angka ±2 detik adalah pengamatan contoh, bukan gerbang universal.
+- Tidak diwarisi dari sumber: strategi launch/conversion, keputusan
+  vertikal vs 16:9 secara spesifik, hiring.
+- Thread asal daftar tutorial:
+  https://x.com/beegnyc/status/2134363157141582132
