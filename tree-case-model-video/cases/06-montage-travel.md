@@ -1,0 +1,67 @@
+# Case 6 — Montage / travel (musik memimpin, tanpa VO)
+
+**Ciri/intake:** beberapa lokasi; footage banyak, aksi pendek; tidak ada VO;
+durasi 30–90 detik atau satu lagu.
+
+**Skill:**
+- *Inti:* 01 (sequence, lagu dari dip waveform) → 02 (aksi di beat, bukan
+  cut di tiap beat) → 12 (palet) → 11 (satu pop per lokasi).
+- *Pendukung:* 06 [hati-hati]/09 hipotesis (grammar pindah lokasi), 07
+  [hati-hati] (jangkar bentuk bila ada), 08 [hati-hati] (hanya di momen
+  kontak), 14 (kontras spektrum), 13 [hati-hati] (pad/riser se-key), 16
+  hipotesis (uji ambience kontinu A/B).
+- *Hindari:* 17 (struktur launch), 22, VO-sentris 03/15 (tidak ada VO).
+
+**Catatan khusus:**
+- *Tempo:* default segmen ≈ durasi ÷ 12 detik; pembuka/penutup lebih
+  panjang; tidak ada klip <0,5 detik kecuali aksen (tabel kanonik 45 detik
+  di `../../skills/beegnyc-editing-taste/references/mulai-cepat.md`).
+- *Audio:* tanpa VO → musik primer, ambience sekunder, SFX aksen;
+  ambience lokasi masuk lebih dulu sebagai audio bridge.
+- *Visual:* satu pop per lokasi; grammar pindah kota dikunci satu.
+- *QC:* audio-only — pergantian lokasi terdengar; SFX-only; hitung impact.
+
+**Risiko:** cut mekanis di tiap beat; transisi berbeda tiap lokasi; musik
+dipotong paksa; speed ramp dipaksa tanpa kontak.
+
+**Output:** tabel segmen per lokasi (rentang detik, pop, grammar), pilihan
+lagu + dip, daftar SFX per segmen. Contoh: Contoh 3.
+
+---
+
+---
+
+## Pendalaman case 6
+
+### Varian / sub-case
+Travel montage; city montage; event recap; sports montage; wedding highlight; montage satu lagu.
+
+### Beat map contoh
+Establishing rasa → lokasi A aksen → grammar pindah → lokasi B kontras → puncak gerak → penutup lokasi/motif.
+
+### Decision tree mini
+Musik memimpin? cut frasa/aksen. Lokasi mirip? gabung segmen. Speed ramp tanpa kontak? hapus.
+
+### Angka uji
+Segmen ≈durasi/12; pembuka/penutup lebih panjang; klip <0,5 dtk hanya aksen [usulan uji].
+
+### Anti-pattern khusus
+Cut tiap beat; transisi beda tiap kota; ambience hilang; lagu dipotong paksa.
+
+### Checklist produksi
+- [ ] Tabel segmen
+- [ ] grammar pindah
+- [ ] dip lagu
+- [ ] SFX per segmen
+- [ ] audio-only lokasi terdengar.
+
+### Latihan / uji
+Edit montage tanpa transisi plugin; hanya cut, ambience bridge, dan satu grammar.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

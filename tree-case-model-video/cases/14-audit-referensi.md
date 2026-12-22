@@ -1,0 +1,66 @@
+# Case 14 — Audit referensi (sebelum meniru)
+
+**Ciri/intake:** ada video referensi; ingin tahu kenapa ia bekerja sebelum
+dipakai sebagai acuan.
+
+**Skill:**
+- *Inti:* 20 [hati-hati] (contact sheet per beat, dibaca sebagai komik
+  bisu) → 05 (beat/perubahan tahu) → 21 [hati-hati] bila gaya dilanjutkan.
+- *Pendukung:* 02, 14 (bunyi apa yang membuat klik), 18 [hati-hati]
+  (titik bocor referensi), 22 [hati-hati] bila ada puncak angka.
+- *Hindari:* menyimpulkan niat editor referensi; menyalin angka referensi
+  sebagai fakta produk kita.
+
+**Catatan khusus:**
+- *Tempo:* frame mati (tanpa figure-out baru) = kandidat potong di edit
+  sendiri.
+- *Audio:* tulis bunyi yang membuat penonton menyimpulkan sesuatu; jangan
+  asumsi layer yang tidak terdengar.
+- *Visual:* kesimpulan sebagai aturan yang bisa diuji ("hold angka ≥1
+  detik"), bukan klaim tentang kreatornya.
+- *QC:* tiap aturan diuji pada footage sendiri sebelum jadi kebiasaan
+  [hipotesis].
+
+**Risiko:** isi referensi tidak terbaca dan ditebak; salah baca teknik;
+hak cipta.
+
+**Output:** contact sheet bertimestamp + daftar aturan uji + kandidat frame
+mati. Contoh: Contoh 4.
+
+---
+
+---
+
+## Pendalaman case 14
+
+### Varian / sub-case
+Audit launch referensi; audit dokumenter; audit short viral; audit gaya; audit sound; audit pacing.
+
+### Beat map contoh
+Contact sheet → shot log → figure-out per beat → bunyi klik → aturan uji → terapkan ke footage sendiri.
+
+### Decision tree mini
+Isi tak terbaca? tandai, jangan tebak. Aturan belum diuji? hipotesis. Angka referensi? bukan fakta kita.
+
+### Angka uji
+Frame per beat; frame mati ditandai; tiap aturan punya uji sendiri [usulan uji].
+
+### Anti-pattern khusus
+Menyimpulkan niat kreator; menyalin teknik tanpa fungsi; hak cipta.
+
+### Checklist produksi
+- [ ] Contact sheet timestamp
+- [ ] aturan uji
+- [ ] kandidat frame mati
+- [ ] hasil uji footage sendiri.
+
+### Latihan / uji
+Audit video sendiri dengan metode sama sebelum mengaudit referensi orang.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

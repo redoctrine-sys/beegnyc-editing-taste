@@ -1,0 +1,66 @@
+# Case 12 — Milestone / angka puncak
+
+**Ciri/intake:** video berpuncak pada satu angka nyata dan terbukti
+(pengguna, pendapatan, jarak, rekor); penonton peduli pada maknanya.
+
+**Skill:**
+- *Inti:* 22 [hati-hati] (jarak → pendekatan → sentuhan + hold) → 05 (beat
+  menuju angka) → 02 (aksen di angka) → 14 (kontras spektrum, hening
+  sebelum sentuhan).
+- *Pendukung:* 12 (riser menuju sentuhan, satu impact), 17 [hati-hati]
+  bila launch, 18 [hati-hati], 11 (angka sebagai satu pop).
+- *Hindari:* angka karangan atau dibulatkan naik, label "2b" dari sumber
+  sebagai klaim (registry: itu label sumber, bukan fakta produk kita).
+
+**Catatan khusus:**
+- *Tempo:* counter mulai sebelum target, melambat di pendekatan, angka
+  akhir di-hold bersih ≥1 detik **[usulan uji]**.
+- *Audio:* riser menuju sentuhan, hening sesaat, satu impact; ring out.
+- *Visual:* angka terbaca di layar ponsel; konteks satu kalimat
+  (siapa/berapa lama).
+- *QC:* hold test; angka cocok dokumen bertanggal; mute test (angka dan
+  makna terbaca bisu).
+
+**Risiko:** klaim melebihi bukti; angka tidak tipikal tanpa konteks;
+hukum/platform (mis. klaim uang); sumber 22 tidak terbaca isinya.
+
+**Output:** urutan frame milestone + angka terbukti dengan makna satu
+kalimat + dokumen bukti yang dirujuk.
+
+---
+
+---
+
+## Pendalaman case 12
+
+### Varian / sub-case
+Milestone pengguna; pendapatan; rekor jarak; anniversary angka; target komunitas; hasil kampanye.
+
+### Beat map contoh
+Jarak awal → usaha/pendekatan → counter naik → perlambatan → sentuhan angka → makna → hold.
+
+### Decision tree mini
+Angka terbukti bertanggal? tidak→jangan jadikan puncak. Konteks siapa/berapa lama? wajib satu kalimat.
+
+### Angka uji
+Counter mulai sebelum target; angka akhir hold ≥1 dtk; satu impact [usulan uji].
+
+### Anti-pattern khusus
+Angka dibulatkan naik; counter tanpa konteks; riser berulang; klaim uang tanpa bukti.
+
+### Checklist produksi
+- [ ] Dokumen bukti
+- [ ] urutan frame
+- [ ] mute angka+makna
+- [ ] hold test.
+
+### Latihan / uji
+Buat versi tanpa counter; bila tetap kuat, counter hanya aksen bukan penopang.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

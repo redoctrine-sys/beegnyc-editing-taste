@@ -13,7 +13,7 @@ apakah sebuah cut benar-benar bekerja.
    default, gejala→tindakan, sub-beat demo, checklist 1 halaman), lalu
    `references/contoh-tugas-nyata.md` contoh paling mirip tugasmu.
 0b. Bila belum yakin jenis videonya, jalankan decision tree di add-on
-   `tree-case-model-video.md`
+   `tree-case-model-video/README.md`
    untuk memilih case dan urutan skill; status sumber tetap di registry.
 1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — urutan baca,
    routing tugas, glosarium, workflow, dan QC ada di sana.
@@ -28,12 +28,11 @@ apakah sebuah cut benar-benar bekerja.
 
 ## Isi
 
-- `tree-case-model-video.md` —
-  **add-on**: decision tree memilih jenis/model video (launch/demo, iklan,
-  explainer VO, dokumenter, map/timeline, montage, vlog, tutorial, musik,
-  wawancara, short vertical, milestone, style replication, audit) beserta
-  urutan skill 01–22 inti/pendukung/hindari per case. Tidak menyatakan
-  status sumber; hanya memetakan skill yang sudah ada.
+- `tree-case-model-video/` — **folder add-on di root**: `README.md` berisi
+  intake + decision tree, dan `cases/01-…` sampai `cases/17-…` berisi
+  pendalaman tiap case model video (varian, beat map, decision tree mini,
+  angka uji, anti-pattern, checklist, latihan) beserta urutan skill 01–22
+  inti/pendukung/hindari. Tidak menyatakan status sumber.
 - `skills/beegnyc-editing-taste/SKILL.md` — skill utama.
 - `skills/beegnyc-editing-taste/references/status-sumber.md` — **satu-satunya
   sumber kebenaran status verifikasi** 22 sumber dan izin pakainya.
@@ -42,6 +41,30 @@ apakah sebuah cut benar-benar bekerja.
 - `skills/beegnyc-editing-taste/references/mulai-cepat.md` — mulai cepat 5 menit.
 - `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 4 contoh tugas utuh.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
+
+## Tree case model video (17 case)
+
+Folder [`tree-case-model-video/`](tree-case-model-video/README.md) di root, sejajar README, `skills/`, dan `templates/`. Jalankan decision tree di README folder itu, lalu buka satu file case:
+
+| Case | Fungsi | Use case |
+|---|---|---|
+| [01 — Launch/demo pendek](tree-case-model-video/cases/01-launch-demo-pendek.md) | Menjual fitur/produk digital ≤90 dtk, penonton bisu | Lihat varian, beat map, dan checklist di file case |
+| [02 — Iklan produk](tree-case-model-video/cases/02-iklan-produk.md) | Rasa/merek produk fisik, hero shot | Lihat varian, beat map, dan checklist di file case |
+| [03 — Explainer ber-VO](tree-case-model-video/cases/03-explainer-vo.md) | Argumen 1–10 mnt dibawa VO | Lihat varian, beat map, dan checklist di file case |
+| [04 — Dokumenter long-form](tree-case-model-video/cases/04-dokumenter-long-form.md) | Multi-bab >10 mnt, riset/arsip | Lihat varian, beat map, dan checklist di file case |
+| [05 — Map/timeline long-form](tree-case-model-video/cases/05-map-timeline-long-form.md) | Ruang+waktu: peta, rute, kronologi | Lihat varian, beat map, dan checklist di file case |
+| [06 — Montage/travel](tree-case-model-video/cases/06-montage-travel.md) | Banyak lokasi, musik memimpin | Lihat varian, beat map, dan checklist di file case |
+| [07 — Vlog](tree-case-model-video/cases/07-vlog.md) | Suara pribadi, hari-hari | Lihat varian, beat map, dan checklist di file case |
+| [08 — Tutorial/screen recording](tree-case-model-video/cases/08-tutorial-screen-recording.md) | Langkah demi langkah bisa diikuti | Lihat varian, beat map, dan checklist di file case |
+| [09 — Musik/performance](tree-case-model-video/cases/09-musik-performance.md) | Lagu/pertunjukan adalah isi | Lihat varian, beat map, dan checklist di file case |
+| [10 — Wawancara/podcast clip](tree-case-model-video/cases/10-wawancara-podcast-clip.md) | Orang berbicara jadi klip feed | Lihat varian, beat map, dan checklist di file case |
+| [11 — Short vertical](tree-case-model-video/cases/11-short-vertical.md) | Retensi detik demi detik 9:16 | Lihat varian, beat map, dan checklist di file case |
+| [12 — Milestone/angka puncak](tree-case-model-video/cases/12-milestone-angka-puncak.md) | Satu angka nyata terbukti | Lihat varian, beat map, dan checklist di file case |
+| [13 — Style replication/seri](tree-case-model-video/cases/13-style-replication-seri.md) | Gaya konsisten antar-tangan | Lihat varian, beat map, dan checklist di file case |
+| [14 — Audit referensi](tree-case-model-video/cases/14-audit-referensi.md) | Kenapa referensi bekerja | Lihat varian, beat map, dan checklist di file case |
+| [15 — Audit retensi](tree-case-model-video/cases/15-audit-retensi.md) | Hook kuat, tengah bocor | Lihat varian, beat map, dan checklist di file case |
+| [16 — Motion graphics/data](tree-case-model-video/cases/16-motion-graphics-data.md) | Grafik/angka digerakkan kode/AI | Lihat varian, beat map, dan checklist di file case |
+| [17 — Sinematik mood](tree-case-model-video/cases/17-sinematik-mood.md) | Rasa kagum tanpa VO | Lihat varian, beat map, dan checklist di file case |
 
 ## Peta 22 skill per tutorial (01–22)
 

@@ -1,0 +1,70 @@
+# Case 10 — Wawancara / podcast clip
+
+**Ciri/intake:** orang berbicara; klip pendek diambil dari rekaman panjang;
+sering dipakai sebagai konten feed.
+
+**Skill (juga celah — prinsip umum):**
+- *Inti:* 04 [hati-hati] (titik cut: Movement/Rhythm/Story/Emotion; cut
+  reaksi saat alis naik vs sesudah kalimat selesai) → 05 (hook = satu
+  pernyataan/pertanyaan menarik, terbaca bisu lewat teks) → 14 (dialog
+  primer) → 03 pendukung (suara pembicara dijaga).
+- *Pendukung:* 02, 15 [hati-hati] (bus, VO/dialog terlindungi), 18
+  [hati-hati] (klip bocor di tengah), 11 (wajah bersih), 19 [hati-hati]
+  (rasa wawancara sebagai prinsip, bukan teknik).
+- *Hindari:* 17 (struktur launch), 22, 12 (SFX berat mengubah nada),
+  10, transisi dekoratif.
+
+**Catatan khusus:**
+- *Tempo:* potong jeda dan filler secukupnya; pertahankan napas yang
+  membawa pikiran **[opini editor]**.
+- *Audio:* dialog primer; musik sangat tipis atau tanpa; bersihkan
+  gangguan, jangan merusak karakter suara.
+- *Visual:* wajah mid-tone bersih; caption/label sesuai distribusi; tidak
+  mengubah arti ucapan lewat potongan.
+- *QC:* **tonton ulang klip dengan konteks asli** — apakah arti berubah?
+  Audio-only; mute test untuk hook teks.
+
+**Risiko:** memotong kutipan di luar konteks; salah atribusi; izin
+narasumber; klaim fakta dari narasumber tanpa pemeriksaan.
+
+**Output:** beat per klip (pernyataan → penyempurna → penutup), daftar
+potongan + alasan Movement/Rhythm/Story/Emotion, catatan izin dan konteks.
+
+---
+
+---
+
+## Pendalaman case 10
+
+### Varian / sub-case
+Podcast clip; wawancara tokoh; panel; testimonial; vox pop; klip debat.
+
+### Beat map contoh
+Pernyataan hook → konteks minimal → penyempurna/bukti → reaksi → penutup yang menggemakan hook.
+
+### Decision tree mini
+Kutipan berubah arti bila dipotong? kembalikan konteks. Hook hanya sensasi? pilih pernyataan substantif.
+
+### Angka uji
+Klip 30–90 dtk; caption hook terbaca bisu; dialog primer; filler dipotong secukupnya [usulan uji].
+
+### Anti-pattern khusus
+Out of context; SFX mengubah nada; musik menutup dialog; atribusi salah.
+
+### Checklist produksi
+- [ ] Beat klip
+- [ ] alasan cut 4 faktor
+- [ ] izin
+- [ ] cek konteks asli
+- [ ] mute hook.
+
+### Latihan / uji
+Buat dua klip dari wawancara sama: satu sensasi, satu substantif; nilai risiko konteksnya.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

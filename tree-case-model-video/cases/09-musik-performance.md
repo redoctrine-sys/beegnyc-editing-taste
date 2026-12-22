@@ -1,0 +1,67 @@
+# Case 9 — Musik / performance (lagu, pertunjukan, acara)
+
+**Ciri/intake:** musik atau pertunjukan adalah isi; kadang multicam;
+penonton ingin merasakan energi.
+
+**Skill (sebagian besar lewat prinsip umum — lihat celah di atas):**
+- *Inti:* 02 (beat accent: aksi mendarat di beat, jangan cut mekanis di
+  setiap beat) → 01 (sequence per bagian lagu, dip = batas fase) → 14
+  (kontras spektrum antar-bagian).
+- *Pendukung:* 11, 13 [hati-hati] bila musik tonal perlu pad/riser se-key,
+  07 [hati-hati] jangkar bentuk antar-kamera, 08 [hati-hati] hanya di
+  gestur kontak, 19 [hati-hati] motif visual.
+- *Hindari:* 12 (SFX di atas musik asli bertabrakan), 17, 22.
+
+**Catatan khusus [opini editor]:**
+- *Tempo:* cut di frasa musik, bukan di setiap ketukan; shot panjang
+  untuk bagian emosional.
+- *Audio:* audio master dikunci dari rekaman terbaik **sebelum** gambar
+  mengikutinya; tidak ada SFX kecuali konsep video musik memintanya.
+- *Visual:* grade satu dunia per lagu; grain jauh dari wajah.
+- *QC:* audio-only untuk kebersihan, cek sinkron bibir/instrumen, tonton
+  tanpa suara untuk energi kamera.
+
+**Risiko:** lisensi musik/pertunjukan; sinkron audio-gambar; cut mekanis
+di tiap beat; tidak ada skill sumber yang langsung menopang sinkron
+multicam.
+
+**Output:** peta bagian lagu → shot sequence, aturan cut per bagian,
+catatan lisensi/izin.
+
+---
+
+---
+
+## Pendalaman case 9
+
+### Varian / sub-case
+Live performance; music video; konser multicam; tari; orkestra; acara panggung.
+
+### Beat map contoh
+Intro energi → verse shot panjang → chorus aksen → bridge kontras → klimaks → outro hold.
+
+### Decision tree mini
+Audio master terbaik? kunci dulu. Cut mengikuti frasa? ya. SFX di atas musik? hanya konsep.
+
+### Angka uji
+Cut di frasa, bukan tiap ketukan; shot emosional lebih panjang; sinkron dicek per bagian [usulan uji].
+
+### Anti-pattern khusus
+Cut metronom; SFX bertabrakan; multicam tanpa hierarki; lisensi diabaikan.
+
+### Checklist produksi
+- [ ] Peta bagian lagu
+- [ ] aturan cut
+- [ ] sinkron bibir/instrumen
+- [ ] lisensi/izin.
+
+### Latihan / uji
+Edit chorus dua versi: cut tiap beat vs cut frasa; bandingkan energi tanpa suara.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

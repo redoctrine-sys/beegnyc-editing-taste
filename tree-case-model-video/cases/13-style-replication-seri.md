@@ -1,0 +1,67 @@
+# Case 13 — Style replication / seri bergaya
+
+**Ciri/intake:** seri atau kanal yang gayanya harus konsisten walau
+produksi bergantian tangan atau didelegasikan ke agent.
+
+**Skill:**
+- *Inti:* 21 [hati-hati] (profil ≤1 halaman: cut, kamera, warna, bunyi,
+  teks, larangan) → 09 hipotesis (grammar sederhana dikunci) → 06
+  [hati-hati] (uji hapus) → 02.
+- *Pendukung:* 20 [hati-hati] (audit referensi), 11, 12/14 (bunyi
+  konsisten), 19 [hati-hati].
+- *Hindari:* menyalin angka/slider dari referensi mentah; 22 sebagai
+  template fakta.
+
+**Catatan khusus:**
+- *Tempo:* ritme khas ditulis sebagai angka uji (rentang durasi shot, hold
+  label), bukan sebagai klaim niat editor lain.
+- *Audio:* palet bunyi dikunci (bus, level target).
+- *Visual:* token warna/tipografi; "larangan" tertulis yang bisa dilanggar
+  secara sadar.
+- *QC:* uji buta — potongan baru dikenali satu dunia dengan yang lama?
+  Catat pelanggaran dan alasannya.
+
+**Risiko:** profil jadi cetakan kaku; meniru bentuk tanpa fungsi; hak cipta
+elemen referensi; isi video sumber 21 tidak terbaca (template sintesis).
+
+**Output:** profil gaya 1 halaman + tabel grammar + 2–3 klip penentu
+lulus/gagal uji buta.
+
+---
+
+---
+
+## Pendalaman case 13
+
+### Varian / sub-case
+Seri YouTube; kanal brand; format mingguan; delegasi agent; rebranding gaya; waralaba format.
+
+### Beat map contoh
+Profil gaya → episode uji → uji buta → pelanggaran dicatat → profil direvisi → kunci versi.
+
+### Decision tree mini
+Gaya hanya di kepala? tulis profil. Profil terlalu kaku? beri pengecualian puncak. Meniru bentuk tanpa fungsi? kembali ke beat.
+
+### Angka uji
+Profil ≤1 halaman; 2–3 klip uji buta; grammar satu alat/jenis pindah [usulan uji].
+
+### Anti-pattern khusus
+Menyalin slider referensi; larangan tak tertulis; semua episode identik tanpa napas.
+
+### Checklist produksi
+- [ ] Profil
+- [ ] tabel grammar
+- [ ] token
+- [ ] uji buta
+- [ ] log pelanggaran.
+
+### Latihan / uji
+Beri profil ke editor lain tanpa contoh video; nilai hasil pertamanya.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+

@@ -1,0 +1,70 @@
+# Case 3 — Explainer ber-VO (1–10 menit, suara-pertama)
+
+**Ciri/intake:** argumen atau penjelasan; VO membawa isi; footage campuran
+(b-roll, grafik, screen); penonton menyalakan suara.
+
+**Skill:**
+- *Inti:* 03 (narasi direkam dulu — pendukung) + 02 (audio memimpin,
+  assembly dulu) → 01 (shot sequence per fase, musik per chapter) → 14
+  (hierarki VO > musik > SFX) → 15 [hati-hati] (radio edit, bus, lindungi
+  VO).
+- *Pendukung:* 05 (beat > cut), 12 (whoosh hanya pindah, riser hanya
+  menuju reveal), 11, 18 [hati-hati] bila retensi bocor, 10 [hati-hati]
+  bila ada grafik.
+- *Hindari:* 16 (hipotesis ambience bertabrakan dengan VO padat), 13
+  pad tebal di bawah VO, SFX tiap gerak.
+
+**Catatan khusus:**
+- *Tempo:* radio edit terkunci dulu (cerita terdengar tanpa gambar);
+  anggaran VO ≈ detik × 2,2 kata dikurangi jeda **[usulan uji]**.
+- *Audio:* musik menipis di kalimat padat, hening sebelum angka kunci;
+  VO diturunkan-musik, bukan VO dinaikkan terus.
+- *Visual:* tiap informasi VO punya padanan visual; pergantian chapter =
+  satu grammar.
+- *QC:* audio-only (struktur terdengar), what-breaks per SFX, mute test
+  untuk pembawa informasi.
+
+**Risiko:** gambar mengejar kata; VO kalah; musik generik; b-roll tak
+relevan sebagai pengisi.
+
+**Output:** radio edit + beat map per chapter + shot list sequence + peta
+hierarki audio. Contoh: Contoh 2.
+
+---
+
+---
+
+## Pendalaman case 3
+
+### Varian / sub-case
+Explainer konsep; essay video; profil; sejarah ringkas; review berargumen; explainer data ringan.
+
+### Beat map contoh
+Pertanyaan → taruhan → peta argumen → chapter bukti/contoh → komplikasi → jawaban → implikasi/hold.
+
+### Decision tree mini
+Radio edit belum terdengar utuh? jangan polish gambar. Kalimat padat? musik menipis. Visual hanya mengulang kata? ganti contoh/bukti.
+
+### Angka uji
+VO ≈2,2 kata/dtk dikurangi jeda; chapter 45–90 dtk; SFX hanya pindah/reveal [usulan uji].
+
+### Anti-pattern khusus
+B-roll pengisi; musik utuh di bawah VO; grafik dibacakan kata demi kata; chapter tanpa pertanyaan.
+
+### Checklist produksi
+- [ ] Radio edit terkunci
+- [ ] beat per chapter
+- [ ] hierarki audio
+- [ ] audio-only QC
+- [ ] mute pembawa info.
+
+### Latihan / uji
+Potong explainer 10 mnt jadi 5 mnt tanpa menghapus satu pun jawaban atas pertanyaan chapter.
+
+### Overlay kombinasi
+Case ini adalah case utama bila pembawa informasinya paling dominan. Bila
+case lain juga cocok, ambil dari case kedua hanya catatan tempo/audio dan
+risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
+utama, overlay, dan alasan what-breaks di
+[`templates/decision-log.md`](../../templates/decision-log.md).
+
