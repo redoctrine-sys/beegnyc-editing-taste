@@ -52,3 +52,9 @@ Case ini overlay workflow di atas case genre; struktur beat tetap milik case gen
 ## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
 
 Lahir dari audit X; temuan/batasnya hanya di registry TC-33 (plus LF-22). tingkat hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md). Root skill direfer: [37](../../skills/37-taste-model-agentic-editing/SKILL.md), [38](../../skills/38-audit-sumber-engagement/SKILL.md).
+
+## Pendalaman sumber penuh 2026-12-22
+
+Case ini overlay workflow; bukti X sebelumnya belum digantikan sumber penuh pada pengayaan ulang ini — statusnya di registry, tidak dinaikkan. Praktik satu variabel per iterasi dan akhir dirancang dipinjam sebagai [sintesis/opini editor] dari case lain, bukan bukti agentic editing. Prinsip taste model tetap [sintesis/opini editor] sampai ada sumber primer penuh yang dibaca.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

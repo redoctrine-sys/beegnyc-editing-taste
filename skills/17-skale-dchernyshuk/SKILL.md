@@ -206,3 +206,9 @@ Produk buatan: aplikasi yang mengubah foto struk jadi tabel pengeluaran.
 ## Anggaran 60 detik [usulan uji]
 
 Anggaran kanonik repo (sama dengan Contoh 1 di references/contoh-tugas-nyata.md; bila beda, tabel ini yang menang): Drop 0–3, Reveal 3–7, Name 7–10, Pain 10–18, Demo 18–38, Proof 38–48, CTA 48–53, Payoff 53–60. Bukan dari tutorial. Demo boleh meminjam dari pain, proof tidak boleh dipotong sebelum terbaca, CTA tidak boleh meminjam dari payoff.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Cabang cold vs requested menentukan durasi sah launch; second-feature test = gerbang potong video kedua [DP-02].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

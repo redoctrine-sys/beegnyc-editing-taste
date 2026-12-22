@@ -97,3 +97,17 @@ arsip/wawancara wajib. Segmen peta/grafik mengikuti case 05/16. Isian
 Root skill direfer: [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md), [skill 36](../../skills/36-evidence-first-documentary/SKILL.md). Miskonsepsi dulu (skill 23): keyakinan salah→kontradiksi→pertanyaan. Beban kognitif (24): coherence gerbang potong, pre-training komponen, temporal contiguity visual menembak pada kata kunci. Source sheet per baris VO + cek visual sesudah storyboard/render. A/B plot untuk teknis >1 chapter.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Mayer 2010 PDF primer [DP-08], Guo/Kim/Rubin 2014 PDF primer [DP-09], transkrip Veritasium (cakupan baca di registry) [DP-10].
+
+- **Uji ilusi paham:** skor 6,0→6,3/26 padahal komentar "clear, easy" dan confidence naik; versi dialog miskonsepsi skor hampir dobel [DP-10]. Tiga pertanyaan prediksi sebelum chapter, sama sesudah; confidence naik tanpa skor = explainer gagal walau terasa jelas.
+- **Prioritas potong berbasis effect size Mayer:** contiguity 1,19, coherence 0,97, pre-training 0,98, modality 1,02, personalization 1,11, voice 0,78, signaling 0,52 [DP-08]. Konteks lab multimedia (T2), bukan hukum YouTube.
+- **Segmentasi:** median engagement MOOC ≤6 menit berapa pun panjang; >9 menit sering ditonton <separuh [DP-09]. Chapter >6 menit tanpa batas konsep wajib alasan tertulis [usulan uji, transfer MOOC].
+- **VO:** gaya percakapan orang kedua + suara manusia menaikkan usaha generative [DP-08]; bicara cepat adalah proksi antusiasme, jangan dipaksa mekanis — edit filler/pause [DP-09].
+- QC benar = retention + transfer test, bukan rasa jelas [DP-08].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
+
+Root skill terkait: [39 preview-demonstrasi-praktik-tutorial](../../skills/39-preview-demonstrasi-praktik-tutorial/SKILL.md).

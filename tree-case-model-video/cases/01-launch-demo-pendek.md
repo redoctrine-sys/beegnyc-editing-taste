@@ -84,3 +84,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Kuota 3 proof moment (input→perubahan→hasil); proof ke-4 mendorong lewat 60 dtk. Tiga pembuka sah pilih satu: name-it, show-problem, show-result frame 0; logo sting panjang kesalahan. Norma terukur sampel launch (median 33–53 dtk, shot 2,2–3,5 dtk, teks ≤1 dtk ±6 kata) titik mulai bukan gerbang; pace tak membedakan views menurut ShipLoud (TC-01) — jangan optimasi cut-rate demi views. Dua mode berlawanan: tenang (first shot panjang, tanpa VO, aksen bunyi di reveal) vs cepat; pilih dari pesan, jangan campur. Sub-case end-card: launch X/YouTube norma nama/logo saja, demo feed CTA satu tindakan. Crop satu kontrol bukan dashboard; cutdown hero/social/vertical/teaser direncanakan awal.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Flowli YC launch guide [DP-01], Opivv product demo [DP-02], Linear changelog teardown [DP-03]. Vendor/agensi = prinsipnya hipotesis operasional, bukan bukti kausal.
+
+- **Penonton dingin vs diminta menentukan durasi sah.** Dingin: outcome frame 0 → problem satu kalimat → satu workflow → satu proof → satu CTA. Diminta (sales/onboarding): workflow utuh tanpa lompat langkah boleh lebih panjang [DP-02].
+- **Second-feature test:** kalimat "dan fitur lain…" berarti video kedua, bukan beat tambahan [DP-02].
+- **Satu pesan satu pembeli;** bila butuh dua kalimat, film kelebihan muatan [DP-01]. Cutdown per kanal direncanakan sebelum syuting, bukan sesudah [DP-01].
+- **Launch kecil berirama:** update kecil = klip fitur 10–20 dtk problem→change + daftar fixes; launch besar untuk update kecil adalah anti-pattern medium tak sebanding [DP-03].
+- **Diagnosis pasca-tayang:** cliff drop-off = langkah membingungkan/jeda mati; ubah satu hal per iterasi, biasanya 10 dtk pertama [DP-02]. Akun demo data realistis, zoom UI 110–125% sebelum rekam [usulan uji, DP-02].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

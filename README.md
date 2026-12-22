@@ -129,7 +129,9 @@ tabel ini sengaja tidak mengulanginya agar tidak ada dua versi status.
 | [21 — GTA Style Profile](skills/21-gta-video-breakdown/SKILL.md) | Profil konteks gaya tertulis (cut, kamera, warna, bunyi, teks, larangan) agar gaya bisa direproduksi editor/agent lain | Seri bergaya tetap; delegasi ke editor/agent lain; gaya hanya hidup di kepala satu orang | Seri mingguan yang produksinya bergantian tangan: profil satu halaman ditempel sebagai prompt sebelum edit | Profil gaya ≤1 halaman berisi keputusan yang bisa dilanggar + hasil uji buta (potongan baru dikenali satu dunia) |
 | [22 — Whop 2b (label sumber) Milestone](skills/22-whop-2b-video-breakdown/SKILL.md) | Membangun ketegangan menuju satu angka milestone: counter naik ber-beat, pendekatan diperlambat, angka akhir di-hold sebagai payoff | Video berpuncak pada satu angka nyata dan terbukti yang bermakna bagi penonton | Video pencapaian 100 ribu pengguna: counter mulai sebelum target, melambat di pendekatan terakhir, angka akhir ditahan bersih satu frame | Urutan frame milestone (jarak → pendekatan → sentuhan + hold) + angka terbukti beserta makna satu kalimatnya |
 
-## Root skill pengayaan tree case (23–38)
+## Root skill pengayaan tree case (23–39)
+
+39 preview-demonstrasi-praktik-tutorial: workflow tutorial preview terbatas → demonstrasi → praktik interleaved → review contoh berbeda; direfer case 08. Pengayaan dalam 2026-12-22: 54 sumber DP dibaca penuh + 1 parsial (bukan snippet), standar bukti E×T/I di registry.
 
 Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–19 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC hanya di registry.
 
@@ -154,7 +156,7 @@ Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap
 
 ## Kejujuran sumber
 
-Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24 dan TC-01…TC-33) hanya
+Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24, TC-01…TC-33, dan DP-01…DP-55) hanya
 dinyatakan di
 [`skills/beegnyc-editing-taste/references/status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md).
 Bila file lain berbeda dari file itu, file itu yang menang. Kedalaman skill

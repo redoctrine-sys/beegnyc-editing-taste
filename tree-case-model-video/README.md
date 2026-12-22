@@ -1,6 +1,6 @@
 ---
 name: tree-case-model-video
-description: Add-on memilih model/jenis video dan urutan skill editing 01–22 inti/pendukung/hindari + root skill 23–38 direfer per case.
+description: Add-on memilih model/jenis video dan urutan skill editing 01–22 inti/pendukung/hindari + root skill 23–39 direfer per case.
 ---
 
 # Tree case model video — folder add-on
@@ -26,7 +26,7 @@ ke jenis video.
   - *Pendukung* — dibuka bila gejala spesifik muncul.
   - *Hindari* — jangan dipakai di case ini, atau hanya sebagai uji terbatas
     (alasan ditulis).
-- **Celah ditutup sebagian 2026-12-22:** root skill 23–38 ditambah dari riset YouTube/X/artikel dan direfer tiap case (multicam case 09→skill 28, dialog case 10→skill 31, peta case 05→32, seri case 13→33, dst). Status sumber TC di registry; rincian [sintesis/opini editor] kecuali definisi resmi platform.
+- **Celah ditutup sebagian 2026-12-22:** root skill 23–39 ditambah dari riset YouTube/X/artikel dan direfer tiap case (multicam case 09→skill 28, dialog case 10→skill 31, peta case 05→32, seri case 13→33, dst). Status sumber TC di registry; rincian [sintesis/opini editor] kecuali definisi resmi platform.
 - Tiap case punya bagian **Pengayaan case** (sumber LF, workflow, angka
   uji, anti-pattern, contoh, kaitan skill). Long-form documentary
   **masuk folder ini dan dibagi per model video**, bukan folder root

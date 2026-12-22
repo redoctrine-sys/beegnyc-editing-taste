@@ -95,3 +95,15 @@ Isian: [`../worksheet-long-form.md`](../worksheet-long-form.md) bagian 4.
 Root skill direfer: [skill 27](../../skills/27-protokol-ukur-referensi/SKILL.md), [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md). Protokol ukur (27): aturan hitung tertulis, distribusi bukan ASL saja, profil sekuensial, uji diskriminan ≥2 seformat+1 pembeda, engagement dicatat bertanggal tanpa klaim sebab, audit video bernama pertanyaan sempit.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Salt Statistical Film Analysis [DP-40], Salt Metrics in Cinemetrics [DP-41], Cutting/DeLong/Nothelfer 2010 PDF [DP-42].
+
+- **Form audit wajib:** definisi shot, inklusi title/credit, fps/speed, medium/crop, metode deteksi + verifikasi manual, error diketahui [DP-40, DP-42]. Deteksi otomatis saja tak cukup (±95% hit/5% false alarm dikutip paper).
+- **Tabel minimum:** N shot, durasi terhitung, ASL, median, STD, Cv, median/ASL, % <1 dtk, shot terpanjang, histogram, profil per sequence [DP-41].
+- **Shuffle test trendline:** urutan acak berdistribusi sama bisa berwiggle meyakinkan; bila wiggle acak mirip, klaim struktur gugur [DP-41].
+- Outlier long take adalah ciri keputusan, jangan dibuang agar distribusi rapi; Cv >1,9 menandai campuran long take + cutting biasa [DP-41].
+- Normalisasi variabel kategoris per-500-shot/persen dengan ambang tertulis [DP-40]. Batas: Hollywood invisible style, jangan generalisasi ke explainer [DP-42].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

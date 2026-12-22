@@ -3,7 +3,7 @@
 **Ciri/intake:** musik atau pertunjukan adalah isi; kadang multicam;
 penonton ingin merasakan energi.
 
-**Skill (sebagian besar lewat prinsip umum — lihat celah di atas):**
+**Skill:**
 - *Inti:* 02 (beat accent: aksi mendarat di beat, jangan cut mekanis di
   setiap beat) → 01 (sequence per bagian lagu, dip = batas fase) → 14
   (kontras spektrum antar-bagian).
@@ -83,3 +83,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 28](../../skills/28-performance-restraint-multicam/SKILL.md), [skill 33](../../skills/33-series-style-guide/SKILL.md). Performance restraint/multicam (28): grammar dipilih dulu, sinkron gerbang awal-tengah-akhir, cut frasa/downbeat/bar, solo ditahan, board+room mic, identitas dari pengurangan. Celah multicam existing kini punya rumah root.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Shane Stanley live bands [DP-27], No Film School/Tim Runia [DP-28], LiveShots methods [DP-29, vendor operasional].
+
+- **Tabel tugas kamera**, bukan jumlah angle: eye-in-sky, stage-side criss-cross, handheld bawah drummer/belakang keys; wide hanya 3–4× ±3 dtk dan harus bergerak [DP-27].
+- **Protokol drift:** sinkron drift itu pasti; rekam playback di set, tandai satu momen wajib sinkron per frasa, siapkan rescue cutaway library [DP-27].
+- **Punch-in budget:** 4K 20–40%, di bawah 4K ±10% [DP-27]. Penyanyi benar-benar menyanyi, bukan lip-sync diam [DP-27].
+- **Grammar per karakter lagu:** balada = cross-fade gradual, energi tinggi = cut tajam [DP-29]. Montage antar-lagu berbasis 16 bar sebagai sub-case showcase [DP-29].
+- Audio dua lapis board+room; QC silent + blind-listen + tes artis mau posting [DP-27, DP-29]. Beat accent, bukan beat cut [DP-28].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

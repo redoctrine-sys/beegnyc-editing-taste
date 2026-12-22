@@ -48,3 +48,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-21, TC-22 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Yield anti-padding, cold-open decision tree, audio-first, log saat rekam, batch per tahap, metrik view-through vs alasan seleksi [DP-30, DP-31, DP-32].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

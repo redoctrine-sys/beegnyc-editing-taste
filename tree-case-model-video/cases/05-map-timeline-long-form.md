@@ -168,3 +168,15 @@ URL dari riset, belum dicek ulang; status hanya registry.
 Root skill direfer: [skill 32](../../skills/32-map-grammar/SKILL.md), [skill 36](../../skills/36-evidence-first-documentary/SKILL.md), [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md). Map grammar (32): map list 4 jenis, kamera wilayah sama, zoom chain+locator inset, rute secepat kalimat, batas/nama tertulis, data legenda+sumber+tahun, equal-area, lisensi base map. Pasangan peta historis+modern wajib; dokumen 4 gerakan. Kostum Vox terakhir, bukan pertama.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Nieman Lab Vox Borders [DP-15], Storybench Sam Ellis Atlas [DP-16], Storybench Belt and Road [DP-17].
+
+- **Gerbang intake peta:** napkin test (perlu digambar di serbet = kandidat peta [DP-16]) + podcast test (kalau didengar saja masih paham, belum memanfaatkan video [DP-17]).
+- **Folder bukti sebelum naskah dikunci:** dataset termappable dicari dulu; tandai tiap peta geolocated / tracing buku / skematik — tracing bukan data geolocated, label akurasi di decision log [DP-16, DP-17].
+- **Jaringan sumber lokal pra-produksi:** callout terstruktur sebelum berangkat/render untuk wilayah hidup; posisi outsider dinyatakan eksplisit [DP-15].
+- **Toggle peta↔darat berfungsinya tertulis** per toggle (konsep bird's-eye vs akibat di tanah), bukan sekadar batas durasi [DP-16].
+- Klaim retensi 72–75% adalah klaim produser, bukan angka gerbang [DP-17]. Nuansa ahli mengubah angle; peta tanpa nuansa = top-line saja [DP-17].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

@@ -47,3 +47,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-11, TC-12 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Protokol Salt: definisi shot/inklusi/fps/medium tertulis, tabel ASL-median-STD-Cv-median/ASL, shuffle test trendline [DP-40, DP-41]. Deteksi cut otomatis diverifikasi manusia [DP-42].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

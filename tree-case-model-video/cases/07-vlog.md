@@ -81,3 +81,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 30](../../skills/30-constraint-vlog-mission/SKILL.md), [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md). Dua sub-case (30): kepribadian vs misi berkendala; kendala satu kalimat, game plan, janji sebelum edit wajib dibayar, kemajuan emosional sah, insecure editing anti-pattern. Ketidaksempurnaan hanya bila mengubah pemahaman orangnya.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: ScriptCut transcript-first [DP-22, vendor], First WOD Casey method [DP-23, sintesis transparan], transkrip Max Joseph [DP-18].
+
+- **Dua jalur resmi:** transcript-first/paper edit untuk raw >10 mnt, atau edit kronologis Casey untuk shoot ratio rendah; pilih berdasarkan rasio footage, catat di decision log [DP-22, DP-23].
+- **Konflik operasional:** ingin sesuatu + sesuatu menghalangi; generator beat harian "what almost went wrong today?" [DP-23].
+- **Dua zona:** packaging eksplisit di pembuka, withhold/eskalasi di tengah, ending menjawab pertanyaan pembuka; "I still don't know" resolusi sah [DP-23].
+- Anti-pattern: meniru penolakan retention Casey tanpa brand equity; montage Act II adalah tekstur, bukan konflik [DP-23].
+- Shoot untuk edit: jeda setengah ketukan + B-roll coverage baris spesifik, bukan dekorasi [DP-22].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

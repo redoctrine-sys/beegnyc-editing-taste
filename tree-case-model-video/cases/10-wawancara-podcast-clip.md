@@ -3,7 +3,7 @@
 **Ciri/intake:** orang berbicara; klip pendek diambil dari rekaman panjang;
 sering dipakai sebagai konten feed.
 
-**Skill (juga celah — prinsip umum):**
+**Skill:**
 - *Inti:* 04 [hati-hati] (titik cut: Movement/Rhythm/Story/Emotion; cut
   reaksi saat alis naik vs sesudah kalimat selesai) → 05 (hook = satu
   pernyataan/pertanyaan menarik, terbaca bisu lewat teks) → 14 (dialog
@@ -86,3 +86,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 31](../../skills/31-dialogue-clip-integrity/SKILL.md), [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md). Dialogue integrity (31): tiga produk klip, taksonomi momen, konteks minimum+adil sendiri, reframing ikut pembicara, caption alat baca, reaksi sesudah inti pikiran, izin dibedakan. Skor AI kandidat saja.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Media Strategy Lab playbook [DP-30], NexusCut [DP-31], Smooth Clip [DP-32]. Vendor/agensi: angka = [usulan uji], bukan bukti kausal.
+
+- **Yield jujur + anti-padding:** episode lemah mungkin hanya 3–4 klip; padding merusak rata-rata kanal [DP-30].
+- **Cold-open decision tree:** hook mandiri → mulai di hook; hook bergantung → mundur satu kalimat atau masuk lewat pertanyaan host yang dipangkas [DP-31]. Ini menyelesaikan konflik antar-sumber, bukan memilih satu.
+- **Audio-first order:** trim handle, ratakan level, buang overlap, baru cut gambar [DP-31]. Log timestamp saat rekam; batch per tahap; nama file = klaimnya [DP-32].
+- Empat tes momen: nol konteks, arc lengkap, klaim spesifik, selamat sebagai transkrip telanjang [DP-30].
+- Metrik: view-through + downstream episode vs alasan seleksi; sesudah 10 episode data sendiri mengalahkan best practice generik [DP-30].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

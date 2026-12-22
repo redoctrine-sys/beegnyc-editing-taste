@@ -49,3 +49,9 @@ Lulus bila pembaca bisa menelusur tiap aturan ke baris registry dan tahu batasny
 
 ## Sumber dan batas klaim
 Metode [sintesis/opini editor] dari praktik registry LF/TC repo ini; contoh audit X TC-33. File ini tidak menyatakan status sumber mana pun.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Standar bukti dua sumbu E×T + kepentingan I (lihat registry): definisi/angka platform kedaluwarsa wajib tanggal, platform menilai diri sendiri, snippet tak pernah dasar prinsip.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

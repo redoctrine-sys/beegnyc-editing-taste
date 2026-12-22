@@ -47,3 +47,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-13, TC-14 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Definisi resmi: intro ≥50% sesudah 30 dtk = definisi laporan, bukan target [DP-43]. Diagnosis berurutan packaging CTR → traffic → kohort → typical retention → dip/spike [DP-44]. Spike bisa berarti tak jelas [DP-33]. AVD/APV engaged views; perubahan definisi dicatat bertanggal.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

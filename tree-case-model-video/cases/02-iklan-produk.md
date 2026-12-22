@@ -81,3 +81,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). ABCD checklist QC: Attention, Branding early-often-richly, Connection, Direction CTA diucapkan+ditampilkan; bobot per objektif. Jam TikTok resmi (dicek riset 2026-12-22, angka platform kedaluwarsa): proposisi ≤3 dtk, hook ≤6 dtk, 3–5 kreatif benar-benar berbeda per ad group, refresh fatigue — satu iklan satu varian terencana. Dua rezim hero: paid YouTube brand dini vs feed-native produk ditunda ±1,5 dtk (hook orang/tekstur, hero ditahan ≥1,2 dtk). Edit handles: plate bersih, stem audio, ruang swap copy untuk 6–12 varian. Tekstur pour/swipe sebagai SFX+dwell.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Google Ads Help ABCD resmi [DP-04], Distinctive Brand Assets/Romaniuk [DP-05], TikTok best practices via Terrads [DP-06], Meta checklist via Getprofa [DP-07]. Angka platform menilai platform sendiri — arah, bukan ramalan.
+
+- **Objektif dulu, baru beat:** awareness = brand frame 0; consideration = hero produk + cara kerja; action = konteks dulu baru ask; Shorts/feed-native = orang nyata dulu, branding organik menyatu cerita [DP-04].
+- **Uji aset tanpa nama:** aset merek dinilai fame × uniqueness; warna paling lemah, bentuk/karakter paling ownable. Tampilkan pop tanpa logo ke penonton kategori; bila disebut merek rival, aset tak boleh solo [DP-05]. Ini menggantikan asumsi "satu pop = merek dikenali".
+- **Safe zone QC frame:** Reels kosongkan atas 14%, bawah 35% (40% bila disclaimer), sisi 6% [DP-07]. Teks iklan 5–10 kata/dtk [DP-06] — konflik konteks dengan label organik dicatat, jangan digabung.
+- **Fatigue dirancang, bukan direaksi:** 3–5 kreatif benar-benar berbeda per ad group sejak brief; obat fatigue = angle baru, bukan recut [DP-06, DP-07].
+- Anti-pattern: warna kategori diperlakukan aset milik; supers dan VO mengatakan dua hal berbeda bersamaan [DP-04].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

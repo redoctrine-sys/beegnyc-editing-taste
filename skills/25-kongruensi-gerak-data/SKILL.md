@@ -47,3 +47,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-09, TC-10 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Taksonomi transisi Heer, staging ±1 dtk/tahap [usulan uji], stagger anti-occlusion, gridline landmark saat rescale [DP-45]; fungsi naratif E/I/P/R Amini [DP-48]; uji statis setara Tversky [DP-47].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

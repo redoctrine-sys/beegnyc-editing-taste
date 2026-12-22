@@ -47,3 +47,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-27, TC-28 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Asset locker wajib, guide perilaku temporal + negative constraints, angka dari katalog sendiri, change log hari itu juga [DP-38, DP-39].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

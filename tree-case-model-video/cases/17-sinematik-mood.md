@@ -82,3 +82,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 34](../../skills/34-silence-ambient-mood/SKILL.md), [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md). Silence/ambient (34): taksonomi hening berjenis di spotting, kelelahan telinga, ambience penggerak waktu, intake use-case penonton, mini-film dalam film, objek→aksi→urutan, cue sheet, silent-cut test.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: SRT penuh EFAP Scorsese Silence [DP-50], captions penuh EFAP Kurosawa Movement [DP-51], transkrip penuh EFAP Editor Think/Feel [DP-14].
+
+- **Spotting hening ber-fungsi + asal karakter/tema** per hening (subjektif/creepy/reward/struktur); larang not-quite-silence bermusik bawah kecuali dinyatakan pilihan [DP-50].
+- **Satu hening struktural** per film mood: momen hening awal kembali di akhir dengan makna berubah [DP-50].
+- **Checklist lapisan gerakan** shot panjang: alam/kelompok/individu/kamera/cut — minimal satu berubah, jangan semua; gerak kamera wajib awal-tengah-akhir [DP-51].
+- Uji wall-to-wall: pad+ambience+musik penuh tanpa hening sejati → potong lapisan dulu sebelum menambah riser [DP-50].
+- QC: tonton bisu untuk lapisan gerakan, dengar audio-only untuk peta hening.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

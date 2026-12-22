@@ -83,3 +83,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md), [skill 34](../../skills/34-silence-ambient-mood/SKILL.md). Shoot-to-edit continuity (29): peta arah/bentuk/warna/bunyi, prioritas match action>movement>graphic>frame-block>ambience>plugin, aksi manusia spesifik tiap lokasi, musik sebelum struktur, uji hapus plugin. Grammar pindah = keluarga kontinuitas.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: transkrip penuh Max Joseph/Digital Spaghetti [DP-18], StudioBinder Soviet Montage [DP-19], wawancara Brandon Li [DP-20, DP-21].
+
+- **Engine + progress:** penonton tahu video berakhir saat apa; peta/motif/arah gerak konsisten = progress bar visual bila montage >60 dtk [usulan uji, DP-18].
+- **Mini-arc di dalam montage:** minimal satu benang dibuka awal, dibayar di klimaks (latihan→tampil) [DP-21].
+- **Taksonomi Eisenstein sebagai pilihan sadar:** metric hanya aksen, rhythmic default, tonal untuk napas, intellectual/Kuleshov untuk juxtaposisi bermakna — makna lahir dari adjacency [DP-19].
+- **Satu slam-cut hening dirancang** per montage panjang; keluar lagu pakai bunyi diegetik yang mematahkan [DP-18]. Hening pembuka = antisipasi, berani hanya bila sisa video kuat [DP-18].
+- Match cut direncanakan di shoot (prompt berulang tiap lokasi), dipilih di edit, sisanya dibunuh [DP-18]. Rasio seleksi ekstrem adalah harga montage bagus [DP-20].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

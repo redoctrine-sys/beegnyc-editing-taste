@@ -51,3 +51,9 @@ Lulus bila editor/agent baru menghasilkan draft yang dikenali satu dunia tanpa p
 
 ## Sumber dan batas klaim
 TC-33 (audit X taste model/agentic editing) dan LF-22 (catatan→aturan angka) di registry; tingkat/izin pakai hanya di sana. Rincian operasional [sintesis/opini editor]; engagement X tidak membuktikan sebab-akibat.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Satu variabel per iterasi pasca-data dan akhir dirancang adalah [sintesis/opini editor] dari case 01/11/12, bukan bukti taste model.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

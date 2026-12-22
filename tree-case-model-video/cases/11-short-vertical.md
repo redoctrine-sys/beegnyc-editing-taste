@@ -81,3 +81,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Dua gerbang: viewed-vs-swiped 3 dtk + kurva percentage-viewed; diagnosis cliff/bleed/late-cliff (26). Empat loop dipilih sadar: visual/audio/question/cliff. Payoff guillotine: berakhir detik payoff mendarat. Benchmark APV hipotesis bukan gerbang. Re-hook operasi revisi murah sebelum reshoot.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: YouTube Help key moments resmi [DP-33], Format Finder viewed-vs-swiped [DP-34, sekunder atas resmi]. Memo MrBeast hanya terbaca parsial — tidak dipakai sebagai dasar prinsip.
+
+- **Tak ada target stayed universal yang ditemukan:** sumber sekunder atas halaman resmi menyatakan YouTube tidak menerbitkan ambang detik maupun target; benchmark 70–80% dari blog bukan gerbang [DP-34].
+- **Pembanding sah:** median 10 short sendiri sejenis sedurasi, bukan viral hit; catat traffic source sebelum vonis pembuka [DP-33, DP-34].
+- **Diagnosis dua tahap:** stayed rendah → frame/kata/teks pertama; stayed tinggi APV rendah → tengah kalah; spike → cek kejelasan dulu, spike bisa berarti konten tak jelas [DP-33].
+- Views ≠ engaged views; definisi berubah — catat definisi + tanggalnya di decision log, benchmark lama kedaluwarsa [DP-34].
+- Laporan momen butuh ≥60 dtk & ≥100 views; short <60 dtk jangan didiagnosis pakai laporan yang tak tersedia untuknya [DP-33]. Satu variabel pembuka per iterasi [DP-34].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

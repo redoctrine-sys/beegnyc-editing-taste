@@ -155,3 +155,123 @@ tetap diuji.
 | TC-31 | SkillMD milestone reveal + ChatCut counter | Hati-hati | Terbaca; mekanika prosedural, contoh teruji render penulisnya. |
 | TC-32 | MrBeast milestone Know Your Meme + counting snippet | Bukan dasar aturan | Snippet belum terverifikasi; prinsip peran penonton sintesis. |
 | TC-33 | Audit X 2026-12-22: taste model / agentic editing | Bukan dasar aturan | Audit pencarian X: di hasil yang terjangkau (snippet/mirror), taste model untuk agentic editing tampak dominan (agent belajar tutorial/referensi, menyimpan keputusan sebagai skill, revisi pass demi pass); frasa literal "tree case model video" tidak ditemukan di hasil itu — tree case adalah routing internal [sintesis/opini editor], bukan istilah yang terbukti dari sumber. Snippet/engagement X saja; tidak membuktikan teknik bekerja, rincian skill 37/38 dan case 18 adalah sintesis kita. |
+
+## Sumber pengayaan dalam 2026-12-22 (baca penuh, bukan snippet)
+
+Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penuh primer dibaca sekali, E2 sebagian primer, E1 sekunder teridentifikasi, E0 snippet/judul/format/vendor tanpa isi) × **Transfer T** (T0 sama, T1 dekat, T2 jauh) + **Kepentingan I** (I0 independen/peer-reviewed, I1 kreator, I2 platform, I3 vendor/agensi/SEO). Snippet tidak pernah dasar prinsip. Angka platform/vendor tetap [usulan uji] walau E3. Sumber parsial dinyatakan parsial (DP-10; memo MrBeast dan Postmortem EFAP parsial tidak diberi kode DP dan tidak menopang aturan). Dicek 2026-12-22 oleh riset cluster A-D; locator klaim ada di sitasi DP per prinsip di case/skill. URL persis:
+
+- DP-01: https://flowli.studio/guides/yc-launch-video
+- DP-02: https://opivv.com/blog/record-a-product-demo-that-converts
+- DP-03: https://steperly.com/blog/linear-changelog-teardown
+- DP-04: https://support.google.com/google-ads/answer/14783551
+- DP-05: https://wepushers.com/frameworks/distinctive-brand-assets/
+- DP-06: https://terrads.com/blog/tiktok-creative-best-practices
+- DP-07: https://getprofa.com/guides/meta-ad-creative-best-practices
+- DP-08: https://facultyaffairs.med.ufl.edu/wordpress/files/2020/08/mayer-science-of-learning.pdf
+- DP-09: https://trondal.com/ou/GuoKimRubin2014.pdf
+- DP-10: https://speechra.com/video/7v7y4zgoo7lkc
+- DP-11: https://www.provideocoalition.com/art-cut-ken-burns-doc-editor-craig-mellish-ace/
+- DP-12: https://www.provideocoalition.com/art-of-the-cut-with-steve-audette-of-frontline/
+- DP-13: https://blogs.ischool.berkeley.edu/i290-viznarr-s12/the-rule-of-six-walter-murch
+- DP-14: https://grabcaptions.com/captions/3Q3eITC01Fg/
+- DP-15: https://www.niemanlab.org/2018/08/explanatory-video-engagement-how-voxs-borders-series-is-humanizing-the-map-and-building-local-source-networks/
+- DP-16: https://www.storybench.org/vox-atlas-producer-sam-ellis-on-his-map-animations/
+- DP-17: https://www.storybench.org/how-vox-explained-chinas-belt-and-road-initiative/
+- DP-18: https://rosetta.to/u/digspaghetti/what-we-got-wrong-about-their-edit-ft-max-joseph
+- DP-19: https://www.studiobinder.com/blog/soviet-montage-theory/
+- DP-20: https://www.mirrorlessons.com/2015/10/02/going-nomad-to-film-the-world-with-the-sony-a7s-an-interview-with-filmmaker-brandon-li/
+- DP-21: https://blog.henrys.com/pro-tips-for-epic-travel-films/
+- DP-22: https://scriptcut.io/blog/how-to-edit-a-vlog
+- DP-23: https://app.firstwod.com/conflict
+- DP-24: https://ris.utwente.nl/ws/files/6827789/s4.pdf
+- DP-25: https://d-nb.info/1152383582/34
+- DP-26: https://support.google.com/youtube/answer/9884579
+- DP-27: https://studentfilmmakers.com/music-video-editing-tips-shane-stanley/
+- DP-28: https://nofilmschool.com/editing-secrets-story-flow
+- DP-29: https://www.liveshots.uk/events/index.html
+- DP-30: https://www.mediastrategylab.com/use-cases/podcast-to-shorts
+- DP-31: http://nexuscut.io/blog/podcast-into-shorts
+- DP-32: https://www.smoothclip.com/podcast-to-shorts-workflow
+- DP-33: https://support.google.com/youtube/answer/9314415
+- DP-34: https://formatfinder.onepeakcreative.com/resources/glossary/youtube-shorts-viewed-vs-swiped-away
+- DP-35: https://resources.rework.com/libraries/laws-and-effects/goal-gradient-effect
+- DP-36: https://www.simplypsychology.com/articles/peak-end-rule
+- DP-37: https://julesmorrisphd.com/teaching/case-studies/spotify-wrapped-works-because-it-looks-like-spotify/
+- DP-38: https://umbrellacreators.com/resources/youtube-series-style-guide-template
+- DP-39: https://editingmachine.com/blog/the-brand-bible-strategy-how-to-lock-in-consistency
+- DP-40: https://cinemetrics.uchicago.edu/article/9890e39c-ead0-49ff-a800-37d83723836a
+- DP-41: https://cinemetrics.uchicago.edu/article/616e7ecc-7915-4768-b84d-7dec79aa77c2
+- DP-42: https://jordandelong.com/pubs/2010/AttentionEvolution.pdf
+- DP-43: https://support.google.com/youtube/answer/12942217
+- DP-44: https://support.google.com/youtube/answer/12220281
+- DP-45: https://www.ida.liu.se/~732A98/info/5/04376146.pdf
+- DP-46: https://scivis.github.io/courses/visualstorytelling/segel_heer_2010.pdf
+- DP-47: http://tecfaetu.unige.ch/staf/staf-i/sangin/CLEAP/Article/TverMorBet.pdf
+- DP-48: https://fereshtehamini.github.io/assets/understandingdv.pdf
+- DP-49: https://www.andrewcohen.com/archive/yt-SQnTjSIFT2M
+- DP-50: https://archive.org/download/every-frame-a-painting-yt-all/Every%20Frame%20a%20Painting/SRT/06-Martin%20Scorsese%20-%20The%20Art%20of%20Silence-20140614.en.srt
+- DP-51: https://videodb.org/akira-kurosawa-composing-movement/doaQC-S8de8
+- DP-52: https://lives-stream.com/repurpose-live-stream-content-clips-shorts-reels
+- DP-53: https://digitals.live/how-to-repurpose-livestreams-into-content
+- DP-54: https://slimer.live/post-stream-repurposing-workflow
+- DP-55: https://refinery.live/content-repurposing-workflow-from-one-livestream
+
+| Kode | Sumber | Cakupan baca | E/T/I |
+|---|---|---|---|
+| DP-01 | Flowli YC launch guide | artikel penuh | E1/T1/I3 |
+| DP-02 | Opivv product demo | artikel penuh | E1/T1/I3 |
+| DP-03 | Linear changelog teardown | artikel penuh | E1/T1/I1 |
+| DP-04 | Google Ads Help ABCD | dokumen resmi penuh | E3/T0/I2 |
+| DP-05 | Distinctive Brand Assets/Romaniuk | artikel penuh sekunder | E1/T1/I1 |
+| DP-06 | TikTok best practices via Terrads | artikel penuh sekunder | E1/T1/I3 |
+| DP-07 | Meta checklist via Getprofa | artikel penuh sekunder | E1/T1/I3 |
+| DP-08 | Mayer 2010 Medical Education | PDF primer penuh | E3/T2/I0 |
+| DP-09 | Guo Kim Rubin 2014 MOOC | PDF primer penuh | E3/T2/I0 |
+| DP-10 | Veritasium Khan Academy transcript | transkrip parsial 0:00-6:53 | E2/T1/I1 |
+| DP-11 | Mellish Ken Burns ProVideo Coalition | artikel penuh | E3/T1/I1 |
+| DP-12 | Audette FRONTLINE ProVideo Coalition | artikel penuh | E3/T1/I1 |
+| DP-13 | Murch Rule of Six bab | teks bab penuh | E3/T1/I1 |
+| DP-14 | EFAP Editor Think Feel | transkrip penuh | E3/T1/I1 |
+| DP-15 | Nieman Lab Vox Borders | artikel penuh | E3/T1/I1 |
+| DP-16 | Storybench Sam Ellis Atlas | wawancara penuh | E3/T1/I1 |
+| DP-17 | Storybench Belt and Road | wawancara penuh | E3/T1/I1 |
+| DP-18 | Max Joseph Digital Spaghetti | transkrip penuh | E3/T1/I1 |
+| DP-19 | StudioBinder Soviet Montage | artikel penuh | E1/T1/I1 |
+| DP-20 | Brandon Li MirrorLessons | wawancara penuh | E3/T1/I1 |
+| DP-21 | Brandon Li Henry's/Sony | artikel penuh | E1/T1/I3 |
+| DP-22 | ScriptCut vlog workflow | artikel penuh vendor | E1/T1/I3 |
+| DP-23 | First WOD Casey method | dokumen penuh sintesis | E1/T1/I1 |
+| DP-24 | van der Meij 2013 guidelines | PDF primer penuh | E3/T1/I0 |
+| DP-25 | van der Meij dkk 2017 | PDF primer penuh | E3/T1/I0 |
+| DP-26 | YouTube Help Video Chapters | dokumen resmi penuh | E3/T0/I2 |
+| DP-27 | Shane Stanley live bands | artikel penuh | E1/T1/I1 |
+| DP-28 | No Film School Tim Runia | artikel penuh | E1/T1/I1 |
+| DP-29 | LiveShots methods | halaman metode penuh vendor | E1/T1/I3 |
+| DP-30 | Media Strategy Lab podcast shorts | playbook penuh vendor | E1/T1/I3 |
+| DP-31 | NexusCut podcast shorts | artikel penuh vendor | E1/T1/I3 |
+| DP-32 | Smooth Clip workflow | artikel penuh vendor | E1/T1/I3 |
+| DP-33 | YouTube Help key moments | dokumen resmi penuh | E3/T0/I2 |
+| DP-34 | Format Finder viewed vs swiped | artikel penuh sekunder | E1/T1/I1 |
+| DP-35 | Goal-Gradient review | artikel penuh sekunder | E1/T2/I1 |
+| DP-36 | Peak-End Rule Simply Psychology | artikel penuh sekunder | E1/T2/I1 |
+| DP-37 | Spotify Wrapped case study | artikel penuh | E1/T1/I1 |
+| DP-38 | Umbrella series style guide | artikel penuh vendor | E1/T1/I3 |
+| DP-39 | Editing Machine Brand Bible | artikel penuh vendor | E1/T1/I3 |
+| DP-40 | Salt Statistical Film Analysis | artikel penuh | E3/T1/I0 |
+| DP-41 | Salt Metrics Cinemetrics | artikel penuh | E3/T1/I0 |
+| DP-42 | Cutting dkk 2010 | PDF primer penuh | E3/T2/I0 |
+| DP-43 | YouTube Help Content tab | dokumen resmi penuh | E3/T0/I2 |
+| DP-44 | YouTube Help performance | dokumen resmi penuh | E3/T0/I2 |
+| DP-45 | Heer Robertson 2007 | PDF primer penuh | E3/T1/I0 |
+| DP-46 | Segel Heer 2010 | PDF primer penuh | E3/T1/I0 |
+| DP-47 | Tversky dkk 2002 | PDF primer penuh | E3/T1/I0 |
+| DP-48 | Amini dkk CHI 2015 | PDF primer penuh | E3/T1/I0 |
+| DP-49 | Rosling Joy of Stats BBC | transkrip penuh | E3/T1/I1 |
+| DP-50 | EFAP Scorsese Silence | SRT penuh | E3/T1/I1 |
+| DP-51 | EFAP Kurosawa Movement | captions penuh | E3/T1/I1 |
+| DP-52 | lives-stream repurpose | artikel penuh vendor | E1/T1/I3 |
+| DP-53 | digitals.live repurpose | artikel penuh vendor | E1/T1/I3 |
+| DP-54 | slimer.live workflow | artikel penuh vendor | E1/T1/I3 |
+| DP-55 | refinery.live repurpose | artikel penuh vendor | E1/T1/I3 |
+
+Syarat naik tingkat: URL/ID persis, tanggal cek + pembaca, cakupan baca, locator klaim, engagement apa adanya bila disebut, arsip bukti, pisah observasi/inferensi; angka platform ditinjau ulang ≤90 hari. Satu sumber satu baris; bundel LF/TC lama wajib dipecah pada audit berikutnya.

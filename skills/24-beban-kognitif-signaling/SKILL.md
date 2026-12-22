@@ -47,3 +47,9 @@ Lulus bila output bisa ditunjuk di timeline dan uji khasnya tercatat; gagal bila
 
 ## Sumber dan batas klaim
 Sumber TC-05, TC-06 (registry); tingkat/izin pakai hanya di registry. Rincian operasional [sintesis/opini editor] kecuali dinyatakan lain; engagement sumber tidak membuktikan sebab-akibat teknik.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Effect size Mayer dicatat dengan konteks lab: contiguity 1,19, coherence 0,97, signaling 0,52, personalization 1,11, voice 0,78 [DP-08]. Preview tutorial komprehensif menurunkan coverage [DP-25]. Messaging data: repetition/summary/annotation [DP-46].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

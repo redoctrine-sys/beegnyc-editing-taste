@@ -82,3 +82,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md), [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Kongruensi gerak (25): frame tengah grafik valid, rescale dipisah, mark identity, tanpa dimensi bersama jangan morph, satu afek per beat, staging sederhana. Workflow scene=unit render ulang, token dikunci sebelum iterasi.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Heer & Robertson 2007 PDF [DP-45], Segel & Heer 2010 PDF [DP-46], Tversky dkk. 2002 PDF [DP-47], Amini dkk. CHI 2015 PDF [DP-48], transkrip penuh Rosling BBC [DP-49].
+
+- **Label ganda per scene:** jenis transisi Heer (view/substrate/filtering/ordering/timestep/schema) + fungsi naratif Amini (Establisher/Initial/Peak/Release); scene tanpa fungsi dipotong [DP-45, DP-48].
+- **Staging sederhana default:** tahap ±1 dtk [usulan uji konteks eksperimen], stagger anti-occlusion, gridline landmark dipertahankan saat rescale, rescale pisah dari value change [DP-45].
+- **Uji statis setara:** animasi sering tak mengalahkan statis setara; bila small multiples/hold menyampaikan sama baik, animasi harus membuktikan nilai tambah tracking/estimasi [DP-47].
+- Pre-training sumbu/encoding sebelum play; split rata-rata bila klaim soal ketimpangan [DP-49]. Repetisi fakta kunci dalam bentuk berbeda di Release [DP-46, DP-48].
+- Tanpa dimensi bersama jangan morph — pakai static/dissolve [DP-45].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

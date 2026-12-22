@@ -229,3 +229,15 @@ URL dari riset, belum dicek ulang penyusun; status hanya registry.
 Root skill direfer: [skill 36](../../skills/36-evidence-first-documentary/SKILL.md), [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 34](../../skills/34-silence-ambient-mood/SKILL.md). Evidence-first (36): riset rasa sebelum cut, tes showing-vs-telling, tiga kolom kata/bukti/gambar, beginner log, focal point tak melompat, genre per episode. Minimal 3 perubahan pace menit pertama [usulan uji klaim agensi]. Anti-pattern ilustrasi kata generik. Draft 3–4× final laporan praktik, anggaran pemotongan ditulis awal.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Mellish/Ken Burns [DP-11], Audette/FRONTLINE [DP-12], Murch Rule of Six teks bab [DP-13], transkrip penuh EFAP Editor Think/Feel [DP-14].
+
+- **Anggaran pemotongan tertulis:** blind assembly 4–4,5 jam → ±2 jam sebelum picture cut; pemangkasan terbesar = memilih 1–2 penutur terbaik dari ±15 yang menceritakan hal sama, bukan memotong cerita [DP-11]. Catat alasan tiap penutur gugur: duplikasi, bukan kualitas.
+- **Rantai kertas scene ≤1,5 telapak tangan** untuk film 1 jam; pangkas di dalam scene sebelum menyalahkan pacing [DP-12].
+- **Dua screening:** tim (titik bosan) lalu mata baru/EP (macro pacing); klasifikasikan "film duduk" = narasi berlebih vs rabbit hole [DP-12].
+- **Equivalents etis:** gambar lewat mata tokoh, bukan pengganti identitas; larang gambar on-the-nose bila ada gambar sudut pandang tokoh [DP-11].
+- **Haiku narration:** pembuka scene ≤20 kata, ideal 12–13 [DP-12]. Bernini hold: tahan wajah untuk membaca percaya/spin/bohong, catat alasannya [DP-12]. Emosi butuh waktu sebelum dan sesudah bicara; selisih 4 dtk mengubah emosi terbaca [DP-14]. Persentase Murch diakui tongue-in-cheek — tetap label retoris [DP-13].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

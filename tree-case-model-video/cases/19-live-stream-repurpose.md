@@ -51,4 +51,16 @@ Genre asal menentukan overlay (10/08/11); case ini mengatur pemindaian dan integ
 
 ## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
 
-Root skill direfer: [31](../../skills/31-dialogue-clip-integrity/SKILL.md), [26](../../skills/26-forensik-kurva-retensi/SKILL.md), [37](../../skills/37-taste-model-agentic-editing/SKILL.md). Sumber TC-21/TC-22 relevan dan pengayaan sumber case ini masih tipis [sintesis]; tingkat hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); skala kanal pihak ketiga bukan izin klip dan bukan target.
+Root skill direfer: [31](../../skills/31-dialogue-clip-integrity/SKILL.md), [26](../../skills/26-forensik-kurva-retensi/SKILL.md), [37](../../skills/37-taste-model-agentic-editing/SKILL.md). Sumber TC-21/TC-22 relevan; tingkat hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); skala kanal pihak ketiga bukan izin klip dan bukan target.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: lives-stream.com [DP-52], digitals.live [DP-53], slimer.live [DP-54], refinery.live [DP-55]. Vendor workflow: angka klip/menit = [usulan uji].
+
+- **Tiga fase:** sebelum live (brief repurpose, segmentasi berchapter, clean master terpisah, metode marker, overlay crop-safe), saat live (marker berlabel, ulangi konteks keras-keras, biarkan pikiran selesai), sesudah live (clip map → lima gerbang + skor → master bersih → variasi platform → QC mandiri → arsip) [DP-52, DP-55].
+- **Taksonomi output:** archive/highlight/clip/short/tulisan; konteks >1 kalimat naik kelas jadi chapter long-form [DP-53].
+- Lima gerbang kandidat: konteks cepat, payoff delivered, satu ide, aksi terlihat sesudah crop, izin/keamanan [DP-54]. Highlight reel disusun naratif, bukan urutan siaran [DP-54].
+- Cek hak musik untuk upload edit terpisah dari izin live, dan info privat layar/chat [DP-52].
+- Rentang klip antar-sumber konflik: aturan anti-padding case 10 menang atas kuota.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

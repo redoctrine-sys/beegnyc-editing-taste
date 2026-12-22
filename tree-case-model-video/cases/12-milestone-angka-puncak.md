@@ -82,3 +82,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md), [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md). Counter mechanics (35): no-source-no-clip, tabular+reserve width+rollover check, ease-out dari kebutuhan baca, overshoot dilarang angka serius/digit, partikel seam 0 piksel terukur, penonton diberi peran/reaksi manusia.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: Goal-Gradient review [DP-35], Peak-End Rule [DP-36], Spotify Wrapped case study [DP-37]. Persen konteks konsumen, bentuk kurva yang transfer.
+
+- **Beat fase:** awal tampilkan sudah dicapai, akhir tampilkan tersisa (small-area) [DP-35]; motivasi terendah di tengah — beri sub-puncak ±50% pendekatan [usulan uji].
+- **Endowed progress harus jujur:** counter tak mulai nol mutlak hanya bila capaian awal nyata; angka awal karangan dilarang [DP-35].
+- **Peak-end:** yang diingat puncak + akhir, durasi nyaris tak berbobot; CTA jangan merusak end — sebelum sentuhan atau sesudah hold penuh [DP-36].
+- **Artefak share:** satu stat per kartu, frame akhir dirancang layak screenshot, rank/konteks pembanding ("top 0,5%") bukan total telanjang [DP-37].
+- Reset pasca-puncak: sebut tujuan berikut, jangan biarkan usaha turun tanpa arah [DP-35].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

@@ -82,3 +82,17 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md). Desain rewatch/skim bukan tonton lurus: chapter kata pencarian penonton, hasil langkah ditahan untuk ditiru, dip bisa berarti menemukan langkah. Action envelope orientasi→pendekatan→klik→respons→konfirmasi; context sebelum zoom; gerak kontinu > slide statis; VO menjelaskan pikiran > membaca menu; signaling hemat (24).
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: van der Meij & van der Meij 2013 PDF [DP-24], van der Meij dkk. 2017 open access [DP-25], YouTube Help Video Chapters resmi [DP-26].
+
+- **Tutorial vs reference:** tutorial = belajar mandiri sesudahnya, wajib practice; reference = job aid saat bekerja, boleh konseptual [DP-24].
+- **Preview dibatasi:** goal + konsep saja; preview komprehensif menurunkan coverage karena penonton merasa sudah tahu [DP-25]. Uji drop preview→langkah 1.
+- **Pause refleksi 2–5 dtk** di batas sub-tugas [usulan uji, DP-24], label hasil, practice prompt interleaved, practice file/state awal [DP-25].
+- **Review contoh permukaan berbeda, struktur sama** — jangan ulang rekaman sama [DP-25].
+- Chapter resmi: 00:00, minimal 3 timestamp, minimal 10 dtk/chapter; judul = kata tugas penonton [DP-26].
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
+
+Root skill terkait: [39 preview-demonstrasi-praktik-tutorial](../../skills/39-preview-demonstrasi-praktik-tutorial/SKILL.md).

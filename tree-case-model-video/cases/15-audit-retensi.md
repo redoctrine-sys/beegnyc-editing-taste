@@ -80,3 +80,15 @@ baris LF. Angka [usulan uji], bukan gerbang.
 Root skill direfer: [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md), [skill 27](../../skills/27-protokol-ukur-referensi/SKILL.md). Forensik kurva (26): label resmi Intro/Top/Spikes/Dips, typical retention sendiri, spike bingung vs dicintai, kelas terpenuhi, staircase chapter, struktural sebelum kosmetik, data belum cukup dilabel.
 
 Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
+
+## Pendalaman sumber penuh 2026-12-22
+
+Sumber dibaca utuh: YouTube Help Content tab resmi [DP-43], YouTube Help performance resmi [DP-44], Guo dkk. 2014 [DP-09].
+
+- **Urutan diagnosis:** definisi metrik + tanggal → packaging impressions/CTR → traffic source → kohort penonton (new/casual/regular) → typical retention 10 video sendiri → baru titik dip/spike [DP-43, DP-44].
+- Intro ≥50% sesudah 30 dtk adalah definisi laporan "above typical", bukan target universal [DP-43].
+- Dip diberi label skip-mungkin/exit-mungkin/terpenuhi/tidak diketahui; YouTube menggabungkan skip/exit, jangan klaim pasti [DP-43].
+- AVD/APV berbasis engaged views; perubahan definisi co-views Nov 2026 dicatat, bandingkan periode berdefinisi sama [DP-44].
+- Engagement time adalah proxy, bukan bukti perhatian aktif; satu metrik tidak cukup [DP-09]. Perbaikan pertama dari kelas terbesar: packaging, struktur, kejelasan, atau pace — bukan otomatis tambah cut.
+
+Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
