@@ -13,7 +13,7 @@ apakah sebuah cut benar-benar bekerja.
    urutan baca, tabel presedensi/status, glosarium, workflow, dan QC.
 2. Cek status sumber di `references/22-tutorial.md` sebelum mengutip aturan.
 3. Buka skill per tutorial hanya untuk topik yang sedang dikerjakan
-   (peta topik ada di skill utama). Skill 08 dan 17,18,20–22 bukan sumber aturan; 19 artikel terbaca penuh (wawancara, bukan tutorial teknis).
+   (peta topik ada di skill utama). Skill 08,17,18,20–22 terisi dari cek live Chrome PC 2026-12-22; 19 artikel terbaca penuh (wawancara, bukan tutorial teknis).
 4. Catat keputusan besar dengan `templates/decision-log.md`.
 
 ## Isi
@@ -26,7 +26,7 @@ apakah sebuah cut benar-benar bekerja.
 ## Skill per tutorial (01–22)
 
 Tiap tutorial punya skill sendiri-sendiri, diperdalam dari source terbaca
-(5 transkrip penuh: 01, 02, 05, 12, 14). Skill 08 dan 17,18,20–22 hanya kerangka; 19 terisi dari artikel terbaca penuh. Status verifikasi tiap sumber dicatat
+(5 transkrip penuh: 01, 02, 05, 12, 14). Skill 08,17,18,20–22 terisi cek live; 19 dari artikel terbaca penuh. Status verifikasi tiap sumber dicatat
 jujur di dalam skillnya; sumber lemah tidak menjadi aturan kuat.
 
 - `skills/01-power-of-simple-editing/SKILL.md`
@@ -36,7 +36,7 @@ jujur di dalam skillnya; sumber lemah tidak menjadi aturan kuat.
 - `skills/05-launch-videos-beats-not-cuts/SKILL.md`
 - `skills/06-herman-huang-transisi-bertujuan/SKILL.md`
 - `skills/07-karl-shakur-match-cut/SKILL.md`
-- `skills/08-hobo-ae-belum-terverifikasi/SKILL.md`
+- `skills/08-hobo-ae-flow-speed-ramp/SKILL.md`
 - `skills/09-aaronworldd-transisi-sederhana/SKILL.md`
 - `skills/10-creative-mind-motion-graphics-claude/SKILL.md`
 - `skills/11-andrew-color-grading/SKILL.md`

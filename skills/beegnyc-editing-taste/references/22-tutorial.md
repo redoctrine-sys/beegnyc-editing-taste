@@ -5,9 +5,7 @@ Thread sumber: https://x.com/beegnyc/status/2134363157141582132
 Status verifikasi dicatat jujur. `transkrip_penuh` (01, 02, 05, 12, 14) boleh
 menjadi aturan. `transkrip_penuh_QA` (03) dan `transkrip_breakdown_probable`
 (11) hanya pendukung. Status deskripsi/chapter/judul/ringkasan hanya prinsip
-hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
-(09), `pendekatan_kreator_bukan_video` (16), `terblokir_X` (17,18), `artikel_terbaca_penuh` (19), dan
-`judul_file_saja` (20–22) tidak boleh menjadi dasar aturan.
+hati-hati. `kandidat_judul_saja` (09) dan `pendekatan_kreator_bukan_video` (16) tidak boleh menjadi dasar aturan. 08,17,18,20–22 `cek_live_chrome_pc` 2026-12-22; 19 `artikel_terbaca_penuh`.
 
 ## Pacing
 
@@ -51,10 +49,9 @@ hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
 - Inferensi/studi turunan: match cut bentuk/gerak/komposisi sama di posisi layar mirip, cut saat gerak berjalan.
 - Momen persis belum terverifikasi; prinsip jangkar dipakai hati-hati.
 
-### 08. HOBO Ae — judul tidak terverifikasi
-- https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s · momen 2:52 · `tidak_terverifikasi_genre_channel`
-- Judul dan isi momen tidak terindeks. Tidak menjadi dasar aturan.
-
+### 08. HOBO Ae — Flow speed ramp
+- https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s · momen 2:52 · `cek_live_chrome_pc` 2026-12-22
+- Speed ramp dibentuk curve Time Remap; kecepatan menyambung antar-shot.
 ### 09. aaronWORLDD — kandidat My Favourite Transition is Stupidly Simple
 - https://www.youtube.com/watch?v=XWalJh17XPQ&t=248s · momen 4:08 · `kandidat_judul_saja`
 - Teknik persis belum terverifikasi. Hanya sikap kesederhanaan dari judul kandidat.
@@ -97,25 +94,24 @@ hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
 - Pendekatan publik: ambience + whoosh + click + build + crash + swell.
 - Bukan bukti isi video ini.
 
-## Belum terbaca (terblokir / judul file saja)
+## Launch dan breakdown (17–22, cek live 2026-12-22)
 
-### 17. Skale — dchernyshuk
-- https://x.com/dchernyshuk/status/2132843830336700657 · `terblokir_X`
-
+### 17. Skale — dchernyshuk, Hook Curve
+- https://x.com/dchernyshuk/status/2132843830336700657 · `cek_live_chrome_pc` 2026-12-22
+- Drop → reveal → name → pain → demo → proof → CTA → payoff.
 ### 18. VETTED Fixe — actuallyvetted
-- https://x.com/actuallyvetted/status/2068044580822368455 · `terblokir_X`
-
+- https://x.com/actuallyvetted/status/2068044580822368455 · `cek_live_chrome_pc` 2026-12-22
+- Editing retention dan taste.
 ### 19. VETTED Red5 — actuallyvetted
 - https://x.com/actuallyvetted/status/2052724566179610766 · `artikel_terbaca_penuh` 2026-12-22 via cermin publik artikel ber-ID sama
 
 ### 20. GTE video breakdown — Notion
-- https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379 · `judul_file_saja`
-
+- https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379 · `cek_live_chrome_pc` 2026-12-22
+- Contact sheet method; viewer figure out sendiri.
 ### 21. GTA video breakdown — Notion
-- https://quickest-seed-e77.notion.site/GTA-video-breakdown-23801074825d80b6b155f1571f27f653 · `judul_file_saja`
-
+- https://quickest-seed-e77.notion.site/GTA-video-breakdown-23801074825d80b6b155f1571f27f653 · `cek_live_chrome_pc` 2026-12-22
+- Style replicating context profile/prompt.
 ### 22. Whop 2b video breakdown — Notion
-- https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6 · `judul_file_saja`
-
-Sumber 17,18,20–22 dicatat sebagai daftar, bukan isi; 19 artikel wawancara terbaca. Jangan turunkan aturan dari
-judul, nama, atau konteks kelompoknya sebelum dibaca/ditonton langsung.
+- https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6 · `cek_live_chrome_pc` 2026-12-22
+- Frame milestone Whop $2B; counter naik, angka akhir ditahan.
+08,17,18,20–22 terisi dari cek live Chrome PC 2026-12-22; rincian operasional ditandai [sintesis] di skill masing-masing.

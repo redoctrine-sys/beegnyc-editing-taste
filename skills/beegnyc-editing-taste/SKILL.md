@@ -30,7 +30,8 @@ sekaligus.
 | Pendukung (`transkrip_penuh_QA`, `transkrip_breakdown_probable`) | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
 | Deskripsi/chapter/judul/ringkasan | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
 | Artikel terbaca penuh (wawancara) | 19 | Prinsip rasa **[hati-hati]**; bukan tutorial teknis |
-| Belum terbaca | 08, 09, 16, 17, 18, 20–22 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
+| Cek live Chrome PC | 08, 17, 18, 20–22 | Prinsip hati-hati; rincian operasional [sintesis], bukan aturan kuat |
+| Belum terbaca | 09, 16 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
 
 `transkrip_penuh_QA` berarti transkrip penuh ada tetapi videonya Q&A, bukan
 tutorial terstruktur, jadi lebih lemah dari `transkrip_penuh`. `ditonton_momen`
@@ -48,7 +49,7 @@ Peta topik ke skill per tutorial: pacing/sequence/musik 01, flow/beat accent
 02, musik generik/narasi 03, checklist cut 04, beats/muted/hook 05, transisi
 bertujuan 06, match cut 07, kesederhanaan transisi 09, motion graphics 10,
 warna 11, palet SFX 12, pad/key 13, hierarki/kontras spektrum 14, radio
-edit/bus/panning 15. Skill 08, 16–18, 20–22 jangan dibuka untuk aturan; 19 untuk prinsip rasa.
+edit/bus/panning 15. Skill 08 flow speed ramp, 17 Hook Curve, 18 retention/taste, 20 contact sheet, 21 profil gaya, 22 milestone; 19 prinsip rasa.
 
 ## Glosarium tag dan istilah
 
