@@ -35,7 +35,6 @@ baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
 
 - Sumber: https://www.youtube.com/watch?v=JOm_EqBoW0M&t=584s
 - Momen yang ditunjuk link: **9:44** — demo hook hanya SFX sekitar **9:43–10:12**.
-- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Batas klaim: judul "only 3" adalah retorika. Palet nyatanya **3+1**
   (whoosh, riser, impact, plus clicks). Skill ini tidak mengklaim empat bunyi
   ini cukup untuk semua genre; klaimnya lebih sempit dan lebih berguna:

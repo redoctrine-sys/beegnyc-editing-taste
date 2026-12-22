@@ -37,7 +37,6 @@ baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
 - Momen yang ditunjuk link: **12:57** — click shutter di-EQ muffled dan
   digeser satu frame mengikuti ritme yang terdengar, walau tidak persis di
   cut visual.
-- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Sponsor Artlist/masterclass dan contoh bunyi spesifik video ini tidak
   diambil sebagai aturan. Yang diambil adalah kerangka keputusannya.
 - Butir bertanda **[sintesis]** adalah pengembangan operasional dari prinsip

@@ -40,7 +40,7 @@ label ≤5 kata; what-breaks: hapus riser = proof kehilangan antisipasi, simpan.
 
 Brief: kenapa harga kopi naik. Penonton suara menyala.
 
-- Radio edit dulu: VO 380 kata ≈ 2:40 + hening reveal [usulan uji].
+- Radio edit dulu: VO 320 kata ≈ 2:40 + hening reveal [usulan uji].
 - Chapter: harga di warung (drop) → rantai pasok → cuaca → siapa menanggung.
 - Musik per chapter dari dip waveform [01]; beat accent di kata angka,
   bukan cut di tiap beat [02].

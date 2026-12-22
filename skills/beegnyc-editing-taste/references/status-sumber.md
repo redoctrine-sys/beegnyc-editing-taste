@@ -218,7 +218,7 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 - DP-56: https://x.com/startupideaspod/status/2129985935358279849
 - DP-57: https://www.youtube.com/watch?v=i0cssE-j33c
 
-**Pemetaan E/T/I → Tingkat izin pakai (mengikat):** E0 atau I3 (vendor/agensi/SEO) = **Bukan dasar aturan** (hipotesis uji, prinsipnya pun bukan aturan); E1/I1 atau E2/T2 atau E3/T2 = **Hati-hati**; kombinasi lain yang belum tercantum (E3/T1/I2, E2/I0, E1/I0) = maksimal **Hati-hati** sampai registry menambah barisnya; E3/I1/T1 atau E2/I1/T1 = **Pendukung**; E3/T0 (dokumen resmi konteks sama) atau E3/I0/T1 (primer independen, transfer dekat) = **Kuat untuk prinsip/metode**, angka tetap [usulan uji] kecuali definisi/syarat resmi platform. Tingkat tiap DP ada di kolom Tingkat tabel di bawah; decision log menyalin tingkat itu (mis. `DP-45 · Kuat`, `DP-54 · Bukan dasar aturan`).
+**Pemetaan E/T/I → Tingkat izin pakai (mengikat; aturan pertama yang cocok menang, urutan di bawah):** E0 atau I3 (vendor/agensi/SEO) = **Bukan dasar aturan** (hipotesis uji, prinsipnya pun bukan aturan); E1/I1 atau E2/T2 atau E3/T2 = **Hati-hati**; kombinasi lain yang belum tercantum (E3/T1/I2, E2/I0, E1/I0) = maksimal **Hati-hati** sampai registry menambah barisnya; E3/I1/T1 atau E2/I1/T1 = **Pendukung**; E3/T0 (dokumen resmi konteks sama) atau E3/I0/T1 (primer independen, transfer dekat) = **Kuat untuk prinsip/metode**, angka tetap [usulan uji] kecuali definisi/syarat resmi platform. Tingkat tiap DP ada di kolom Tingkat tabel di bawah; decision log menyalin tingkat itu (mis. `DP-45 · Kuat`, `DP-54 · Bukan dasar aturan`).
 
 | Kode | Sumber | Cakupan baca | E/T/I | Tingkat |
 |---|---|---|---|---|

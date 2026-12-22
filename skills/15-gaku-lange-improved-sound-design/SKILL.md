@@ -53,7 +53,6 @@ baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
   dari **nama dan urutan bab** ditambah praktik umum yang konsisten dengan
   nama itu — semuanya **[hati-hati]** dan **[sintesis]**, bukan kutipan isi
   tutorial dan bukan klaim "Gaku Lange mengajarkan X" untuk detail apa pun.
-- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Plugin spesifik dan workflow Premiere dari video ini tidak diambil; yang
   diambil adalah urutan keputusan yang berlaku di software apa pun.
 - Untuk menaikkan status, isi bab harus ditonton/ditranskrip langsung.

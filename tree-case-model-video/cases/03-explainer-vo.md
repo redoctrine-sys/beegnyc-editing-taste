@@ -16,7 +16,7 @@
 
 **Catatan khusus:**
 - *Tempo:* radio edit terkunci dulu (cerita terdengar tanpa gambar);
-  anggaran VO ≈ detik × 2,2 kata dikurangi jeda **[usulan uji]**.
+  anggaran VO ≈ detik × 2 kata dikurangi jeda **[usulan uji]**.
 - *Audio:* musik menipis di kalimat padat, hening sebelum angka kunci;
   VO diturunkan-musik, bukan VO dinaikkan terus.
 - *Visual:* tiap informasi VO punya padanan visual; pergantian chapter =
@@ -46,7 +46,7 @@ Pertanyaan → taruhan → peta argumen → chapter bukti/contoh → komplikasi 
 Radio edit belum terdengar utuh? jangan polish gambar. Kalimat padat? musik menipis. Visual hanya mengulang kata? ganti contoh/bukti.
 
 ### Angka uji
-VO ≈2,2 kata/dtk dikurangi jeda; chapter 45–90 dtk; SFX hanya pindah/reveal [usulan uji].
+VO ≈2 kata/dtk dikurangi jeda; chapter 45–90 dtk; SFX hanya pindah/reveal [usulan uji].
 
 ### Anti-pattern khusus
 B-roll pengisi; musik utuh di bawah VO; grafik dibacakan kata demi kata; chapter tanpa pertanyaan.

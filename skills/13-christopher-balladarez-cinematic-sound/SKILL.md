@@ -40,7 +40,6 @@ baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
   dari video itu sendiri. Yang terbaca adalah ringkasan pihak ketiga tentang
   pendekatan kreatornya, dengan contoh visual footage gunung/satwa/lanskap
   dan timeline Resolve bertrack Pad/Riser menurut ringkasan tersebut.
-- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Konsekuensi status: isi skill ini adalah **prinsip hati-hati**, bukan
   aturan kuat dan bukan kutipan Balladarez. Jangan mengatribusikan kalimat
   atau teknik spesifik di bawah ini kepadanya. Butir **[sintesis]** adalah

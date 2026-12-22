@@ -41,7 +41,6 @@ baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
 - Yang tercatat di bawah ini adalah **pendekatan publik kreatornya dari
   materi lain** (contoh-contoh yang terbaca: air terjun, ND filter, setir
   flicker, danau, underwater), **bukan bukti isi video yang ditunjuk link**.
-- Status sumber (satu-satunya sumber kebenaran): [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
 - Konsekuensi status, tanpa pengecualian:
   - Skill ini **tidak boleh menjadi dasar aturan** editing.
   - Jangan mengutipnya sebagai "Elliott Sauvage mengajarkan X di video ini".
