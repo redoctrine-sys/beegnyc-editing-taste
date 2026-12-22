@@ -92,3 +92,5 @@ Sumber dibaca utuh: YouTube Help Content tab resmi [DP-43], YouTube Help perform
 - Engagement time adalah proxy, bukan bukti perhatian aktif; satu metrik tidak cukup [DP-09]. Perbaikan pertama dari kelas terbesar: packaging, struktur, kejelasan, atau pace — bukan otomatis tambah cut.
 
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
+
+Gerbang sumber: sebelum temuan audit dijadikan aturan, jalankan [38 audit sumber & engagement](../../skills/38-audit-sumber-engagement/SKILL.md); tingkat sumber hanya di registry.

@@ -11,7 +11,7 @@ description: Mekanika counter/milestone yang bisa di-QC piksel: tabular, ease-ou
 - **Use case:** case 01,02,11,12,16 di `../../tree-case-model-video/`.
 - **Input:** Angka persis + screenshot/link sumber + label kata-per-kata + brand/ukuran.
 - **Output:** Counter/partikel reveal + hold + seam terukur.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-31, TC-32 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-31, TC-32 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. No source, no clip: angka persis, sumber, label, brand/ukuran; tak dibulatkan naik, tanpa +, target≠hasil.
@@ -25,7 +25,7 @@ description: Mekanika counter/milestone yang bisa di-QC piksel: tabular, ease-ou
 Angka uang serius? tanpa bounce. Loop? seam diukur, bukan eyeball.
 
 ## Contoh
-Terapkan workflow pada satu beat case 12: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 12: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Counter 2–5 dtk + hold 1–2 dtk [usulan uji].

@@ -55,7 +55,7 @@ Lahir dari audit X; temuan/batasnya di registry TC-33/LF-22 dan DP-56/57. Tingka
 
 ## Pendalaman sumber penuh 2026-12-22
 
-Case ini overlay workflow. DP-56 adalah artikel X penuh tetapi sekunder (ringkasan metode tamu, konteks short/viral); DP-57 primer parsial (transkrip 0:00–0:51). Keduanya menopang metode kerja untuk diuji, bukan membuktikan hasil agentic editing. Praktik akhir dirancang tetap [sintesis/opini editor] dari case lain. Arsip bukti: [`arsip-bukti-dp56-dp57.md`](../../skills/beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md).
+Case ini overlay workflow. DP-56 konteks short/viral; DP-57 transkrip 0:00–0:51. Tingkat keduanya hanya di registry. Keduanya menopang metode kerja untuk diuji, bukan membuktikan hasil agentic editing. Praktik akhir dirancang tetap [sintesis/opini editor] dari case lain. Arsip bukti: [`arsip-bukti-dp56-dp57.md`](../../skills/beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md).
 
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
 
@@ -63,4 +63,4 @@ Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platf
 ## Sumber baca penuh/parsial (2026-12-22)
 
 - DP-56 (X @startupideaspod, sekunder): ideate-create-measure; editing taste ditulis jadi skill + video referensi; satu variabel per iterasi [DP-56]. Uji hook viral TIDAK diimpor ke long-form. Measure dihubungkan ke case 15, bukan berhenti di engagement.
-- DP-57 (YouTube Abdullah, primer parsial): analisis referensi per lapisan musik/SFX/hening/transisi sebelum menulis aturan [DP-57]; penguat skill 27/34.
+- DP-57 (YouTube Abdullah, primer parsial): analisis referensi per lapisan musik/SFX/hening/transisi/detail visual sebelum menulis aturan [DP-57]; penguat skill 27/34.

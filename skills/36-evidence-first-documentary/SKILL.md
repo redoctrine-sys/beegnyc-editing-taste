@@ -11,7 +11,7 @@ description: Gerbang bukti visual per baris: showing vs telling, tiga kolom kata
 - **Use case:** case 03,04,05 di `../../tree-case-model-video/`.
 - **Input:** Naskah + folder bukti + log kesan pertama.
 - **Output:** Beat map berbukti + bahasa visual per bab.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-23, TC-24 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-23, TC-24 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Riset rasa sebelum cut: tone satu baris + 3 warna + 1 font dunia cerita; bahasa visual per bab.
@@ -27,7 +27,7 @@ description: Gerbang bukti visual per baris: showing vs telling, tiga kolom kata
 Bukti nol? ganti pertanyaan. Gambar generik AI mengilustrasikan kata? anti-pattern bernama.
 
 ## Contoh
-Terapkan workflow pada satu beat case 04: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 04: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Titik mulai 3 perubahan pace menit pertama [usulan uji, klaim agensi].

@@ -5,7 +5,7 @@ Arsip ini menyimpan metadata dan observasi pembaca, bukan salinan isi sumber. St
 ## DP-56 — X @startupideaspod, "How to Go Viral (Without Getting Lucky)"
 
 - URL: https://x.com/startupideaspod/status/2129985935358279849
-- Tanggal posting tampil: 8 Des 2026. Dicek penuh 2026-12-22 via Chrome PC pemilik repo, read-only, tab ditutup.
+- Tanggal posting tampil: 8 Des 2026. Dicek penuh 2026-12-22 via Chrome PC pemilik repo via Chrome PC, read-only, tab ditutup.
 - Engagement tampil saat cek: dicatat satu-satunya di registry DP-56 (anti duplikasi angka).
 - Cakupan: artikel penuh sampai Final Thoughts dan tautan episode.
 - Locator klaim yang dipakai:
@@ -18,7 +18,7 @@ Arsip ini menyimpan metadata dan observasi pembaca, bukan salinan isi sumber. St
 ## DP-57 — YouTube Abdullah, "How to Develop Better Editing Taste!"
 
 - URL: https://www.youtube.com/watch?v=i0cssE-j33c
-- Durasi 0:56, 1.242 views, 19 Des 2026. Dicek 2026-12-22 via browser, read-only, tab ditutup.
+- Durasi 0:56, engagement hanya di registry, 19 Des 2026. Dicek 2026-12-22 via browser, read-only, tab ditutup.
 - Cakupan: deskripsi penuh; transkrip terbaca 0:00–0:51. Sisa 0:51–0:56 tidak diklaim terbaca.
 - Locator klaim yang dipakai: transkrip 0:00–0:51, analisis referensi per lapisan (film/dokumenter, musik, SFX, hening, transisi, detail visual) lalu diterapkan ke edit sendiri.
 - Observasi: video pendek opini/praktik kreator, bukan studi; engagement kecil.

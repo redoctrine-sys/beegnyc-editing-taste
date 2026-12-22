@@ -43,7 +43,7 @@ apakah sebuah cut benar-benar bekerja.
   menyatakan status sumber.
 - `skills/beegnyc-editing-taste/SKILL.md` — skill utama.
 - `skills/beegnyc-editing-taste/references/status-sumber.md` — **satu-satunya
-  sumber kebenaran status verifikasi** 22 sumber dan izin pakainya.
+  sumber kebenaran status verifikasi** 22 tutorial + LF/TC/DP dan izin pakainya.
 - `skills/beegnyc-editing-taste/references/22-tutorial.md` — daftar sumber,
   link, timestamp momen, dan isi ringkas yang tercatat.
 - `skills/beegnyc-editing-taste/references/mulai-cepat.md` — mulai cepat 5 menit.
@@ -131,28 +131,29 @@ tabel ini sengaja tidak mengulanginya agar tidak ada dua versi status.
 
 ## Root skill pengayaan tree case (23–39)
 
-39 preview-demonstrasi-praktik-tutorial: workflow tutorial preview terbatas → demonstrasi → praktik interleaved → review contoh berbeda; direfer case 08. Pengayaan dalam 2026-12-22: 54 sumber DP dibaca penuh + 1 parsial (bukan snippet), standar bukti E×T/I di registry.
+39 preview-demonstrasi-praktik-tutorial: workflow tutorial preview terbatas → demonstrasi → praktik interleaved → review contoh berbeda; direfer case 08. Pengayaan dalam 2026-12-22: 55 sumber DP dibaca penuh + 2 parsial (DP-10, DP-57) (bukan snippet), standar bukti E×T/I di registry.
 
-Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–19 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC hanya di registry.
+Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–19 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC/DP hanya di registry.
 
 | Skill | Fungsi | Use case |
 |---|---|---|
-| [23-miskonsepsi-pertanyaan-dulu](skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md) | Root skill pengayaan tree case: miskonsepsi pertanyaan dulu | Direfer case terkait di tree-case |
-| [24-beban-kognitif-signaling](skills/24-beban-kognitif-signaling/SKILL.md) | Root skill pengayaan tree case: beban kognitif signaling | Direfer case terkait di tree-case |
-| [25-kongruensi-gerak-data](skills/25-kongruensi-gerak-data/SKILL.md) | Root skill pengayaan tree case: kongruensi gerak data | Direfer case terkait di tree-case |
-| [26-forensik-kurva-retensi](skills/26-forensik-kurva-retensi/SKILL.md) | Root skill pengayaan tree case: forensik kurva retensi | Direfer case terkait di tree-case |
-| [27-protokol-ukur-referensi](skills/27-protokol-ukur-referensi/SKILL.md) | Root skill pengayaan tree case: protokol ukur referensi | Direfer case terkait di tree-case |
-| [28-performance-restraint-multicam](skills/28-performance-restraint-multicam/SKILL.md) | Root skill pengayaan tree case: performance restraint multicam | Direfer case terkait di tree-case |
-| [29-shoot-to-edit-continuity](skills/29-shoot-to-edit-continuity/SKILL.md) | Root skill pengayaan tree case: shoot to edit continuity | Direfer case terkait di tree-case |
-| [30-constraint-vlog-mission](skills/30-constraint-vlog-mission/SKILL.md) | Root skill pengayaan tree case: constraint vlog mission | Direfer case terkait di tree-case |
-| [31-dialogue-clip-integrity](skills/31-dialogue-clip-integrity/SKILL.md) | Root skill pengayaan tree case: dialogue clip integrity | Direfer case terkait di tree-case |
-| [32-map-grammar](skills/32-map-grammar/SKILL.md) | Root skill pengayaan tree case: map grammar | Direfer case terkait di tree-case |
-| [33-series-style-guide](skills/33-series-style-guide/SKILL.md) | Root skill pengayaan tree case: series style guide | Direfer case terkait di tree-case |
-| [34-silence-ambient-mood](skills/34-silence-ambient-mood/SKILL.md) | Root skill pengayaan tree case: silence ambient mood | Direfer case terkait di tree-case |
-| [35-angka-bergerak-counter](skills/35-angka-bergerak-counter/SKILL.md) | Root skill pengayaan tree case: angka bergerak counter | Direfer case terkait di tree-case |
-| [36-evidence-first-documentary](skills/36-evidence-first-documentary/SKILL.md) | Root skill pengayaan tree case: evidence first documentary | Direfer case terkait di tree-case |
+| [23-miskonsepsi-pertanyaan-dulu](skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md) | Mulai dari miskonsepsi penonton, pertanyaan dulu baru jawaban | Explainer yang penontonnya merasa sudah tahu |
+| [24-beban-kognitif-signaling](skills/24-beban-kognitif-signaling/SKILL.md) | Kurangi beban kognitif: signaling, segmentasi, koherensi visual | Video padat label/angka yang terasa melelahkan |
+| [25-kongruensi-gerak-data](skills/25-kongruensi-gerak-data/SKILL.md) | Gerak data menjaga identitas objek antar-transisi | Chart/peta animasi yang objeknya hilang saat berubah |
+| [26-forensik-kurva-retensi](skills/26-forensik-kurva-retensi/SKILL.md) | Forensik kurva retensi: bedakan bocor, spike, dan artefak | Video bocor di tengah tanpa sebab jelas |
+| [27-protokol-ukur-referensi](skills/27-protokol-ukur-referensi/SKILL.md) | Ukur referensi berlabel per lapisan sebelum meniru | Audit referensi / belajar taste dari video orang |
+| [28-performance-restraint-multicam](skills/28-performance-restraint-multicam/SKILL.md) | Multicam performance: restraint, tugas kamera, sync | Musik/live multi-kamera |
+| [29-shoot-to-edit-continuity](skills/29-shoot-to-edit-continuity/SKILL.md) | Shoot-to-edit continuity: syuting untuk sambungan edit | Vlog/tutorial yang cut-nya lompat |
+| [30-constraint-vlog-mission](skills/30-constraint-vlog-mission/SKILL.md) | Constraint vlog/mission sebagai mesin cerita | Vlog tanpa konflik |
+| [31-dialogue-clip-integrity](skills/31-dialogue-clip-integrity/SKILL.md) | Integritas klip dialog: makna utuh saat dipotong | Podcast/live jadi klip |
+| [32-map-grammar](skills/32-map-grammar/SKILL.md) | Grammar peta: satu pertanyaan, label, zoom chain | Map/timeline long-form |
+| [33-series-style-guide](skills/33-series-style-guide/SKILL.md) | Style guide seri: fixed vs flexible + changelog | Seri multi-episode berganti tangan |
+| [34-silence-ambient-mood](skills/34-silence-ambient-mood/SKILL.md) | Hening/ambient sebagai lapisan mood yang dirancang | Mood/dokumenter yang bunyinya datar |
+| [35-angka-bergerak-counter](skills/35-angka-bergerak-counter/SKILL.md) | Angka bergerak/counter menuju milestone | Video puncak angka |
+| [36-evidence-first-documentary](skills/36-evidence-first-documentary/SKILL.md) | Evidence-first documentary: arsip, provenans, etika | Dokumenter berbasis arsip/klaim |
 | [37-taste-model-agentic-editing](skills/37-taste-model-agentic-editing/SKILL.md) | **P0** taste model untuk agentic editing: kontras→aturan terukur→loop QC | Case 18 + overlay semua case |
 | [38-audit-sumber-engagement](skills/38-audit-sumber-engagement/SKILL.md) | **P0** audit sumber YouTube/X/artikel sebelum jadi aturan | Case 14/15/18, gerbang pengayaan |
+| [39-preview-demonstrasi-praktik-tutorial](skills/39-preview-demonstrasi-praktik-tutorial/SKILL.md) | Tutorial preview→demonstrasi→praktik→review | Case 08/03 |
 
 ## Kejujuran sumber
 

@@ -107,3 +107,5 @@ Sumber dibaca utuh: Salt Statistical Film Analysis [DP-40], Salt Metrics in Cine
 - Normalisasi variabel kategoris per-500-shot/persen dengan ambang tertulis [DP-40]. Batas: Hollywood invisible style, jangan generalisasi ke explainer [DP-42].
 
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
+
+Gerbang sumber: sebelum temuan audit dijadikan aturan, jalankan [38 audit sumber & engagement](../../skills/38-audit-sumber-engagement/SKILL.md); tingkat sumber hanya di registry.

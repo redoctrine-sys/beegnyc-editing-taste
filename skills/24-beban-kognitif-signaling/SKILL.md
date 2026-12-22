@@ -11,7 +11,7 @@ description: Checklist potong berbasis riset instruksional: coherence, signaling
 - **Use case:** case 03,08,16 di `../../tree-case-model-video/`.
 - **Input:** Naskah/shot list per segmen.
 - **Output:** Daftar potong coherence + peta signaling hemat.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-05, TC-06 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-05, TC-06 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Coherence: hapus dulu b-roll menarik-tak-relevan, musik dekoratif, teks yang mengulang VO kata-per-kata.
@@ -25,7 +25,7 @@ description: Checklist potong berbasis riset instruksional: coherence, signaling
 Penonton harus meniru? segmenting+signaling menang. Penonton harus merasa? coherence tetap, signaling dikurangi.
 
 ## Contoh
-Terapkan workflow pada satu beat case 03: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 03: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 10 kalimat acak: visual berubah ≤1 kata sesudah kata kunci [usulan uji].

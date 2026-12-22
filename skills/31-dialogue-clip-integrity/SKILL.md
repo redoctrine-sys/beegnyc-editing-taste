@@ -11,7 +11,7 @@ description: Memilih momen dialog, reframing pembicara, caption, tanpa mengubah 
 - **Use case:** case 10 di `../../tree-case-model-video/`.
 - **Input:** Transkrip + konteks episode + izin/atribusi.
 - **Output:** Kandidat momen terklasifikasi + klip adil tanpa episode asli.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-21, TC-22 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-21, TC-22 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Pisahkan produk: klip topik 5–15 mnt, feed 1–3 mnt, short 30–60 dtk [usulan uji]; short = highlight dalam chapter.
@@ -26,7 +26,7 @@ description: Memilih momen dialog, reframing pembicara, caption, tanpa mengubah 
 Reaksi isi? split. Argumen isi? speaker-follow. B-roll mengklaim bukti tak dibicarakan? hapus.
 
 ## Contoh
-Terapkan workflow pada satu beat case 10: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 10: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Caption 2–3 kata per kelompok untuk dua pembicara ramai [usulan uji].

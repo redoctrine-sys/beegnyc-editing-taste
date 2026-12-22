@@ -8,7 +8,7 @@ description: P0 root skill — mengubah catatan revisi/taste jadi aturan terukur
 ## Kartu skill
 - **Fungsi:** Menangkap taste editor sebagai model keputusan yang bisa dijalankan agent: contoh baik/buruk, aturan angka, pengecualian, dan uji penerimaan — bukan sekadar prompt "buat yang bagus".
 - **Kapan pakai:** Edit dikerjakan/dibantu agent/AI; revisi berulang dengan catatan yang sama; gaya harus konsisten antar-tangan (case 13/18).
-- **Use case:** case 18 utama; overlay semua case 01–17,19.
+- **Use case:** case 18 utama; overlay di atas case genre yang dipilih (tautan masuk dari case 18/19; case lain membuka skill ini lewat routing skill utama).
 - **Input:** 3–10 contoh edit disetujui + 3 ditolak, catatan revisi mentah, brief, decision log.
 - **Output:** Taste model tertulis (aturan + angka uji + contoh + larangan) + skor QC per draft.
 - **Skill terkait:** 18,19 rasa; 20 contact sheet; 21 profil gaya; 27 ukur referensi; 33 style guide; 38 audit sumber. Status sumber TC-33/LF-22/DP-56/DP-57 hanya di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md).
@@ -50,7 +50,7 @@ Ambil 5 catatan revisi lama, ubah jadi 5 aturan terukur, uji ke draft berikutnya
 Lulus bila editor/agent baru menghasilkan draft yang dikenali satu dunia tanpa penjelasan lisan; gagal bila taste hanya hidup di kepala satu orang.
 
 ## Sumber dan batas klaim
-TC-33, LF-22, DP-56 (artikel penuh sekunder), dan DP-57 (primer parsial) di registry; tingkat/izin pakai hanya di sana. Arsip bukti DP-56/57: [`arsip-bukti-dp56-dp57.md`](../beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md). Rincian operasional [sintesis/opini editor]; engagement tidak membuktikan sebab-akibat.
+TC-33, LF-22, DP-56 dan DP-57 (tingkat di registry) di registry; tingkat/izin pakai hanya di sana. Arsip bukti DP-56/57: [`arsip-bukti-dp56-dp57.md`](../beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md). Rincian operasional [sintesis/opini editor]; engagement tidak membuktikan sebab-akibat.
 
 ## Pendalaman sumber penuh 2026-12-22
 

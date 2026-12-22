@@ -55,11 +55,11 @@ Root skill direfer: [31](../../skills/31-dialogue-clip-integrity/SKILL.md), [26]
 
 ## Pendalaman sumber penuh 2026-12-22
 
-Sumber dibaca utuh: lives-stream.com [DP-52], digitals.live [DP-53], slimer.live [DP-54], refinery.live [DP-55]. Vendor workflow: angka klip/menit = [usulan uji].
+Sumber dibaca utuh: lives-stream.com [DP-52], digitals.live [DP-53], slimer.live [DP-54], refinery.live [DP-55]. Vendor workflow: prinsip dan angka klip/menit = [hipotesis/usulan uji], bukan aturan.
 
 - **Tiga fase:** sebelum live (brief repurpose, segmentasi berchapter, clean master terpisah, metode marker, overlay crop-safe), saat live (marker berlabel, ulangi konteks keras-keras, biarkan pikiran selesai), sesudah live (clip map → lima gerbang + skor → master bersih → variasi platform → QC mandiri → arsip) [DP-52, DP-55].
 - **Taksonomi output:** archive/highlight/clip/short/tulisan; konteks >1 kalimat naik kelas jadi chapter long-form [DP-53].
-- Lima gerbang kandidat: konteks cepat, payoff delivered, satu ide, aksi terlihat sesudah crop, izin/keamanan [DP-54]. Highlight reel disusun naratif, bukan urutan siaran [DP-54].
+- Lima gerbang kandidat **[hipotesis uji — sumber vendor, tingkat di registry]**: konteks cepat, payoff delivered, satu ide, aksi terlihat sesudah crop, izin/keamanan [DP-54]. Highlight reel disusun naratif, bukan urutan siaran [DP-54].
 - Cek hak musik untuk upload edit terpisah dari izin live, dan info privat layar/chat [DP-52].
 - Rentang klip antar-sumber konflik: aturan anti-padding case 10 menang atas kuota.
 

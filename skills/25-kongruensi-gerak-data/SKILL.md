@@ -11,7 +11,7 @@ description: Gerak grafik harus mengklaim perubahan yang benar-benar ada di data
 - **Use case:** case 05,12,16 di `../../tree-case-model-video/`.
 - **Input:** Dataset + pertanyaan yang dijawab grafik.
 - **Output:** Transisi data yang frame tengahnya tetap grafik valid.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-09, TC-10 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-09, TC-10 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Tanya tiap gerak: perubahan apa yang diklaim? data berubah begitu?
@@ -25,10 +25,10 @@ description: Gerak grafik harus mengklaim perubahan yang benar-benar ada di data
 Skala bersama mungkin? pakai. Harus rescale? pisahkan tahapnya. Struktur bersama ada? morph sah.
 
 ## Contoh
-Terapkan workflow pada satu beat case 16: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 16: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
-Frame tengah dibekukan: terbaca sebagai data benar? [uji].
+Frame tengah dibekukan: terbaca sebagai data benar? [usulan uji].
 
 ## Anti-pattern
 Bar kategori tumbuh menyiratkan pertumbuhan; staging lima tahap menaikkan error; semua beat exciting.

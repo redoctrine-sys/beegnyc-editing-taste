@@ -11,7 +11,7 @@ description: Grammar peta operasional: map list, zoom chain, rute secepat kalima
 - **Use case:** case 05 di `../../tree-case-model-video/`.
 - **Input:** Naskah + base map berlisensi + data bertahun.
 - **Output:** Map list 4 jenis + style guide batas/nama/legenda.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-25, TC-26 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-25, TC-26 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Map list dari naskah: establishing, detail, movement, data; wilayah sama = base+kamera sama tiap kembali.
@@ -25,7 +25,7 @@ description: Grammar peta operasional: map list, zoom chain, rute secepat kalima
 Close-up ke close-up wilayah lain? zoom out dulu. Label tak diucapkan? sembunyikan.
 
 ## Contoh
-Terapkan workflow pada satu beat case 05: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 05: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Satu gerakan kamera per kalimat [prinsip LF-05].

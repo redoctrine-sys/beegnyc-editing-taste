@@ -1,6 +1,6 @@
 ---
 name: beegnyc-editing-taste
-description: Editing taste umum dari sumber terbaca dalam daftar 22 tutorial beegnyc — pacing, flow, transisi, warna, dan sound design untuk video apa pun.
+description: Editing taste umum dari sumber terbaca dalam daftar 22 tutorial beegnyc — pacing, flow, transisi, warna, dan sound design untuk video apa pun; termasuk agentic editing/taste model dan tree case model video.
 ---
 
 # beegnyc Editing Taste
@@ -84,6 +84,8 @@ Urutan baca satu skill: kartu → workflow → QC. Buka bagian lain hanya bila
 keputusanmu mentok di sana.
 
 ## Glosarium tag dan istilah
+
+- **[usulan uji]** — angka/prinsip belum terbukti di video ini; wajib diuji, bukan gerbang.
 
 - **[hati-hati]** prinsip dari sumber lemah. **[usulan uji]** angka/anggaran buatan penulis untuk diuji, bukan dari tutorial. **[contoh buatan]** contoh karangan penulis. **[sintesis/opini editor]** gabungan sumber sekaligus keputusan penulis; perlakukan sebagai [opini editor]. **[opini editor]** keputusan
   penulis skill, bukan isi tutorial. **[sintesis]** gabungan beberapa sumber
@@ -307,16 +309,16 @@ Resep video pendek ber-VO + screen recording + footage manusia **[opini editor, 
 9. SFX seperlunya: click UI, riser menuju proof, **satu impact besar di pendaratan proof** (bukan di payoff) [12, 14]; payoff ditutup ring out/hening, bukan impact kedua.
 10. QC: mute test, audio-only, SFX-only, small-screen; catat keputusan besar di decision log.
 
-Anggaran kata VO **[usulan uji]**: ±±120 kata per 60 detik bicara tenang,
-jadi video 60 detik ≈ ±120 kata sesudah jeda hening/reveal dikurangkan;
-tulis di bawah itu, gambar dan label memikul sisanya. Caption vs label:
+Anggaran kata VO **[usulan uji]**: ±120 kata per 60 detik bicara tenang,
+jadi video 60 detik memuat di bawah 120 kata sesudah jeda hening/reveal dikurangkan;
+hitung dari VO nyata, tulis di bawah itu, gambar dan label memikul sisanya. Caption vs label:
 label pendek adalah pembawa beat untuk penonton bisu; caption penuh hanya
 bila distribusi/aksesibilitas menuntutnya, dan bila keduanya tampil label
 dipindah agar tidak menumpuk caption — jangan tampilkan kalimat yang sama
 dua kali di layar kecil.
 
 Angka uji berikut **[opini editor]**, bukan gerbang dari tutorial: uji
-small-screen pada lebar ±360 px; hold reveal label N kata minimal N/3 detik + 1 detik [opini editor]; impact dihitung, bila terasa di semua momen berarti terlalu
+small-screen pada lebar ±360 px; hold reveal label N kata minimal N/3 detik + 1 detik; impact dihitung, bila terasa di semua momen berarti terlalu
 banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
 
 ## Pengayaan lintas format [sintesis; status di registry LF]

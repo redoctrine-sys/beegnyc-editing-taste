@@ -11,7 +11,7 @@ description: Dua grammar performance: restraint satu ruang vs multicam mengikuti
 - **Use case:** case 09 di `../../tree-case-model-video/`.
 - **Input:** Audio master + semua angle + lisensi.
 - **Output:** Angle grammar per bagian lagu + sinkron terverifikasi awal-tengah-akhir.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-19, TC-20 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-19, TC-20 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Pilih grammar: restraint (ruang tetap, kamera tak bersaing) atau multicam (angle mengikuti struktur lagu).
@@ -25,7 +25,7 @@ description: Dua grammar performance: restraint satu ruang vs multicam mengikuti
 Solo berjalan? tahan solois. Angle tersedia bukan alasan cut. Hapus separuh cut terasa lebih percaya diri? versi awal over-edited.
 
 ## Contoh
-Terapkan workflow pada satu beat case 09: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 09: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Cut memotong frasa: nol tanpa alasan tertulis [usulan uji].

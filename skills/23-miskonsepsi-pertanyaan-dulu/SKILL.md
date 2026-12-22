@@ -11,7 +11,7 @@ description: Membuka explainer dari keyakinan salah penonton, bukan definisi. Ro
 - **Use case:** case 01,03,04,13 di `../../tree-case-model-video/`.
 - **Input:** Keyakinan awal penonton yang bisa diucapkan satu kalimat.
 - **Output:** Beat keyakinan→kontradiksi→pertanyaan→penjelasan + source sheet.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-03, TC-04 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-03, TC-04 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Tulis jawaban salah yang penonton yakini, dalam kata mereka.
@@ -25,7 +25,7 @@ description: Membuka explainer dari keyakinan salah penonton, bukan definisi. Ro
 Penonton sudah tahu topik? ya→mulai dari kasus batas. Tidak→miskonsepsi. Kontradiksi tak bisa divisualkan? ganti pertanyaan, jangan paksa animasi.
 
 ## Contoh
-Terapkan workflow pada satu beat case 03: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 03: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Satu miskonsepsi per chapter; visual berubah ≤1 kata sesudah kata kunci VO [usulan uji].

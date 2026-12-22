@@ -1,5 +1,5 @@
 ---
-name: preview-demonstrasi-praktik-tutorial
+name: 39-preview-demonstrasi-praktik-tutorial
 description: Workflow tutorial software/screen recording — preview terbatas, demonstrasi sinkron, pause refleksi, praktik interleaved, review contoh berbeda, chapter rewatch. Direfer case 08.
 ---
 
@@ -47,4 +47,4 @@ Preview = ringkasan solusi; review = putar ulang rekaman sama; practice diblokir
 Penonton uji menyelesaikan tugas tanpa bertanya di langkah yang sudah didemonstrasikan; gagal di satu langkah = perbaiki batas sub-tugas itu, bukan seluruh video.
 
 ## Sumber dan batas klaim
-DP-24, DP-25 riset pendidikan software (T1 ke tutorial umum); DP-26 dokumentasi resmi platform. Status hanya di registry.
+DP-24, DP-25 riset pendidikan software (tingkat di registry); DP-26 dokumentasi resmi platform. Status hanya di registry.

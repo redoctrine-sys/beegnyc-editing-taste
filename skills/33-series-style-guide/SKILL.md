@@ -11,7 +11,7 @@ description: Style guide seri yang bisa didelegasikan: brief vs guide, pacing te
 - **Use case:** case 09,13 di `../../tree-case-model-video/`.
 - **Input:** 2–3 upload terakhir terukur + referensi.
 - **Output:** Guide berversi + do-not list + change log.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-27, TC-28 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-27, TC-28 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Brief sekali per video; guide sekali per seri; jangan campur.
@@ -25,7 +25,7 @@ description: Style guide seri yang bisa didelegasikan: brief vs guide, pacing te
 Editor baru + guide + satu referensi bisa jalan? tidak→guide belum selesai. Shell dispesifikasikan, subjek terbuka.
 
 ## Contoh
-Terapkan workflow pada satu beat case 13: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 13: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 Ukur 2–3 upload: gambar/menit, median shot, text card, musik di bawah suara [usulan uji].

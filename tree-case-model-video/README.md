@@ -13,7 +13,7 @@ ke jenis video.
 
 ## Batas dan status (baca dulu)
 
-- Status verifikasi 22 sumber hanya ada di
+- Status verifikasi 22 tutorial + LF/TC/DP hanya ada di
   [`status-sumber.md`](../skills/beegnyc-editing-taste/references/status-sumber.md). Halaman ini **tidak menyatakan
   status sendiri**; bila beda, registry menang.
 - Tag **[hati-hati]** di bawah mengikuti tag di routing skill utama:
@@ -94,7 +94,9 @@ Mulai: apa yang video ini LAKUKAN untuk penonton?
     └─ Siaran panjang dipotong jadi klip ................... Case 19 Live stream repurpose
 ```
 
-**Bila dua cabang cocok:** pilih case dengan pembawa informasi utama
+**Cabang G selalu overlay:** pilih case genre dulu, Case 18/19 ditumpuk di atasnya, tidak pernah menggantikan genre.
+
+**Bila dua cabang genre cocok:** pilih case dengan pembawa informasi utama
 (VO > dialog > musik > visual). Case kedua dipakai sebagai "overlay": ambil
 hanya baris *tempo/audio* dan *risiko*-nya. Contoh: peta sejarah ber-VO =
 Case 5 utama + overlay Case 3.

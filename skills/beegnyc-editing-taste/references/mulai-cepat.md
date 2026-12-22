@@ -3,7 +3,7 @@
 Halaman ini untuk agent baru yang harus langsung bekerja. Ini ringkasan
 operasional **[sintesis/opini editor]** dari skill utama; status sumber tetap
 hanya di `status-sumber.md`. Bila halaman ini bertabrakan dengan skill utama
-atau registry status, yang menang adalah skill utama/registry.
+atau registry status, dipakai sebagai anggaran awal [hati-hati]; presedensi registry/skill utama tetap menang bila bentrok adalah skill utama/registry.
 
 ## Urutan baca hemat
 
@@ -120,7 +120,7 @@ Bila brief tidak menyebut, pakai default ini dan catat sebagai asumsi
 | Hasil A/B belum ada | Default menolak teknik sumber lemah; uji hanya mengubah video itu |
 
 Anggaran 60 detik kanonik ada di skill 17 dan Contoh 1 — keduanya sama;
-bila menemukan angka lain di repo, tabel skill 17 yang menang.
+bila menemukan angka lain di repo, tabel skill 17 dipakai sebagai anggaran awal [hati-hati]; presedensi registry/skill utama tetap menang bila bentrok.
 
 ## Intake: fakta produk tidak ditebak, sisanya default
 
@@ -128,7 +128,7 @@ Tujuh pertanyaan intake. Bila tidak dijawab: fakta produk/klien = placeholder
 bertanda, keputusan editing = default tabel di atas. Skor cold-start tidak
 boleh dihukum karena brief kosong, dan agent tidak boleh mengisi fakta.
 
-1. Produk melakukan apa, untuk siapa? 2. Bukti hasil apa yang terbukti?
+1. Subjek/produk/orang ini melakukan apa, dan kenapa penonton peduli, untuk siapa? 2. Bukti hasil apa yang terbukti?
 3. Footage apa yang benar-benar ada? 4. Penonton bisu atau suara?
 5. Platform/durasi? 6. Satu tindakan penonton sesudah menonton?
 7. Klaim apa yang dilarang/berisiko?

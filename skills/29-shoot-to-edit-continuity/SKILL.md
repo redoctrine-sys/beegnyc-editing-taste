@@ -11,7 +11,7 @@ description: Merencanakan kontinuitas gerak/bentuk/warna/bunyi sebelum transisi 
 - **Use case:** case 06,07,17 di `../../tree-case-model-video/`.
 - **Input:** Daftar shot per lokasi atau footage bertanda arah gerak.
 - **Output:** Peta kontinuitas pasangan shot + daftar shot masuk/keluar.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-15, TC-16 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-15, TC-16 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Catat tiap shot: arah gerak, bentuk dominan, warna dominan, bunyi jembatan.
@@ -25,10 +25,10 @@ description: Merencanakan kontinuitas gerak/bentuk/warna/bunyi sebelum transisi 
 Footage sudah ada? tandai arah gerak sebelum timeline. Grammar pindah = keluarga kontinuitas, bukan satu efek diulang.
 
 ## Contoh
-Terapkan workflow pada satu beat case 06: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 06: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
-Uji arah bisu: mata tahu bergerak ke mana sesudah tiap cut [uji].
+Uji arah bisu: mata tahu bergerak ke mana sesudah tiap cut [usulan uji].
 
 ## Anti-pattern
 Drone+fasad tanpa orang; whoosh menggantikan bunyi lokasi; transisi beda tiap perpindahan.

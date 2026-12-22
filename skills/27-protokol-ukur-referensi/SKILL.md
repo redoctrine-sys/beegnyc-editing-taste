@@ -1,6 +1,6 @@
 ---
 name: 27-protokol-ukur-referensi
-description: Mengukur referensi agar dua auditor menghasilkan angka sama. Root skill pengayaan tree case 2026-12-22, direfer case 13,14,15.
+description: Mengukur referensi agar dua auditor menghasilkan angka sama. Root skill pengayaan tree case 2026-12-22, direfer case 13,14,15; direfer case 18.
 ---
 
 # 27 — Protokol Ukur Referensi
@@ -11,7 +11,7 @@ description: Mengukur referensi agar dua auditor menghasilkan angka sama. Root s
 - **Use case:** case 13,14,15 di `../../tree-case-model-video/`.
 - **Input:** 2–3 referensi seformat + 1 format lain.
 - **Output:** Distribusi shot + profil sekuensial + aturan calon teruji diskriminan.
-- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-11, TC-12 (registry) di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
+- **Skill terkait:** lihat urutan inti/pendukung di file case; status sumber TC-11, TC-12 di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — file ini tidak menyatakan status sendiri.
 
 ## Workflow
 1. Tulis aturan hitung sebelum mengukur: apa dihitung shot, title card dihitung?, kecepatan putar.
@@ -25,7 +25,7 @@ description: Mengukur referensi agar dua auditor menghasilkan angka sama. Root s
 Satu referensi saja? label opini. Angka beda antar-auditor? perbaiki aturan hitung dulu.
 
 ## Contoh
-Terapkan workflow pada satu beat case 14: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; contoh angka di bawah [usulan uji], bukan gerbang.
+Terapkan workflow pada satu beat case 14: tulis input, keputusan, dan what-breaks-nya di `../../templates/decision-log.md` sebelum render; checklist dan angka uji di skill ini [usulan uji], bukan gerbang.
 
 ## Angka uji
 ≥2 seformat + 1 pembeda [usulan uji].

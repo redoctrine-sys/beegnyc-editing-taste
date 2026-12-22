@@ -58,7 +58,7 @@ Audit satu video viral: tulis objek, klaim, bukti, dan satu uji transfer; bandin
 Lulus bila pembaca bisa menelusur tiap aturan ke baris registry dan tahu batasnya; gagal bila popularitas menggantikan bukti.
 
 ## Sumber dan batas klaim
-Metode [sintesis/opini editor] dari praktik registry LF/TC repo ini; contoh audit X TC-33. File ini tidak menyatakan status sumber mana pun.
+Metode [sintesis/opini editor] dari praktik registry LF/TC repo ini; contoh audit X TC-33 dan audit tercatat DP-56 di atas. File ini tidak menyatakan status sumber mana pun.
 
 ## Pendalaman sumber penuh 2026-12-22
 

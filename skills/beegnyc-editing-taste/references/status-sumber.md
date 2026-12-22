@@ -1,6 +1,6 @@
 # Status sumber — satu-satunya sumber kebenaran
 
-File ini adalah **satu-satunya tempat status verifikasi 22 sumber tutorial dan sumber pengayaan LF/TC dinyatakan**.
+File ini adalah **satu-satunya tempat status verifikasi 22 sumber tutorial dan sumber pengayaan LF/TC/DP dinyatakan**.
 README, skill utama, dan skill per tutorial tidak menyatakan status sendiri;
 mereka hanya menunjuk ke baris sumbernya di tabel ini. Bila ada perbedaan
 antara file lain dan file ini, file ini yang menang dan file lain yang
@@ -112,7 +112,7 @@ dicek ulang.
 
 ## Tabel status pengayaan tree case TC (2026-12-22)
 
-Riset paralel YouTube/X/artikel untuk tree case 01–19 + root skill 23–38.
+Riset paralel YouTube/X/artikel untuk tree case 01–19 + root skill 23–39.
 X langsung tidak terindeks baik di semua jalur; angka X hanya dari studi/
 mirror/snippet sekunder. Engagement dicatat apa adanya, tidak membuktikan
 sebab-akibat teknik. Kriteria sama LF: isi terbaca sumber bernama =
@@ -158,7 +158,7 @@ tetap diuji.
 
 ## Sumber pengayaan dalam 2026-12-22 (baca penuh, bukan snippet)
 
-Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penuh primer dibaca sekali, E2 sebagian primer, E1 sekunder teridentifikasi, E0 snippet/judul/format/vendor tanpa isi) × **Transfer T** (T0 sama, T1 dekat, T2 jauh) + **Kepentingan I** (I0 independen/peer-reviewed, I1 kreator, I2 platform, I3 vendor/agensi/SEO). Snippet tidak pernah dasar prinsip. Angka platform/vendor tetap [usulan uji] walau E3. Sumber parsial dinyatakan parsial (DP-10; memo MrBeast dan Postmortem EFAP parsial tidak diberi kode DP dan tidak menopang aturan). Dicek 2026-12-22 oleh riset cluster A-D; locator klaim ada di sitasi DP per prinsip di case/skill. URL persis:
+Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penuh primer dibaca sekali, E2 sebagian primer, E1 sekunder teridentifikasi, E0 snippet/judul/format/vendor tanpa isi) × **Transfer T** (T0 sama, T1 dekat, T2 jauh) + **Kepentingan I** (I0 independen/peer-reviewed, I1 kreator, I2 platform, I3 vendor/agensi/SEO). Snippet tidak pernah dasar prinsip. Angka platform/vendor tetap [usulan uji] walau E3. Sumber parsial dinyatakan parsial (DP-10 dan DP-57; memo MrBeast dan Postmortem EFAP parsial tidak diberi kode DP dan tidak menopang aturan). Dicek 2026-12-22 oleh riset cluster A-D; locator klaim ada di sitasi DP per prinsip di case/skill. URL persis:
 
 - DP-01: https://flowli.studio/guides/yc-launch-video
 - DP-02: https://opivv.com/blog/record-a-product-demo-that-converts
@@ -218,64 +218,66 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 - DP-56: https://x.com/startupideaspod/status/2129985935358279849
 - DP-57: https://www.youtube.com/watch?v=i0cssE-j33c
 
-| Kode | Sumber | Cakupan baca | E/T/I |
-|---|---|---|---|
-| DP-01 | Flowli YC launch guide | artikel penuh | E1/T1/I3 |
-| DP-02 | Opivv product demo | artikel penuh | E1/T1/I3 |
-| DP-03 | Linear changelog teardown | artikel penuh | E1/T1/I1 |
-| DP-04 | Google Ads Help ABCD | dokumen resmi penuh | E3/T0/I2 |
-| DP-05 | Distinctive Brand Assets/Romaniuk | artikel penuh sekunder | E1/T1/I1 |
-| DP-06 | TikTok best practices via Terrads | artikel penuh sekunder | E1/T1/I3 |
-| DP-07 | Meta checklist via Getprofa | artikel penuh sekunder | E1/T1/I3 |
-| DP-08 | Mayer 2010 Medical Education | PDF primer penuh | E3/T2/I0 |
-| DP-09 | Guo Kim Rubin 2014 MOOC | PDF primer penuh | E3/T2/I0 |
-| DP-10 | Veritasium Khan Academy transcript | transkrip parsial 0:00-6:53 | E2/T1/I1 |
-| DP-11 | Mellish Ken Burns ProVideo Coalition | artikel penuh | E3/T1/I1 |
-| DP-12 | Audette FRONTLINE ProVideo Coalition | artikel penuh | E3/T1/I1 |
-| DP-13 | Murch Rule of Six bab | teks bab penuh | E3/T1/I1 |
-| DP-14 | EFAP Editor Think Feel | transkrip penuh | E3/T1/I1 |
-| DP-15 | Nieman Lab Vox Borders | artikel penuh | E3/T1/I1 |
-| DP-16 | Storybench Sam Ellis Atlas | wawancara penuh | E3/T1/I1 |
-| DP-17 | Storybench Belt and Road | wawancara penuh | E3/T1/I1 |
-| DP-18 | Max Joseph Digital Spaghetti | transkrip penuh | E3/T1/I1 |
-| DP-19 | StudioBinder Soviet Montage | artikel penuh | E1/T1/I1 |
-| DP-20 | Brandon Li MirrorLessons | wawancara penuh | E3/T1/I1 |
-| DP-21 | Brandon Li Henry's/Sony | artikel penuh | E1/T1/I3 |
-| DP-22 | ScriptCut vlog workflow | artikel penuh vendor | E1/T1/I3 |
-| DP-23 | First WOD Casey method | dokumen penuh sintesis | E1/T1/I1 |
-| DP-24 | van der Meij 2013 guidelines | PDF primer penuh | E3/T1/I0 |
-| DP-25 | van der Meij dkk 2017 | PDF primer penuh | E3/T1/I0 |
-| DP-26 | YouTube Help Video Chapters | dokumen resmi penuh | E3/T0/I2 |
-| DP-27 | Shane Stanley live bands | artikel penuh | E1/T1/I1 |
-| DP-28 | No Film School Tim Runia | artikel penuh | E1/T1/I1 |
-| DP-29 | LiveShots methods | halaman metode penuh vendor | E1/T1/I3 |
-| DP-30 | Media Strategy Lab podcast shorts | playbook penuh vendor | E1/T1/I3 |
-| DP-31 | NexusCut podcast shorts | artikel penuh vendor | E1/T1/I3 |
-| DP-32 | Smooth Clip workflow | artikel penuh vendor | E1/T1/I3 |
-| DP-33 | YouTube Help key moments | dokumen resmi penuh | E3/T0/I2 |
-| DP-34 | Format Finder viewed vs swiped | artikel penuh sekunder | E1/T1/I1 |
-| DP-35 | Goal-Gradient review | artikel penuh sekunder | E1/T2/I1 |
-| DP-36 | Peak-End Rule Simply Psychology | artikel penuh sekunder | E1/T2/I1 |
-| DP-37 | Spotify Wrapped case study | artikel penuh | E1/T1/I1 |
-| DP-38 | Umbrella series style guide | artikel penuh vendor | E1/T1/I3 |
-| DP-39 | Editing Machine Brand Bible | artikel penuh vendor | E1/T1/I3 |
-| DP-40 | Salt Statistical Film Analysis | artikel penuh | E3/T1/I0 |
-| DP-41 | Salt Metrics Cinemetrics | artikel penuh | E3/T1/I0 |
-| DP-42 | Cutting dkk 2010 | PDF primer penuh | E3/T2/I0 |
-| DP-43 | YouTube Help Content tab | dokumen resmi penuh | E3/T0/I2 |
-| DP-44 | YouTube Help performance | dokumen resmi penuh | E3/T0/I2 |
-| DP-45 | Heer Robertson 2007 | PDF primer penuh | E3/T1/I0 |
-| DP-46 | Segel Heer 2010 | PDF primer penuh | E3/T1/I0 |
-| DP-47 | Tversky dkk 2002 | PDF primer penuh | E3/T1/I0 |
-| DP-48 | Amini dkk CHI 2015 | PDF primer penuh | E3/T1/I0 |
-| DP-49 | Rosling Joy of Stats BBC | transkrip penuh | E3/T1/I1 |
-| DP-50 | EFAP Scorsese Silence | SRT penuh | E3/T1/I1 |
-| DP-51 | EFAP Kurosawa Movement | captions penuh | E3/T1/I1 |
-| DP-52 | lives-stream repurpose | artikel penuh vendor | E1/T1/I3 |
-| DP-53 | digitals.live repurpose | artikel penuh vendor | E1/T1/I3 |
-| DP-54 | slimer.live workflow | artikel penuh vendor | E1/T1/I3 |
-| DP-55 | refinery.live repurpose | artikel penuh vendor | E1/T1/I3 |
-| DP-56 | X @startupideaspod How to Go Viral (ringkasan metode tamu Victor Guo; 8 Des 2026; 44.618 views/396 likes/818 bookmarks) | artikel penuh, dicek 2026-12-22 via Chrome PC Skipper; locator Create=taste→skill+video referensi, Measure=satu variabel/iterasi; arsip arsip-bukti-dp56-dp57.md | E1/T1/I1 |
-| DP-57 | YouTube Abdullah How to Develop Better Editing Taste (0:56, 1.242 views, 19 Des 2026) | deskripsi penuh + transkrip 0:00–0:51 (0:51–0:56 tidak diklaim), dicek 2026-12-22 via browser; locator lapisan musik/SFX/hening/transisi; arsip arsip-bukti-dp56-dp57.md | E2/T2/I1 |
+**Pemetaan E/T/I → Tingkat izin pakai (mengikat):** E0 atau I3 (vendor/agensi/SEO) = **Bukan dasar aturan** (hipotesis uji, prinsipnya pun bukan aturan); E1/I1 atau E2/T2 atau E3/T2 = **Hati-hati**; E3/I1/T1 atau E2/I1/T1 = **Pendukung**; E3/T0 (dokumen resmi konteks sama) atau E3/I0/T1 (primer independen, transfer dekat) = **Kuat untuk prinsip/metode**, angka tetap [usulan uji] kecuali definisi/syarat resmi platform. Tingkat tiap DP ada di kolom Tingkat tabel di bawah; decision log menyalin tingkat itu (mis. `DP-45 · Kuat`, `DP-54 · Bukan dasar aturan`).
+
+| Kode | Sumber | Cakupan baca | E/T/I | Tingkat |
+|---|---|---|---|---|
+| DP-01 | Flowli YC launch guide | artikel penuh | E1/T1/I3 | Bukan dasar aturan |
+| DP-02 | Opivv product demo | artikel penuh | E1/T1/I3 | Bukan dasar aturan |
+| DP-03 | Linear changelog teardown | artikel penuh | E1/T1/I1 | Hati-hati |
+| DP-04 | Google Ads Help ABCD | dokumen resmi penuh | E3/T0/I2 | Kuat |
+| DP-05 | Distinctive Brand Assets/Romaniuk | artikel penuh sekunder | E1/T1/I1 | Hati-hati |
+| DP-06 | TikTok best practices via Terrads | artikel penuh sekunder | E1/T1/I3 | Bukan dasar aturan |
+| DP-07 | Meta checklist via Getprofa | artikel penuh sekunder | E1/T1/I3 | Bukan dasar aturan |
+| DP-08 | Mayer 2010 Medical Education | PDF primer penuh | E3/T2/I0 | Kuat |
+| DP-09 | Guo Kim Rubin 2014 MOOC | PDF primer penuh | E3/T2/I0 | Kuat |
+| DP-10 | Veritasium Khan Academy transcript | transkrip parsial 0:00-6:53 | E2/T1/I1 | Pendukung |
+| DP-11 | Mellish Ken Burns ProVideo Coalition | artikel penuh | E3/T1/I1 | Pendukung |
+| DP-12 | Audette FRONTLINE ProVideo Coalition | artikel penuh | E3/T1/I1 | Pendukung |
+| DP-13 | Murch Rule of Six bab | teks bab penuh | E3/T1/I1 | Pendukung |
+| DP-14 | EFAP Editor Think Feel | transkrip penuh | E3/T1/I1 | Pendukung |
+| DP-15 | Nieman Lab Vox Borders | artikel penuh | E3/T1/I1 | Pendukung |
+| DP-16 | Storybench Sam Ellis Atlas | wawancara penuh | E3/T1/I1 | Pendukung |
+| DP-17 | Storybench Belt and Road | wawancara penuh | E3/T1/I1 | Pendukung |
+| DP-18 | Max Joseph Digital Spaghetti | transkrip penuh | E3/T1/I1 | Pendukung |
+| DP-19 | StudioBinder Soviet Montage | artikel penuh | E1/T1/I1 | Hati-hati |
+| DP-20 | Brandon Li MirrorLessons | wawancara penuh | E3/T1/I1 | Pendukung |
+| DP-21 | Brandon Li Henry's/Sony | artikel penuh | E1/T1/I3 | Bukan dasar aturan |
+| DP-22 | ScriptCut vlog workflow | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-23 | First WOD Casey method | dokumen penuh sintesis | E1/T1/I1 | Hati-hati |
+| DP-24 | van der Meij 2013 guidelines | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-25 | van der Meij dkk 2017 | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-26 | YouTube Help Video Chapters | dokumen resmi penuh | E3/T0/I2 | Kuat |
+| DP-27 | Shane Stanley live bands | artikel penuh | E1/T1/I1 | Hati-hati |
+| DP-28 | No Film School Tim Runia | artikel penuh | E1/T1/I1 | Hati-hati |
+| DP-29 | LiveShots methods | halaman metode penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-30 | Media Strategy Lab podcast shorts | playbook penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-31 | NexusCut podcast shorts | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-32 | Smooth Clip workflow | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-33 | YouTube Help key moments | dokumen resmi penuh | E3/T0/I2 | Kuat |
+| DP-34 | Format Finder viewed vs swiped | artikel penuh sekunder | E1/T1/I1 | Hati-hati |
+| DP-35 | Goal-Gradient review | artikel penuh sekunder | E1/T2/I1 | Hati-hati |
+| DP-36 | Peak-End Rule Simply Psychology | artikel penuh sekunder | E1/T2/I1 | Hati-hati |
+| DP-37 | Spotify Wrapped case study | artikel penuh | E1/T1/I1 | Hati-hati |
+| DP-38 | Umbrella series style guide | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-39 | Editing Machine Brand Bible | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-40 | Salt Statistical Film Analysis | artikel penuh | E3/T1/I0 | Kuat |
+| DP-41 | Salt Metrics Cinemetrics | artikel penuh | E3/T1/I0 | Kuat |
+| DP-42 | Cutting dkk 2010 | PDF primer penuh | E3/T2/I0 | Kuat |
+| DP-43 | YouTube Help Content tab | dokumen resmi penuh | E3/T0/I2 | Kuat |
+| DP-44 | YouTube Help performance | dokumen resmi penuh | E3/T0/I2 | Kuat |
+| DP-45 | Heer Robertson 2007 | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-46 | Segel Heer 2010 | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-47 | Tversky dkk 2002 | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-48 | Amini dkk CHI 2015 | PDF primer penuh | E3/T1/I0 | Kuat |
+| DP-49 | Rosling Joy of Stats BBC | transkrip penuh | E3/T1/I1 | Pendukung |
+| DP-50 | EFAP Scorsese Silence | SRT penuh | E3/T1/I1 | Pendukung |
+| DP-51 | EFAP Kurosawa Movement | captions penuh | E3/T1/I1 | Pendukung |
+| DP-52 | lives-stream repurpose | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-53 | digitals.live repurpose | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-54 | slimer.live workflow | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-55 | refinery.live repurpose | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
+| DP-56 | X @startupideaspod How to Go Viral (ringkasan metode tamu Victor Guo; 8 Des 2026; 44.618 views/396 likes/818 bookmarks) | artikel penuh, dicek 2026-12-22 dicek pemilik repo via Chrome PC; locator Create=taste→skill+video referensi, Measure=satu variabel/iterasi; arsip arsip-bukti-dp56-dp57.md | E1/T1/I1 | Hati-hati |
+| DP-57 | YouTube Abdullah How to Develop Better Editing Taste (0:56, 1.242 views, 19 Des 2026) | deskripsi penuh + transkrip 0:00–0:51 (0:51–0:56 tidak diklaim), dicek 2026-12-22 oleh pemilik repo via browser; locator lapisan musik/SFX/hening/transisi; arsip arsip-bukti-dp56-dp57.md | E2/T2/I1 | Hati-hati |
 
 Syarat naik tingkat: URL/ID persis, tanggal cek + pembaca, cakupan baca, locator klaim, engagement apa adanya bila disebut, arsip bukti, pisah observasi/inferensi; angka platform ditinjau ulang ≤90 hari. Satu sumber satu baris; bundel LF/TC lama wajib dipecah pada audit berikutnya.
