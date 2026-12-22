@@ -105,3 +105,15 @@ Jawab hanya dari isi halaman; bila halaman tidak menjawab, tulis
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Cek live 2026-12-22
+
+Halaman Notion terbaca: judul "GTE video breakdown", catatan kontak
+Telegram untuk relaunch AI video labs, dan satu file tertanam
+"Breaking Down the GTE Polymarket Video Production Process.mp4".
+Isi MP4 tidak diputar/diunduh di jalur subagent. Status: `halaman_terbaca,
+video_belum_ditonton`. Belum boleh jadi aturan.
+
+Nama file menyebut bedah proses produksi GTE Polymarket; isi tidak diketahui.
+Cek live parent di Chrome PC: putar MP4 tanpa download, catat per menit
+keputusan script/visual/audio, pisahkan klaim pembuat vs observasi.

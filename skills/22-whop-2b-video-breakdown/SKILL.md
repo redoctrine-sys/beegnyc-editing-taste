@@ -107,3 +107,15 @@ Jawab hanya dari isi halaman; bila halaman tidak menjawab, tulis
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Cek live 2026-12-22
+
+Halaman Notion terbaca: judul "Whop 2b video breakdown" dan file
+tertanam "Behind the Scenes of the Warp Ad Project.mp4".
+Catatan: nama file menyebut Warp, judul halaman Whop $2B; jangan
+samakan keduanya tanpa menonton. Isi MP4 tidak diputar/diunduh.
+Status: `halaman_terbaca, video_belum_ditonton`. Belum boleh jadi aturan.
+
+Cek live parent di Chrome PC: putar MP4 tanpa download, verifikasi
+apakah isinya milestone $2B, proses iklan Warp, atau keduanya;
+catat counter/milestone dan hold angka akhir bila benar ditunjukkan.

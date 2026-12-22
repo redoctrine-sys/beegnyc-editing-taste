@@ -96,3 +96,16 @@ Jawab hanya dari isi post; bila post tidak menjawab, tulis "tidak disebut".
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Cek live 2026-12-22
+
+Artikel X 18 belum terbaca langsung. Yang terverifikasi dari situs resmi
+Fixe https://fixe.studio/ diakses 2026-12-22: duo editing untuk brand/creator/artist; layanan
+visual direction, brand identity, full-service editing, creative
+partnership; prinsip "feeling first" dan membangun dunia visual yang
+khas, bukan sekadar memotong klip. Ini konteks studio, BUKAN isi artikel
+VETTED 18. Status tetap `belum_terverifikasi_isi_artikel`.
+
+Jangan atribusikan prinsip situs ke artikel. Cek live parent di Chrome
+PC: buka status X 18, catat apakah bentuknya artikel/wawancara/video,
+lalu isi aturan hanya dari isi itu.

@@ -6,7 +6,7 @@ Status verifikasi dicatat jujur. `transkrip_penuh` (01, 02, 05, 12, 14) boleh
 menjadi aturan. `transkrip_penuh_QA` (03) dan `transkrip_breakdown_probable`
 (11) hanya pendukung. Status deskripsi/chapter/judul/ringkasan hanya prinsip
 hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
-(09), `pendekatan_kreator_bukan_video` (16), `terblokir_X` (17–19), dan
+(09), `pendekatan_kreator_bukan_video` (16), `terblokir_X` (17,18), `artikel_terbaca_penuh` (19), dan
 `judul_file_saja` (20–22) tidak boleh menjadi dasar aturan.
 
 ## Pacing
@@ -106,7 +106,7 @@ hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
 - https://x.com/actuallyvetted/status/2068044580822368455 · `terblokir_X`
 
 ### 19. VETTED Red5 — actuallyvetted
-- https://x.com/actuallyvetted/status/2052724566179610766 · `terblokir_X`
+- https://x.com/actuallyvetted/status/2052724566179610766 · `artikel_terbaca_penuh` 2026-12-22 via cermin publik artikel ber-ID sama
 
 ### 20. GTE video breakdown — Notion
 - https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379 · `judul_file_saja`
@@ -117,5 +117,5 @@ hati-hati. `tidak_terverifikasi_genre_channel` (08), `kandidat_judul_saja`
 ### 22. Whop 2b video breakdown — Notion
 - https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6 · `judul_file_saja`
 
-Sumber 17–22 dicatat sebagai daftar, bukan isi. Jangan turunkan aturan dari
+Sumber 17,18,20–22 dicatat sebagai daftar, bukan isi; 19 artikel wawancara terbaca. Jangan turunkan aturan dari
 judul, nama, atau konteks kelompoknya sebelum dibaca/ditonton langsung.

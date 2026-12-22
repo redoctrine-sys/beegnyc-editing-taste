@@ -69,3 +69,10 @@ Skill ini selesai tugasnya bila salah satu terjadi: (a) cek live dilakukan
 dan skill ditulis ulang dari isi nyata dengan status baru, atau (b) video
 terbukti tidak bisa diakses dan entri ini dinyatakan permanen sebagai
 daftar tanpa isi. Selama belum keduanya, karantina berlaku penuh.
+
+## Cek live 2026-12-22
+
+Fetch https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s kena 429 pada 2026-12-22 dan pencarian ID tidak mengindeks video
+ini. Judul/channel/durasi/momen 2:52 tetap belum terverifikasi.
+Status karantina tidak berubah. Cek live parent di Chrome PC: buka URL
+persis, catat judul/channel/durasi dan isi 2:52 ±30 detik tanpa download.

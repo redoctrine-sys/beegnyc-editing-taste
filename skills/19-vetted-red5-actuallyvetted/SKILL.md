@@ -1,23 +1,24 @@
 ---
 name: 19-vetted-red5-actuallyvetted
-description: Kerangka verifikasi tutorial 19 "VETTED Red5" dari actuallyvetted yang isinya BELUM terverifikasi (terblokir X). Pakai hanya untuk mengecek sumber ini secara live dan, sesudah benar-benar ditonton/dibaca, mengubahnya menjadi aturan. Bukan sumber aturan editing sebelum verifikasi selesai.
+description: Wawancara Red5 di artikel VETTED actuallyvetted, terbaca penuh 2026-12-22 lewat cermin publik artikel yang sama. Prinsip rasa motion/simbolisme; bukan tutorial teknis.
 ---
 
-# 19. VETTED Red5 — actuallyvetted [BELUM TERVERIFIKASI ISI]
+# 19. VETTED Red5 — actuallyvetted [ARTIKEL TERBACA PENUH]
 
 ## Status sumber
 
 - Sumber: https://x.com/actuallyvetted/status/2052724566179610766
 - Label dalam daftar: `VETTED Red5 — actuallyvetted`
-- Status per `references/22-tutorial.md` pada skill utama: `terblokir_X`
-- Isi post, media, dan konteksnya **belum terbaca**. Skill ini tidak tahu
-  teknik, struktur, contoh, atau kesimpulan apa pun dari sumber ini.
+- Status: `artikel_terbaca_penuh` sejak 2026-12-22 (sebelumnya `terblokir_X`).
+- Bukti: https://www.nitter.gq/actuallyvetted/article/2052724566179610766
+  diakses 2026-12-22 09:47 WIB; ID artikel sama dengan ID status X sumber.
+  Kesamaan isi dengan X asli belum dicek di Chrome PC.
 
 Label "VETTED Red5" dan nama akun hanya penunjuk dalam daftar. Keduanya bukan
 bukti isi, dan kemiripan label dengan sumber 18 bukan bukti bahwa isi kedua
 post sama atau saling melengkapi.
 
-## Larangan sebelum verifikasi
+## Larangan lama (riwayat, sudah tidak berlaku untuk artikel)
 
 - Dilarang menurunkan aturan editing, struktur script, hook, urutan scene,
   pacing, VO, CTA, durasi, atau klaim hasil dari kata "VETTED" atau "Red5".
@@ -98,3 +99,61 @@ Jawab hanya dari isi post; bila post tidak menjawab, tulis "tidak disebut".
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Isi terverifikasi live 2026-12-22
+
+Artikel X @actuallyvetted dibaca penuh lewat cermin publik di atas;
+"how to stand out as a video editor in 2026", wawancara Red5 (@Red5djedi).
+Status naik: `artikel_terbaca_penuh`. Aturan di bawah hanya dari artikel itu,
+bukan dari video Red5 yang tidak ditonton di cek ini.
+
+### Dua kekuatan: motion dan symbolism
+
+1. **Motion di dalam frame mengantar emosi.** Red5: motion dan emotion
+   berhubungan; ia selalu mencari gerakan yang menarik rasa yang tepat dari
+   penonton. [sintesis] Operasional: sebelum menambah efek, tulis rasa target satu kata
+   (tegang, kagum, geli, lega), lalu pilih arah/kecepatan gerakan yang
+   mengantar rasa itu. Gerakan tanpa rasa target = dekorasi, potong.
+2. **Simbolisme longgar bekerja bawah sadar.** Ia memakai simbol Jung/Plato
+   yang berdampak walau penonton tidak sadar penuh. [sintesis] Operasional: satu motif
+   visual berulang (bentuk, warna, objek) boleh membawa tema tanpa dijelaskan
+   VO; motif harus konsisten dan tidak berebut dengan informasi utama.
+   [hati-hati] Ini gaya personal Red5, bukan hukum umum; jangan paksa simbol
+   ke video instruksional yang butuh kejelasan harfiah.
+3. **Sedikit inspirasi besar, dipakai berulang dengan mata segar.** Contohnya
+   Ye merujuk Akira lintas dekade; inspirasi Red5: Ghost in the Shell dan
+   Donnie Darko. [sintesis] Operasional: tetapkan 2-3 referensi rasa tetap per seri,
+   bukan ganti referensi tiap video; yang berubah adalah penerapan, bukan
+   fondasi rasa.
+4. **Buat yang kamu cintai bisa mengalahkan formula.** Music of the Spheres
+   dibuat karena minat pribadi, jadi video Instagram keduanya terbaik
+   (1,5 jt views, akun kecil, posting 1-2x/bulan). [opini editor] Angka itu
+   klaim artikel, bukan data terverifikasi independen; pelajarannya soal
+   ketulusan subjek, bukan janji views.
+5. **Garis keras taste vs revisi yang subur.** Klien yang datang untuk
+   launch/brand video boleh dilawan bila salah rasa ("Michelin-star chef"),
+   tapi revisi tak terhindarkan dan sering memancing kemampuan. [sintesis] Operasional:
+   bedakan revisi rasa inti (tolak dengan alasan) vs revisi pelaksanaan
+   (terima dan uji); jangan korbankan taste, jangan anti-revisi.
+6. **Jangan tiru video launch orang lain untuk perusahaanmu.** Penonton
+   muak iklan; tantangannya membuat yang baru dan terasa. [sintesis] Operasional:
+   referensi dipakai untuk prinsip, bukan menyalin struktur+visual persis.
+7. **Kesederhanaan bisa menaikkan bar.** Contoh Made to Scroll untuk
+   Lovable: tanpa VO, jazz di bawah, teks+gambar, pacing dan tipografi
+   membuat Red5 membaca tiap kata. [sintesis] Operasional: uji versi tanpa VO bila
+   teks layar sanggup membawa urutan; pacing baca dan tipografi jadi
+   penentu, bukan efek.
+
+### Checklist pakai
+
+- [ ] Rasa target per beat tertulis; gerakan mengantar rasa itu.
+- [ ] Motif simbolik (bila dipakai) konsisten, tidak menutup informasi.
+- [ ] Referensi rasa seri tetap 2-3, penerapan segar.
+- [ ] Revisi dipilah: rasa inti vs pelaksanaan.
+- [ ] Tidak menyalin launch video referensi secara harfiah.
+- [ ] Uji bisu: teks+pacing terbaca tanpa VO bila format memungkinkan.
+
+### Batas
+
+Artikel wawancara, bukan tutorial langkah. Tidak ada timestamp teknik,
+tidak ada setting. Jangan kutip sebagai metode teknis Red5.

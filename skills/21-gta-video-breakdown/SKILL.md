@@ -106,3 +106,15 @@ Jawab hanya dari isi halaman; bila halaman tidak menjawab, tulis
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Cek live 2026-12-22
+
+Halaman Notion terbaca: judul "GTA video breakdown", file tertanam
+"Creating engaging GTA cuts (1).mp4", dan heading
+"Style replicating context profile". Isi MP4 dan isi profil konteks
+tidak terbaca di jalur subagent. Status: `halaman_terbaca,
+video_belum_ditonton`. Belum boleh jadi aturan.
+
+Heading menyebut profil konteks replikasi gaya; isinya tidak diketahui.
+Cek live parent di Chrome PC: buka heading/profilnya, putar MP4 tanpa
+download, catat aturan cut yang benar-benar ditunjukkan.

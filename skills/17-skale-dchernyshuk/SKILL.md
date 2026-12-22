@@ -91,3 +91,14 @@ Jawab hanya dari isi post; bila post tidak menjawab, tulis "tidak disebut".
    hanya untuk bagian yang sudah benar-benar terverifikasi.
 6. **Laporkan perubahan status** beserta bukti ceknya sebelum aturan dari
    sumber ini dipakai dalam pekerjaan lain.
+
+## Cek live 2026-12-22
+
+Status X 17 belum terbaca langsung. Konteks terverifikasi: @dchernyshuk
+terkait Skale (launch video agency), bukan SKALE blockchain. Pencarian
+publik tidak mengindeks isi status ini. Status tetap
+`belum_terverifikasi_isi`.
+
+Jangan isi aturan launch script dari konteks agency. Cek live parent di
+Chrome PC: buka status X 17, catat teks/thread/video persis, baru turunkan
+aturan script sebatas yang tertulis/terdengar.
