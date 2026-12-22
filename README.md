@@ -15,6 +15,11 @@ apakah sebuah cut benar-benar bekerja.
 0b. Bila belum yakin jenis videonya, jalankan decision tree di add-on
    `tree-case-model-video/README.md`
    untuk memilih case dan urutan skill; status sumber tetap di registry.
+   Tiap case dan tiap skill 01–22 punya bagian pengayaan lintas-format
+   (sumber LF, workflow, angka uji, anti-pattern, contoh).
+0c. Video dokumenter/map >10 menit: lanjut ke add-on root
+   `long-form-documentary/README.md` (radio cut → beat map → kurva pace
+   → sound spotting → QC) + `long-form-documentary/worksheet.md`.
 1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — urutan baca,
    routing tugas, glosarium, workflow, dan QC ada di sana.
 2. Cek status sumber di
@@ -28,6 +33,13 @@ apakah sebuah cut benar-benar bekerja.
 
 ## Isi
 
+- `long-form-documentary/` — **folder add-on di root**: pengayaan
+  long-form (dokumenter/explainer panjang, termasuk peta) dari riset
+  YouTube/artikel/X — fungsi/use case, tabel sumber berkode LF, workflow
+  radio cut → beat map → kurva pace → sound spotting → QC, decision
+  tree, angka uji [usulan], anti-pattern transfer launch, contoh
+  timeline, checklist, latihan ukur referensi, dan `worksheet.md`.
+  Status sumber LF hanya di registry.
 - `tree-case-model-video/` — **folder add-on di root**: `README.md` berisi
   intake + decision tree, dan `cases/01-…` sampai `cases/17-…` berisi
   pendalaman tiap case model video (varian, beat map, decision tree mini,
@@ -66,6 +78,23 @@ Folder [`tree-case-model-video/`](tree-case-model-video/README.md) di root, seja
 | [16 — Motion graphics/data](tree-case-model-video/cases/16-motion-graphics-data.md) | Grafik/angka digerakkan kode/AI | Lihat varian, beat map, dan checklist di file case |
 | [17 — Sinematik mood](tree-case-model-video/cases/17-sinematik-mood.md) | Rasa kagum tanpa VO | Lihat varian, beat map, dan checklist di file case |
 
+## Pengayaan long-form dan lintas-format
+
+Add-on [`long-form-documentary/`](long-form-documentary/README.md) di root
+(sejajar README, `skills/`, `tree-case-model-video/`, `templates/`)
+mensintesis riset long-form untuk case 04/05 dan prinsip yang berlaku
+lintas-format. Pengayaan yang sama diterapkan per file: **tiap skill
+01–22** punya bagian "Pengayaan lintas use case" dan **tiap case 01–17**
+punya bagian "Pengayaan case" — sumber LF relevan, workflow tambahan,
+angka uji [usulan], anti-pattern, contoh, dan kaitan case/skill. Skill
+utama memuat peta prinsip bersamanya. Status tiap sumber LF (LF-01…LF-24)
+hanya ada di registry; README ini tidak menyatakan tingkat sumber.
+
+| Add-on | Fungsi | Use case |
+|---|---|---|
+| [Long-form documentary](long-form-documentary/README.md) | Workflow >10 mnt multi-bab: radio cut, beat map, kurva pace, spotting, QC | Dokumenter, explainer panjang, video peta/kronologi |
+| [Worksheet long-form](long-form-documentary/worksheet.md) | Template beat map, kurva pace, spotting sheet, ukur referensi | Diisi per video long-form |
+
 ## Peta 22 skill per tutorial (01–22)
 
 Tiap tutorial punya skill sendiri dengan kerangka yang sama: kartu skill
@@ -102,7 +131,7 @@ tabel ini sengaja tidak mengulanginya agar tidak ada dua versi status.
 
 ## Kejujuran sumber
 
-Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber hanya
+Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24) hanya
 dinyatakan di
 [`skills/beegnyc-editing-taste/references/status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md).
 Bila file lain berbeda dari file itu, file itu yang menang. Kedalaman skill

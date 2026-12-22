@@ -17,6 +17,20 @@ description: Pendekatan sound Elliott Sauvage dari materi publik kreatornya — 
 | Skill terkait | 14/12 aturan kuat pembanding uji |
 | Status sumber | Baris 16 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-04 urutan lapisan; LF-15 ambience kontinu + silence; LF-16 riset bunyi.
+- **Workflow tambahan:** Stack hipotesis ini diuji berurutan lapisan: ambience kontinu dulu, lalu whoosh/click, build/crash/swell terakhir. Uji A/B per lapisan tetap wajib karena statusnya bukan dasar aturan.
+- **Angka uji [usulan uji]:** A/B satu lapisan berubah per versi; ambience tidak putus di bawah lapisan lain kecuali hening dirancang.
+- **Anti-pattern tambahan:** Menumpuk semua lapisan sekaligus lalu mengklaim stack-nya yang bekerja; impact ganda di tiap beat.
+- **Contoh [ilustratif]:** Montage travel: versi ambience kontinu vs putus-putus diuji ke penonton; lapisan lain menyusul satu-satu.
+- **Kaitan use case:** Case 06 montage, 02 iklan, 11 short, 17 mood.
+
 ## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=1SzotB2c7m8&t=646s

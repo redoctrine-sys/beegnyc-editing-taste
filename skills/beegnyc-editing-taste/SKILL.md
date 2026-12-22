@@ -43,7 +43,9 @@ montage, vlog, tutorial, musik, wawancara, short vertical, milestone,
 style replication, audit). Ia memetakan skill 01–22 menjadi
 inti/pendukung/hindari per case **[opini editor]**, tidak menggantikan
 routing di bawah, dan tidak menyatakan status sumber (itu tetap di
-`references/status-sumber.md`).
+`references/status-sumber.md`). Tiap case punya bagian pengayaan
+lintas-format; case 04/05 (dokumenter/map long-form) lanjut ke add-on
+`../../long-form-documentary/README.md` + worksheet-nya.
 
 Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 
@@ -315,6 +317,58 @@ Angka uji berikut **[opini editor]**, bukan gerbang dari tutorial: uji
 small-screen pada lebar ±360 px; hold reveal label N kata minimal N/3 detik + 1 detik [opini editor]; impact dihitung, bila terasa di semua momen berarti terlalu
 banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
 
+## Pengayaan lintas format [sintesis; status di registry LF]
+
+Sumber pengayaan (YouTube/artikel/X) hanya dirujuk kodenya LF-01…LF-24;
+tingkat dan izin pakainya hanya di `references/status-sumber.md` —
+bagian ini tidak menyatakan tingkat sumber apa pun. Tiap skill 01–22
+dan tiap case 01–17 punya
+bagian pengayaan sendiri; bagian ini hanya peta prinsip bersama.
+
+Prinsip bersama [sintesis]:
+
+- **Pacing = laju informasi baru, bukan laju cut** [LF-08 hipotesis].
+  Rentang cepat tanpa info baru tetap bocor; hold dengan frame berubah
+  bisa terasa cepat [LF-02].
+- **Baseline lalu deviasi sengaja**: ukur ASL baseline format/referensi
+  sendiri, deviasi harus beralasan [LF-02, LF-13]. Cut dikelompokkan
+  sebagai phrasing, bukan metronom [LF-03].
+- **Emosi butuh hold** sesudah beat besar sebelum info berikutnya
+  [LF-01]; titik cut ragu ditimbang emosi > cerita > ritme >
+  eye-trace > kontinuitas [LF-14, urutan saja, bobot retoris].
+- **Radio cut memimpin** di format ber-VO/wawancara: cerita terdengar
+  utuh tanpa gambar, musik sebagai variasi tema sejak awal, narasi
+  haiku, gambar per baris VO [LF-10, LF-11, LF-07].
+- **Fungsi segmen** Orient/Prove/Move [LF-09 hipotesis] untuk melabeli
+  segmen; tanpa fungsi = kandidat potong.
+- **Bunyi berurutan**: score/tema → ambience/foley → kreatif; hening
+  dirancang; spotting sheet dan uji tanpa musik [LF-04, LF-15, LF-17].
+  Riset bunyi sejak awal [LF-16].
+- **Grafik/peta**: satu visual satu pertanyaan, label tampil = label
+  diucapkan, satu kalimat satu gerakan, toggle ke manusia/darat
+  [LF-19 hipotesis vendor, LF-05, LF-24, LF-18].
+- **Ukur referensi, jangan menebak**: frame-by-frame, ASL per segmen,
+  kurva pace, info-baru-per-menit; kesimpulan ≥2 referensi baru calon
+  aturan [LF-07]. Catatan keputusan diubah jadi aturan angka yang
+  diuji di konteks sendiri; angka konteks lain (iklan/short) tidak
+  diimpor mentah [LF-22].
+
+Routing kelompok format → pengayaan yang dibuka:
+
+| Kelompok | Case | Pengayaan utama |
+|---|---|---|
+| Launch/iklan/short/milestone | 01, 02, 11, 12 | LF-08, LF-20 hipotesis, LF-21 snippet, LF-12 peak |
+| Explainer/tutorial/data | 03, 08, 16 | LF-11, LF-07, LF-09, LF-19 hipotesis |
+| Dokumenter/map long-form | 04, 05 | Add-on `long-form-documentary/` (LF-10, LF-11, LF-12, LF-24) |
+| Montage/musik/mood | 06, 09, 17 | LF-03, LF-01, LF-15, LF-16 |
+| Vlog/wawancara | 07, 10 | LF-14, LF-11, LF-09 |
+| Seri/audit | 13, 14, 15 | LF-07, LF-22, LF-08 |
+
+Anti-pattern transfer antar-format: struktur launch jadi kerangka film
+panjang; angka short/iklan jadi gerbang dokumenter; rehook mekanis
+tanpa pertanyaan nyata [LF-20]; peta/grafik tanpa manusia [LF-24];
+mengutip format channel besar sebagai aturan tanpa mengukur [LF-06].
+
 ## QC wajib
 
 1. **Mute test** — tonton tanpa suara. Siapa melakukan apa, dan apa yang
@@ -327,7 +381,8 @@ banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
    pop harus tetap memimpin.
 5. **What-breaks test** — untuk tiap cut, transisi, dan SFX besar: hapus
    sementara. Bila tidak ada yang rusak, hapus permanen.
-6. **[opini editor] Hold test** — hasil akhir/reveal ditahan cukup lama untuk didaftarkan
+6. **Kurva pace test [sintesis LF-02/LF-07]** — ASL dan info-baru-per-menit per segmen digambar; deviasi tanpa alasan dan rentang info berhenti diperbaiki.
+7. **[opini editor] Hold test** — hasil akhir/reveal ditahan cukup lama untuk didaftarkan
    penonton sebelum video bergerak lagi.
 
 ## Anti-pattern

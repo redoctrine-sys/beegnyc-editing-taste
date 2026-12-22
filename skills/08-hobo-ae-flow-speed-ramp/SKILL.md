@@ -17,6 +17,20 @@ description: Flow editing After Effects dari HOBO Ae — speed ramp dengan curve
 | Skill terkait | 02 beat accent · 06 transisi |
 | Status sumber | Baris 08 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-02 deviasi ASL sengaja; LF-13 variasi pace beralasan; LF-01 hold sesudah kontak.
+- **Workflow tambahan:** Speed ramp dibaca sebagai deviasi pace lokal: baseline kecepatan shot ditetapkan dulu, ramp hanya di titik kontak/aksen. Sesudah kontak, beri hold mikro agar benturan mendarat sebelum energi lanjut.
+- **Angka uji [usulan uji]:** Ramp keluar-masuk simetris kurvanya; perlambatan ekstrem hanya ±0,3–0,5 dtk di sekitar kontak.
+- **Anti-pattern tambahan:** Ramp di tiap cut sampai tidak ada baseline; slow-motion panjang tanpa perubahan di frame.
+- **Contoh [ilustratif]:** Ayunan palu: baseline normal, melambat sesaat sebelum paku masuk, hold mikro, lalu shot berikut melanjutkan energi.
+- **Kaitan use case:** Case 02 iklan, 06 montage, 09 musik, 11 short.
+
 ## Sumber dan batas klaim
 
 - https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s · momen 2:52

@@ -64,3 +64,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-01 hold emosi; LF-15 dreamlike+silence; LF-03 phrasing; LF-13 variasi beralasan.
+- **Workflow tambahan:** Mood dibangun phrasing dan hold: frame berubah di dalam hold (cahaya, gerak kecil), hening dirancang, register dreamlike konsisten. Variasi pace mengikuti rasa, bukan beat paksa.
+- **Angka uji [usulan uji]:** Hold panjang sah bila frame berubah; satu aksen per bagian; musik/pad variasi, bukan penuh terus.
+- **Anti-pattern tambahan:** Hold mati tanpa perubahan; semua shot slow-motion; pad menutupi semua hening.
+- **Contoh [ilustratif]:** Lanskap fajar hold cahaya berubah → aksen burung lepas → hening → variasi tema senja.
+- **Kaitan skill:** Skill 13, 11, 04, 19 motif, 01.

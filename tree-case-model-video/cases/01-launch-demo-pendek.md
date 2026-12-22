@@ -43,7 +43,7 @@ Demo satu fitur; launch produk baru; update fitur lama; demo bisu feed; demo den
 Proof bisa ditunjuk? ya→tampilkan sebelum penjelasan. Tidak→ganti beat klaim jadi demonstrasi mekanisme. Layar ramai? crop satu aksi. CTA belum jelas? satu tindakan saja.
 
 ### Angka uji
-Hook terbaca ≤3 dtk; satu aksi per sub-beat; label ditahan kata/3+1 dtk; impact utama 1; payoff hold ≥1 dtk [usulan uji].
+Hook terbaca ≤3 dtk; satu aksi per sub-beat; label ditahan N kata/3 + 1 dtk; impact utama 1; payoff hold ≥1 dtk [usulan uji].
 
 ### Anti-pattern khusus
 Menjelaskan fitur sebelum hasil terlihat; demo lima klik dalam satu shot; riser tanpa pelepasan; angka tanpa bukti; CTA ganda.
@@ -66,3 +66,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-08 info baru; LF-20 rehook hipotesis; LF-21 bookmark>>like snippet; LF-22 aturan angka konteks iklan.
+- **Workflow tambahan:** Tulis rantai pertanyaan penonton; tiap beat menjawab satu dan membuka berikutnya. Beat bukti dibuat layak disimpan/di-screenshot. Angka gap/durasi diukur dari demo sendiri.
+- **Angka uji [usulan uji]:** Satu beat satu info baru; rentang >5 dtk tanpa info baru dipotong; hook terbaca bisu ±2 dtk.
+- **Anti-pattern tambahan:** Stacked loops mekanis; drop menjanjikan yang tak dibayar; whoosh tiap klik UI.
+- **Contoh [ilustratif]:** 0:00 hasil akhir aneh → 0:05 cara kerja satu gerakan → 0:15 bukti dashboard → 0:25 nama+harga → 0:30 payoff menggemakan drop.
+- **Kaitan skill:** Skill 05, 17, 12, 18; pengayaan skill 05/17.

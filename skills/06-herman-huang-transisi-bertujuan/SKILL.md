@@ -17,6 +17,20 @@ description: Menilai dan memilih transisi berdasarkan tujuan cerita, bukan efek/
 | Skill terkait | 09 grammar sederhana · 07 match cut · 04 cut |
 | Status sumber | Baris 06 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-09 Orient/Prove/Move; LF-19 zoom bertahap kembali wide (hipotesis vendor); LF-24 toggle peta-darat.
+- **Workflow tambahan:** Klasifikasi tujuan transisi ditambah fungsi segmen: transisi Orient (masuk tempat/waktu baru) boleh lebih terlihat; transisi di dalam Prove harus nyaris tak terlihat agar bukti tidak terganggu; transisi Move membawa arah.
+- **Angka uji [usulan uji]:** Satu grammar per jenis perpindahan per video; pengecualian terlihat maksimal di titik balik.
+- **Anti-pattern tambahan:** Zoom-blur untuk perpindahan Orient yang butuh label terbaca; transisi dekoratif di tengah bukti wawancara.
+- **Contoh [ilustratif]:** Pindah kota: cut bersih + ambience kota baru masuk duluan (Orient); di dalam wawancara, cut tak terlihat (Prove).
+- **Kaitan use case:** Case 04, 05 map, 06 montage, 07 vlog.
+
 ## Sumber dan batas klaim
 
 - Tutorial: *Why Your Video Transitions SUCK (And How to FIX IT)* — Herman Huang

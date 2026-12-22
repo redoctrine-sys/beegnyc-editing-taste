@@ -68,3 +68,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-11 haiku narration; LF-07 gambar per baris VO; LF-09 Orient/Prove/Move; LF-08 info baru.
+- **Workflow tambahan:** Radio cut dulu; narasi dipadatkan haiku; tiap baris VO dipasangkan gambar pembukti; segmen dilabeli Orient/Prove/Move dan yang tanpa fungsi dipotong.
+- **Angka uji [usulan uji]:** Info baru tiap 30–60 dtk; uji potong kata 15–20%; satu gerakan kamera/grafik per kalimat.
+- **Anti-pattern tambahan:** VO membaca teks layar; gambar stok pengisi; grafik berjalan saat harus dibaca.
+- **Contoh [ilustratif]:** Orient masalah 30 dtk → Prove data+contoh manusia → Move keputusan/aturan baru → penutup satu kalimat.
+- **Kaitan skill:** Skill 02, 03, 10, 14, 15, 18.

@@ -64,3 +64,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-12 peak dikunci; LF-01 hold payoff; LF-08 info menuju angka.
+- **Workflow tambahan:** Milestone adalah peak struktur: valleys dan info baru membangun pendekatan; angka di-hold; makna angka dinyatakan satu kalimat.
+- **Angka uji [usulan uji]:** Pendekatan melambat bertahap; hold angka 1–2 dtk pendek/2–4 dtk panjang; angka terbukti.
+- **Anti-pattern tambahan:** Counter tanpa taruhan; angka tanpa bukti/makna; CTA memotong payoff.
+- **Contoh [ilustratif]:** Jarak → usaha/valley → pendekatan melambat → sentuhan+hold → makna bagi penonton.
+- **Kaitan skill:** Skill 22, 05, 17, 18.

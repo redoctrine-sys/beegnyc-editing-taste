@@ -17,6 +17,20 @@ description: Merancang match cut — jangkar bentuk/gerak/komposisi yang sama di
 | Skill terkait | 06 tujuan transisi · 02 aliran mata |
 | Status sumber | Baris 07 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-18 humanize lines; LF-19 label terpin; LF-03 trajectory.
+- **Workflow tambahan:** Match cut dinilai trajectory-nya: arah gerak dan rasa kedua shot harus searah, bukan hanya bentuk mirip. Di video peta/data, jangkar bisa berupa label/posisi yang terpin saat skala berubah.
+- **Angka uji [usulan uji]:** Jangkar di posisi layar sama ±5% lebar frame; cut di tengah gerakan, bukan di akhir.
+- **Anti-pattern tambahan:** Match bentuk yang arah rasanya berlawanan (naik→jatuh tanpa maksud); match cut memamerkan teknik di tengah bukti serius.
+- **Contoh [ilustratif]:** Roda sepeda→roda bus searah; atau lingkaran kota di peta→lingkaran lampu jalan kota itu malam hari (peta ke darat).
+- **Kaitan use case:** Case 02 iklan, 06 montage, 17 mood, 05 map (peta↔darat).
+
 ## Sumber dan batas klaim
 
 - Tutorial: *The PERFECT Match Cut Transition (Tutorial)* — Karl Shakur

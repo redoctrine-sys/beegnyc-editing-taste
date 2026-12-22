@@ -64,3 +64,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-07 ukur frame-by-frame; LF-02 ASL; LF-20/21 hipotesis/snippet tidak jadi bukti.
+- **Workflow tambahan:** Audit referensi dilengkapi tabel ukur dan contact sheet; kesimpulan butuh ≥2 referensi seformat. Klaim SEO/snippet ditandai hipotesis, bukan temuan audit.
+- **Angka uji [usulan uji]:** ASL per segmen, hold terpanjang, info/menit tercatat; aturan calon vs opini editor dipisah.
+- **Anti-pattern tambahan:** Meniru permukaan satu video; mengarang engagement; menyimpulkan sebab dari korelasi format.
+- **Contoh [ilustratif]:** Dua explainer diukur: pola hold dan info baru yang sama jadi calon aturan; sisanya opini.
+- **Kaitan skill:** Skill 20, 02, 18, 21.

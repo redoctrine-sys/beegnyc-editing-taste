@@ -17,6 +17,20 @@ description: Motion graphics hibrida AI/kode — fondasi desain dan aset kustom 
 | Skill terkait | 11 warna · 05 beat |
 | Status sumber | Baris 10 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-19 satu peta satu pertanyaan/label=diucapkan (hipotesis); LF-05 satu kalimat satu gerakan; LF-24 toggle darat; LF-18 humanize lines.
+- **Workflow tambahan:** Scene motion dirancang per pertanyaan: satu scene menjawab satu pertanyaan, label tampil hanya yang diucapkan, gerakan kamera mengikuti kalimat. Scene grafik diselingi manusia/darat sebelum terasa datar.
+- **Angka uji [usulan uji]:** Satu gerakan kamera per kalimat VO; label ditahan N kata/3 + 1 dtk; uji batas 60–90 dtk grafik terus-menerus sebelum toggle.
+- **Anti-pattern tambahan:** Semua label tampil sekaligus; animasi berjalan saat penonton harus membaca; grafik 10 menit tanpa manusia.
+- **Contoh [ilustratif]:** Animasi rute: kalimat 'armada berangkat dari pelabuhan A' = satu gerakan kamera mengikuti rute, label A terpin, label lain belum tampil.
+- **Kaitan use case:** Case 05 map, 16 motion/data, 03 explainer, 04 dokumenter.
+
 ## Sumber dan batas klaim
 
 - Tutorial: *Create Insane Motion Graphics With Claude Better Than 89% Of

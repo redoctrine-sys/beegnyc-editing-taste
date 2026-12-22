@@ -30,6 +30,10 @@ ke jenis video.
   multicam, sinkron lip-sync, mixing dialog multi-pembicara, atau koreografi
   pertunjukan. Case 9 dan 10 memakai prinsip umum dan menandainya
   **[opini editor]**; jangan mengutipnya sebagai isi tutorial.
+- Tiap case punya bagian **Pengayaan case** (sumber LF, workflow, angka
+  uji, anti-pattern, contoh, kaitan skill). Case 04/05 lanjut ke add-on
+  root [`../long-form-documentary/README.md`](../long-form-documentary/README.md)
+  untuk workflow long-form utuh + worksheet.
 - Angka (durasi, kata, hold) adalah **[usulan uji]**, titik mulai, bukan
   gerbang. Contoh dan nilai default lain: `../skills/beegnyc-editing-taste/references/mulai-cepat.md`,
   `../skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md`.

@@ -65,3 +65,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-03 phrasing; LF-02 baseline/deviasi; LF-16 riset bunyi lokasi; LF-01 hold puncak.
+- **Workflow tambahan:** Montage dikelompokkan frasa mengikuti musik: aksen lokasi, napas transisi. Bunyi khas tiap lokasi direkam/dicari sejak awal sebagai ambience kontinu di bawah potongan cepat.
+- **Angka uji [usulan uji]:** ASL baseline per bagian; satu hold puncak per bagian; ambience tidak putus kecuali hening dirancang.
+- **Anti-pattern tambahan:** Cut rata mengikuti beat tanpa frasa; semua lokasi sama keras/cepat; whoosh menggantikan bunyi lokasi.
+- **Contoh [ilustratif]:** Kota pagi padat → napas kereta → pegunungan hold panjang → pasar padat → senja napas penutup.
+- **Kaitan skill:** Skill 01, 02, 07, 08, 13, 16 (uji).

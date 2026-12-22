@@ -63,3 +63,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-08 info baru; LF-20 rehook hipotesis; LF-21 bookmark>>like snippet.
+- **Workflow tambahan:** Short dirancang laju info: tiap 2–5 dtk ada info/pertanyaan/jawaban baru. Beat yang layak disimpan dibuat jelas terbaca. Rehook hanya pertanyaan nyata.
+- **Angka uji [usulan uji]:** Info baru tiap 2–5 dtk sebagai uji; hook bisu terbaca ±2 dtk; loop akhir menyambung awal secara makna.
+- **Anti-pattern tambahan:** Cut cepat tanpa info; teks penuh layar; janji hook dibayar di luar video; angka retention SEO dijadikan gerbang.
+- **Contoh [ilustratif]:** 0:00 hasil → 0:03 masalah → 0:10 cara → 0:20 bukti → 0:28 hasil lagi (loop).
+- **Kaitan skill:** Skill 05, 17, 12, 18, 22 bila angka.

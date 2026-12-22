@@ -361,6 +361,20 @@ Sambungan terasa asal/janggal?
    yang mengatribusikan isi ke tutorial yang belum ditonton, ganti dengan
    tag [hati-hati]/[opini editor] yang jujur.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-14 urutan Murch emosi>cerita>ritme>eye-trace>kontinuitas; LF-01 hold emosi; LF-03 trajectory.
+- **Workflow tambahan:** Checklist empat faktor diberi urutan timbang: bila Movement bertabrakan dengan Emotion, emosi menang dan kontinuitas dikorbankan sadar. Trajectory: titik cut dinilai dari arah gerak/rasa sebelum dan sesudahnya, bukan frame itu saja.
+- **Angka uji [usulan uji]:** Catat tiap cut yang mengorbankan kontinuitas demi emosi; bila >1 dari 5 cut begitu, periksa apakah masalahnya di coverage, bukan titik cut.
+- **Anti-pattern tambahan:** Mengutip bobot persen Rule of Six sebagai data empiris; memotong tepat di akhir kalimat selalu, tanpa hold reaksi.
+- **Contoh [ilustratif]:** Cut wawancara: alis naik di tengah kalimat — cut ke reaksi pendengar di situ (emosi), walau gerak kepala tidak menyambung sempurna.
+- **Kaitan use case:** Case 04 dokumenter, 07 vlog, 10 wawancara, 17 mood.
+
 ## Sumber dan batas klaim
 
 - Tutorial 04: "My Edits Have 100M+ Views. Here's How I Know When to Cut" —

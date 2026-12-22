@@ -68,3 +68,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-14 urutan Murch; LF-11 haiku (potong kata); LF-01 hold reaksi.
+- **Workflow tambahan:** Klip wawancara dipadatkan haiku: buang kata tanpa membuang makna; cut reaksi ditimbang emosi di atas kontinuitas. Hold sesudah kalimat besar sebelum potongan berikutnya.
+- **Angka uji [usulan uji]:** Satu gagasan per klip; hold reaksi 0,5–1,5 dtk; subtitle tidak menutupi wajah/reaksi.
+- **Anti-pattern tambahan:** Memotong semua jeda sampai napas hilang; cut di tengah emosi demi durasi; konteks dipotong sampai makna berubah.
+- **Contoh [ilustratif]:** Pertanyaan singkat → jawaban inti → hold reaksi pewawancara → kalimat penutup yang menggemakan awal.
+- **Kaitan skill:** Skill 04, 02, 18, 20 untuk audit klip.

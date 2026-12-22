@@ -17,6 +17,20 @@ description: Palet sound design 3+1 Tim Runia — whoosh untuk gerak, riser untu
 | Skill terkait | 14 hierarki · 13 pad/key · 15 bus |
 | Status sumber | Baris 12 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-04 urutan score→ambience/foley→kreatif; LF-15 silence dirancang; LF-17 spotting sheet.
+- **Workflow tambahan:** Palet 3+1 ditempatkan di spotting sheet sesudah ambience/foley beres; whoosh/impact adalah lapisan kreatif terakhir. Hening sebelum impact dirancang sebagai bagian palet.
+- **Angka uji [usulan uji]:** Whoosh hanya gerak besar; impact maksimal di beat yang memang penekanan — hitung impact per menit, bila semua penting berarti tidak ada yang penting.
+- **Anti-pattern tambahan:** Whoosh tiap gerak kecil; impact menambal beat yang lemah; SFX sebelum ambience ruang terbangun.
+- **Contoh [ilustratif]:** Explainer UI: ambience ruangan tipis dulu, panel meluncur light whoosh, hening mikro, impact hasil.
+- **Kaitan use case:** Case 01 launch, 03 explainer, 11 short, 16 motion/data.
+
 ## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=JOm_EqBoW0M&t=584s

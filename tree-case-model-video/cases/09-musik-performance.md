@@ -65,3 +65,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-03 phrasing musik; LF-01 hold sesudah aksen; LF-13 variasi beralasan.
+- **Workflow tambahan:** Cut mengikuti frasa musik (bukan tiap beat): aksen visual di titik kontak lagu, hold sesudah aksen besar. Variasi pace antar-bagian lagu dirancang mengikuti struktur lagu.
+- **Angka uji [usulan uji]:** Aksen visual maksimal di beat struktural; bagian tenang lagu tidak dipaksa cut cepat.
+- **Anti-pattern tambahan:** Cut di tiap beat sampai metronom; visual melawan dinamika lagu; efek menutupi performance.
+- **Contoh [ilustratif]:** Verse tenang hold performer → chorus aksen gerak → bridge napas close-up → final chorus payoff visual.
+- **Kaitan skill:** Skill 02, 08, 13, 01.

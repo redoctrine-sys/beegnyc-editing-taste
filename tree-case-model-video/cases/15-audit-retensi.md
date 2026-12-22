@@ -62,3 +62,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-08 info baru; LF-07 kurva pace; LF-01 emosi tak mendarat; LF-20 rehook hipotesis.
+- **Workflow tambahan:** Titik bocor diklasifikasi dengan kurva: info berhenti, pace datar, emosi tak mendarat, atau bingung. Perbaikan sesuai sebab, satu per titik, ukur ulang.
+- **Angka uji [usulan uji]:** Rentang info berhenti >45 dtk panjang/>5 dtk pendek ditandai; perbaikan pertama bukan tambah cut/rehook mekanis.
+- **Anti-pattern tambahan:** Mempercepat titik bingung; menambah loop tanpa pertanyaan; mengorbankan taste.
+- **Contoh [ilustratif]:** Bocor menit 3 ternyata info berhenti — ditambah bukti baru, pace dibiarkan.
+- **Kaitan skill:** Skill 18, 02, 20, 14 (kelelahan audio).

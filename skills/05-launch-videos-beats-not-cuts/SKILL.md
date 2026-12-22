@@ -342,6 +342,20 @@ Shot demo panjang terasa "kurang dinamis"?
    Rentang terpanjang tanpa beat baru dipotong atau diberi beat; bandingkan
    rasa videonya sebelum menambah efek apa pun.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-08 pacing=info baru; LF-20 stacked loops (hipotesis); LF-21 bookmark>>like (snippet).
+- **Workflow tambahan:** Rantai pertanyaan penonton diuji sebagai laju info: tiap beat harus menjawab satu pertanyaan dan membuka berikutnya. Loop/rehook hanya dipakai bila pertanyaannya nyata, bukan interval mekanis. Untuk video yang ingin disimpan/dibagikan ulang, beat bukti dibuat mudah di-screenshot/diingat.
+- **Angka uji [usulan uji]:** Satu beat = satu info baru; rentang >5 dtk tanpa info baru di video ≤90 dtk = kandidat potong. Angka rehook interval tidak dipakai sebagai gerbang.
+- **Anti-pattern tambahan:** Memakai rantai beat launch sebagai kerangka film panjang; stacked loops tiap sekian detik tanpa pertanyaan nyata; hook menjanjikan yang tidak dibayar beat berikutnya.
+- **Contoh [ilustratif]:** Demo aplikasi: beat 'hasil dalam 10 detik' (info), beat 'tanpa daftar' (info), beat 'harga' — tidak ada beat pengisi 'dan masih banyak lagi'.
+- **Kaitan use case:** Case 01 launch, 02 iklan, 11 short, 12 milestone.
+
 ## Sumber dan batas klaim
 
 - Tutorial 05: "This Is How You Should Actually Make Launch Videos" —

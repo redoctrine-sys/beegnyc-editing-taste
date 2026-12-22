@@ -17,6 +17,20 @@ description: GTE video breakdown — metode contact sheet: bedah video jadi lemb
 | Skill terkait | 21 profil gaya · 05 beat |
 | Status sumber | Baris 20 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-07 ukur frame-by-frame; LF-02 ASL baseline; LF-21 bookmark>>like snippet.
+- **Workflow tambahan:** Contact sheet dilengkapi pengukuran: ASL per segmen, hold terpanjang, info-baru-per-menit. Frame yang membuat penonton ingin menyimpan/mengulang ditandai sebagai kandidat beat bukti.
+- **Angka uji [usulan uji]:** Contact sheet per beat + tabel ukur; kesimpulan dari ≥2 referensi baru calon aturan.
+- **Anti-pattern tambahan:** Menyimpulkan aturan dari satu referensi; membaca contact sheet tanpa mengukur pace; mengarang engagement referensi.
+- **Contoh [ilustratif]:** Dua explainer seformat dibedah: keduanya hold sesudah beat besar dan info baru tidak berhenti >45 dtk — calon aturan format itu.
+- **Kaitan use case:** Case 14 audit referensi, 15 audit retensi, 13 seri, semua case untuk riset awal.
+
 ## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/GTE-video-breakdown-2a801074825d80aba27dda3393469379
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):

@@ -17,6 +17,20 @@ description: Sound design Skymography — attention box visual+audio, hierarki d
 | Skill terkait | 12 palet · 13 pad/key · 15 workflow |
 | Status sumber | Baris 14 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-04 lapisan bunyi; LF-16 riset bunyi sejak awal; LF-17 spotting sheet.
+- **Workflow tambahan:** Attention box dilengkapi spotting sheet per bab dan riset bunyi khas dunia video sejak pra-produksi. Hierarki per momen ditulis sebelum mix, bukan ditemukan saat mix.
+- **Angka uji [usulan uji]:** Per momen satu pemimpin (dialog/musik/SFX); profil spektrum per bab berbeda terukur, bukan sama keras.
+- **Anti-pattern tambahan:** Semua lapisan penuh terus; bunyi khas dicari di hari mix; VO kalah oleh SFX kreatif.
+- **Contoh [ilustratif]:** Montage ramai: visual cepat audio menipis; bass ditahan sampai kontak; sesudahnya aftermath berdering hilang.
+- **Kaitan use case:** Case 03, 04, 05, 06, 15 audit retensi (kelelahan audio).
+
 ## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=c0YINYT4Ozw&t=777s

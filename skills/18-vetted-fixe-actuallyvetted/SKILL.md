@@ -17,6 +17,20 @@ description: VETTED Fixe — editing retention dan taste: menahan penonton denga
 | Skill terkait | 17 struktur launch · 19 rasa · 05 beat |
 | Status sumber | Baris 18 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-08 info baru; LF-07 ukur referensi; LF-20 stacked loops hipotesis; LF-01 hold emosi.
+- **Workflow tambahan:** Diagnosis bocor ditambah pengukuran: kurva info-baru-per-menit dan ASL per segmen dibandingkan referensi seformat yang diukur frame-by-frame. Bocor karena emosi tidak mendarat diobati hold, bukan percepatan.
+- **Angka uji [usulan uji]:** Rentang tanpa info baru >45 dtk (panjang) / >5 dtk (≤90 dtk) ditandai; satu perbaikan per titik bocor, lalu ukur ulang.
+- **Anti-pattern tambahan:** Menambah rehook mekanis; mempercepat cut di titik bocor yang sebabnya bingung; mengorbankan taste demi trik pinjaman.
+- **Contoh [ilustratif]:** Video 8 menit bocor menit 3: kurva menunjukkan info berhenti, bukan pace lambat — ditambah bukti/pertanyaan baru.
+- **Kaitan use case:** Case 15 audit retensi, 03, 04, 11 short, 01 launch.
+
 ## Sumber dan batas klaim
 - https://x.com/actuallyvetted/status/2068044580822368455
   Kemiripan label dengan sumber 19 bukan bukti isi keduanya berhubungan.

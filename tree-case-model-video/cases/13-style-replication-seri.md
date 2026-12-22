@@ -65,3 +65,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-22 catatan→aturan angka; LF-07 ukur referensi seri sendiri; LF-09 fungsi segmen.
+- **Workflow tambahan:** Gaya seri diukur dari episode terbaik sendiri (ASL, grammar, label, bunyi), ditulis profil terukur, lalu diuji buta pada potongan episode baru.
+- **Angka uji [usulan uji]:** Profil ≤1 halaman aturan bisa dicek; deviasi gaya dicatat decision log; uji buta tiap ganti editor/agent.
+- **Anti-pattern tambahan:** Profil kata sifat; gaya berubah diam-diam; angka format lain diimpor.
+- **Contoh [ilustratif]:** Episode baru dipotong editor lain hanya dengan profil; penonton lama mengenali dunia yang sama.
+- **Kaitan skill:** Skill 21, 09, 11, 20.

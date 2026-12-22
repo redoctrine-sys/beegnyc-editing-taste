@@ -17,6 +17,20 @@ description: GTA video breakdown — prompt replikasi gaya: profil konteks gaya 
 | Skill terkait | 20 contact sheet · 09 grammar |
 | Status sumber | Baris 21 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-22 catatan→aturan angka; LF-09 fungsi segmen; LF-19 token label (hipotesis).
+- **Workflow tambahan:** Profil gaya ditulis sebagai aturan terukur: ASL baseline, grammar transisi per fungsi segmen, aturan label, palet bunyi, larangan. Angka diukur dari contoh gaya itu sendiri, bukan diimpor konteks lain.
+- **Angka uji [usulan uji]:** Profil ≤1 halaman; tiap aturan bisa dilanggar/dicek; uji buta potongan baru dikenali satu dunia.
+- **Anti-pattern tambahan:** Profil berisi kata sifat tanpa angka/larangan; angka iklan/short diimpor ke format lain; profil tidak diperbarui saat gaya berubah sadar.
+- **Contoh [ilustratif]:** Seri mingguan: baseline ASL, satu grammar pindah bab, label N kata/3 + 1 dtk, whoosh hanya gerak besar — tertulis, bukan di kepala.
+- **Kaitan use case:** Case 13 seri, 04/05 long-form berseri, 07 vlog, 08 tutorial.
+
 ## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/GTA-video-breakdown-23801074825d80b6b155f1571f27f653
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):

@@ -19,6 +19,20 @@ description: Launch script Skale dari dchernyshuk — Hook Curve: drop, reveal, 
 
 **Urutan akhir [sintesis]:** bukti/proof ditahan sampai terbaca, lalu CTA, lalu payoff — payoff sesudah CTA hanya bila CTA ≤2 detik. Hook di 05 = Drop+Reveal di 17.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-20 rehook hipotesis; LF-08 info baru; LF-12 cliffhanger dikunci awal (skala pendek).
+- **Workflow tambahan:** Hook curve diuji sebagai rantai info: drop adalah cliffhanger mini yang dikunci sebelum produksi dan dibayar payoff. Rehook di tengah hanya bila pertanyaan baru nyata.
+- **Angka uji [usulan uji]:** Tiap tahap satu info baru; nama produk sesudah penonton peduli; payoff menggemakan drop secara visual/kata.
+- **Anti-pattern tambahan:** Memakai hook curve sebagai kerangka film panjang; drop menjanjikan yang tidak dibayar; CTA sebelum proof.
+- **Contoh [ilustratif]:** Launch fitur: drop hasil aneh, reveal cara, name, pain singkat, demo, proof angka, CTA, payoff mengulang drop.
+- **Kaitan use case:** Case 01 launch, 02 iklan, 11 short. Bukan case 04/05 utuh.
+
 ## Sumber dan batas klaim
 - https://x.com/dchernyshuk/status/2132843830336700657
 - Struktur yang tercatat dari cek itu: Hook Curve — drop → reveal → name →

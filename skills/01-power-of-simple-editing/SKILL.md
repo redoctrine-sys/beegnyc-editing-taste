@@ -329,6 +329,20 @@ Gambar terasa belum "sinematik"?
    musik dipilih sebelum assembly, sekali sesudah. Catat berapa kali frasa
    musik terpaksa dipotong paksa di versi kedua.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-02 baseline ASL/deviasi; LF-03 phrasing; LF-10 breath.
+- **Workflow tambahan:** Sesudah sequence fase gerak terkunci, ukur ASL sequence itu sebagai baseline; fase yang sengaja diperlambat (kontak, hasil) ditandai deviasi, bukan kebetulan. Kelompokkan fase sebagai frasa: aksen di fase kontak, napas di fase hasil.
+- **Angka uji [usulan uji]:** Deviasi ASL ±30% dari baseline sequence harus beralasan; hold fase hasil 0,5–1 dtk sesudah kontak sebelum fase berikut.
+- **Anti-pattern tambahan:** Mempercepat semua fase rata demi 'energi' sampai tidak ada aksen; memotong breath hasil demi durasi total.
+- **Contoh [ilustratif]:** Sequence membuka kedai: fase menuang diperlambat (deviasi), fase menyajikan di-hold; fase lain tetap baseline — penonton merasakan puncak tanpa efek tambahan.
+- **Kaitan use case:** Case 01 launch, 02 iklan, 06 montage, 07 vlog (sequence pagi), 17 mood.
+
 ## Sumber dan batas klaim
 
 - Tutorial 01: "The Power of SIMPLE Editing" — Andrew.

@@ -17,6 +17,20 @@ description: Workflow sound design Gaku Lange — radio edit audio-first, menyes
 | Skill terkait | 14 hierarki · 12 palet · 02 audio-first |
 | Status sumber | Baris 15 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-10 radio cut; LF-11 audio bercerita; LF-17 spotting + uji tanpa musik; LF-04 urutan lapisan.
+- **Workflow tambahan:** Radio edit diperkuat gerbang dengar-tanpa-layar dan spotting sheet; urutan kerja lapisan: score/tema → ambience/foley → kreatif. Uji tanpa musik sebelum mix final.
+- **Angka uji [usulan uji]:** Radio cut lulus audio-only sebelum gambar dipoles; bus per keluarga bunyi; VO terlindungi di semua bab.
+- **Anti-pattern tambahan:** Mix dimulai dari SFX kreatif; musik menambal radio cut yang belum utuh; level antar-bab tidak dicek utuh.
+- **Contoh [ilustratif]:** Video VO panjang: radio cut terkunci, spotting per bab, satu bab uji tanpa musik, baru polish SFX.
+- **Kaitan use case:** Case 03 explainer, 04 dokumenter, 05 map, 08 tutorial.
+
 ## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=x7DITSVQChM&t=416s

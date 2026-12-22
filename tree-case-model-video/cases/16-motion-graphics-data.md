@@ -64,3 +64,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-19 satu grafik satu pertanyaan (hipotesis); LF-05 satu kalimat satu gerakan; LF-24 toggle manusia.
+- **Workflow tambahan:** Scene data dirancang per pertanyaan; label=yang diucapkan; gerakan mengikuti kalimat; selingi manusia/konteks nyata sebelum grafik datar.
+- **Angka uji [usulan uji]:** Satu gerakan per kalimat; label N kata/3 + 1 dtk; freeze-frame hierarki terbaca; uji grafik terus 60–90 dtk.
+- **Anti-pattern tambahan:** Semua data tampil sekaligus; animasi saat membaca; angka tanpa konteks manusia.
+- **Contoh [ilustratif]:** Grafik naik satu pertanyaan → manusia yang terkena dampaknya → kembali grafik akibatnya.
+- **Kaitan skill:** Skill 10, 11, 12, 02.

@@ -52,7 +52,7 @@ Orientasi wilayah → keadaan awal → pemicu → gerak/rute → titik balik →
 Label belum terbaca? tahan kamera. Warna entitas berubah makna? kunci token. Data belum pasti? tandai skematik/hedge, jangan animasikan sebagai fakta.
 
 ### Angka uji
-Satu perubahan=1 beat; label kata/3+1 dtk; whoosh hanya gerak besar; freeze hierarki terbaca [usulan uji].
+Satu perubahan=1 beat; label N kata/3 + 1 dtk; whoosh hanya gerak besar; freeze hierarki terbaca [usulan uji].
 
 ### Anti-pattern khusus
 Zoom saat membaca; legenda berubah; panah dekoratif; batas wilayah karangan; semua label sama penting.
@@ -75,3 +75,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-05 satu kalimat satu gerakan; LF-19 satu peta satu pertanyaan (hipotesis); LF-24 toggle darat; LF-18 humanize lines; LF-06 format teramati saja.
+- **Workflow tambahan:** Workflow peta di dalam add-on [`long-form-documentary/`](../../long-form-documentary/README.md): satu peta satu pertanyaan, label tampil=diucapkan, zoom bertahap kembali wide, toggle peta↔darat/manusia, garis dihidupkan manusia di ujungnya.
+- **Angka uji [usulan uji]:** Label N kata/3 + 1 dtk; uji batas peta terus 60–90 dtk; satu perubahan peta satu beat.
+- **Anti-pattern tambahan:** Peta 10 menit tanpa manusia; label tak diucapkan; zoom saat membaca; format channel besar ditiru tanpa mengukur pace-nya.
+- **Contoh [ilustratif]:** Orient wilayah wide → zoom bertahap ke rute → darat: manusia di pelabuhan → kembali wide akibat wilayah.
+- **Kaitan skill:** Skill 10, 14, 15, 11, 02 + add-on long-form.

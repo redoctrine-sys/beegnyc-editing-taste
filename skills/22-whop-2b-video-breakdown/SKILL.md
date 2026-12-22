@@ -17,6 +17,20 @@ description: Whop 2b video breakdown (label sumber) — teknik milestone counter
 | Skill terkait | 17 proof/payoff · 05 beat · 20 frame |
 | Status sumber | Baris 22 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-12 peaks/valleys + cliffhanger dikunci; LF-01 hold payoff; LF-08 info baru menuju angka.
+- **Workflow tambahan:** Milestone dirancang sebagai peak yang dikunci sejak struktur: valleys sebelum pendekatan membuat angka terasa. Sesudah angka sentuh, hold agar payoff mendarat; info baru menuju angka tidak berhenti.
+- **Angka uji [usulan uji]:** Pendekatan diperlambat bertahap; angka akhir di-hold bersih 1–2 dtk (pendek) / 2–4 dtk (panjang); angka terbukti + makna satu kalimat.
+- **Anti-pattern tambahan:** Counter naik tanpa taruhan; angka diklaim tanpa bukti; hold payoff dipotong demi CTA buru-buru; milestone dipaksakan ke film tanpa angka puncak.
+- **Contoh [ilustratif]:** 100 ribu pengguna: jarak ditunjukkan, pendekatan melambat, sentuhan + hold, lalu makna angka bagi pengguna.
+- **Kaitan use case:** Case 12 milestone, 01 launch, 02 iklan. Bukan kerangka case 04.
+
 ## Sumber dan batas klaim
 - https://quickest-seed-e77.notion.site/Whop-2b-video-breakdown-2af01074825d80469a8ee66daa1113f6
 - Cek ulang 2026-12-22 (fetch teks halaman yang sama):

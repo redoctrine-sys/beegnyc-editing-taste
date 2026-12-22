@@ -64,3 +64,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-09 Orient/Prove/Move; LF-08 info baru; LF-11 kata seperlunya.
+- **Workflow tambahan:** Tiap langkah: Orient (hasil langkah ini), Prove (tunjukkan, bukan ceritakan), Move (langkah berikut). Layar berhenti bergerak saat penonton harus membaca/meniru.
+- **Angka uji [usulan uji]:** Satu aksi per langkah; hold hasil langkah N kata/3 + 1 dtk; rentang tanpa info/aksi baru dipotong.
+- **Anti-pattern tambahan:** Kursor berputar sambil VO panjang; zoom saat membaca menu; musik menutupi bunyi klik penting.
+- **Contoh [ilustratif]:** Orient 'sekarang ekspor' → Prove klik berurutan dengan hold hasil → Move 'cek file-nya' → bukti file terbuka.
+- **Kaitan skill:** Skill 09, 12, 15, 05 (keterbacaan bisu).

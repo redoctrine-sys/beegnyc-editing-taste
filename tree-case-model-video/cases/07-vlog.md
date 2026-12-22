@@ -63,3 +63,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-09 Orient/Prove/Move versi harian; LF-11 sedikit kata; LF-22 grammar terukur.
+- **Workflow tambahan:** Hari vlog diberi fungsi: Orient (di mana/hari apa), Move (tujuan hari itu), Prove (yang benar-benar terjadi). Grammar pindah tempat/waktu dikunci satu alat dan diukur konsistensinya.
+- **Angka uji [usulan uji]:** Satu tujuan hari dinyatakan di awal; segmen tanpa fungsi dipotong walau lucu; grammar transisi ≤3 jenis.
+- **Anti-pattern tambahan:** Semua momen dipertahankan karena 'sayang'; transisi beda tiap pindah tempat; VO menjelaskan yang terlihat.
+- **Contoh [ilustratif]:** Pagi Orient dapur → Move 'hari ini harus selesai X' → Prove proses+gagal kecil → penutup hasil + napas.
+- **Kaitan skill:** Skill 01, 04, 06, 09, 21 bila seri.

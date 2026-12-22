@@ -66,3 +66,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-10 radio cut/reel/breath/equivalents; LF-11 haiku; LF-12 cliffhanger dikunci; LF-01 hold; LF-04/15/17 bunyi; LF-07 ukur referensi.
+- **Workflow tambahan:** Workflow penuh ada di add-on [`long-form-documentary/`](../../long-form-documentary/README.md): radio cut → beat map Orient/Prove/Move → kurva pace → spotting sheet → QC, plus worksheet isian. Case ini tetap pintu masuk memilih skill; add-on adalah pendalaman produksinya.
+- **Angka uji [usulan uji]:** Reel kerja 20–25 mnt praktik dilaporkan LF-10; bab 5–12 mnt satu pertanyaan; hold beat besar 2–4 dtk; deviasi ASL ±30% beralasan.
+- **Anti-pattern tambahan:** Hook launch jadi kerangka film; rehook mekanis; musik utuh menambal struktur; equivalents diklaim bukti.
+- **Contoh [ilustratif]:** Lihat contoh timeline 24 menit di add-on long-form (kota pelabuhan/kanal).
+- **Kaitan skill:** Skill 03, 02, 14, 15, 18 + add-on long-form.

@@ -17,6 +17,20 @@ description: Sound design sinematik Christopher Balladarez — pad sebagai fonda
 | Skill terkait | 14 hierarki · 12 palet · 15 radio edit |
 | Status sumber | Baris 13 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-10 variasi tema; LF-15 silence + real/dreamlike; LF-17 uji tanpa musik.
+- **Workflow tambahan:** Pad/tema diperlakukan sebagai tema yang divariasikan per keadaan emosi, bukan track utuh. Satu bab diuji tanpa musik: pad tidak boleh menambal struktur. Hening antar-pad dirancang.
+- **Angka uji [usulan uji]:** Uji tanpa musik 1 bab/segmen; pad keluar masuk mengikuti beat, bukan fade asal di akhir track.
+- **Anti-pattern tambahan:** Musik utuh menutupi seluruh video; emosi jatuh ke nol atau penuh terus tanpa valleys.
+- **Contoh [ilustratif]:** Film lanskap: pad hangat antar-shot, hening sesaat sebelum reveal puncak, variasi tema sesudahnya lebih tipis.
+- **Kaitan use case:** Case 17 mood, 04 dokumenter, 06 montage, 09 musik.
+
 ## Sumber dan batas klaim
 
 - Sumber: https://www.youtube.com/watch?v=MrDjaN-Fos0&t=286s

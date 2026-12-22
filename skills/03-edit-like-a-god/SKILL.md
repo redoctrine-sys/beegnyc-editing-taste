@@ -330,6 +330,20 @@ Rasa sulit dijelaskan ke tim?
    cahaya saja, tanpa grade dan tanpa gear baru. Nilai perbedaan rasanya
    seperti contoh A/B sumber.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-10 musik hari pertama variasi tema; LF-11 haiku narration; LF-07 gambar per baris VO.
+- **Workflow tambahan:** Scratch narration dipadatkan ala haiku: tiap baris satu pekerjaan. Musik dipilih sejak radio cut sebagai tema yang bisa divariasikan per bab, bukan track utuh. Tiap baris narasi dipasangkan gambar yang membuktikan/menghidupkan, dicatat di beat map.
+- **Angka uji [usulan uji]:** Uji potong 15–20% kata narasi tanpa kehilangan fakta; satu tema musik, variasi per bab, bukan track baru per bab.
+- **Anti-pattern tambahan:** Narasi menjelaskan yang sudah terlihat; musik stok ditempel sesudah gambar terkunci lalu dipaksa mengikuti.
+- **Contoh [ilustratif]:** Profil pengrajin: baris 'ia mulai sebelum subuh' dipasangkan gambar tangan menyalakan tungku dalam gelap, bukan stok matahari terbit.
+- **Kaitan use case:** Case 03 explainer, 04 dokumenter, 05 map, 13 seri.
+
 ## Sumber dan batas klaim
 
 - Tutorial 03: "How to Edit like a GOD" — Sleepy Charlie.

@@ -17,6 +17,20 @@ description: Kesederhanaan sebagai grammar transisi yang konsisten — dari tuto
 | Skill terkait | 06 tujuan transisi · 07 match cut |
 | Status sumber | Baris 09 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-22 catatan→aturan angka (mirror, konteks iklan); LF-09 fungsi segmen.
+- **Workflow tambahan:** Grammar transisi ditulis sebagai tabel aturan terukur ala catatan-ke-aturan: jenis perpindahan → alat → durasi → pengecualian. Angka dari konteks lain tidak diimpor; ukur dari video sendiri lalu kunci.
+- **Angka uji [usulan uji]:** Tabel grammar ≤5 jenis perpindahan; durasi transisi konsisten ±0,1 dtk per jenis.
+- **Anti-pattern tambahan:** Mengimpor angka gap/durasi iklan mentah ke dokumenter/vlog; grammar berubah di tengah seri tanpa catatan.
+- **Contoh [ilustratif]:** Seri tutorial: lanjut langkah = cut di gerakan; pindah bab = hold + musik menipis; selesai = fade pendek. Tiga alat, sepanjang seri.
+- **Kaitan use case:** Case 07 vlog, 08 tutorial, 13 seri, 04 dokumenter (pindah bab).
+
 ## Sumber dan batas klaim
 
 - Entri: aaronWORLDD — kandidat *My Favourite Transition is Stupidly Simple*

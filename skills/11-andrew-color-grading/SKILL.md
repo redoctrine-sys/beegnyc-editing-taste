@@ -17,6 +17,20 @@ description: Urutan keputusan color grading — color management dulu, tahan hig
 | Skill terkait | 01 cahaya/kontras · 10 motion graphics |
 | Status sumber | Baris 11 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-15 real vs dreamlike; LF-02 baseline/deviasi diterapkan ke warna.
+- **Workflow tambahan:** Grade punya baseline dunia video; deviasi warna (memori, mimpi, masa lalu) dirancang sebagai register dreamlike yang konsisten dan kembali ke baseline. Pop warna adalah deviasi sengaja dari lingkungan muted.
+- **Angka uji [usulan uji]:** Satu-dua hue pop per scene; register dreamlike dibedakan 2–3 parameter saja (mis. saturasi turun + highlight lembut) dan konsisten.
+- **Anti-pattern tambahan:** Grade berubah antar-bab tanpa beat; semua warna pop; register memori sama persis dengan register nyata sampai penonton bingung waktu.
+- **Contoh [ilustratif]:** Dokumenter: masa kini baseline bersih; arsip/memori dreamlike muted; kembali baseline saat akibat masa kini tampil.
+- **Kaitan use case:** Case 02 iklan, 04 dokumenter, 06 montage, 17 mood, 13 seri.
+
 ## Sumber dan batas klaim
 
 - Entri: Andrew color — kandidat *Cinematic Color Grading Made Simple*

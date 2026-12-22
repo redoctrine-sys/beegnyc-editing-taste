@@ -17,6 +17,20 @@ description: Wawancara Red5 di artikel VETTED actuallyvetted. Prinsip rasa motio
 | Skill terkait | 18 retensi/taste · 17 launch |
 | Status sumber | Baris 19 di [`../beegnyc-editing-taste/references/status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md) — satu-satunya sumber kebenaran status; skill ini tidak menyatakan status sendiri |
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-23 motif (sumber ini sendiri); LF-10 equivalents; LF-18 humanize lines.
+- **Workflow tambahan:** Motif dirancang sebagai equivalents berulang: bentuk/rasa sama, wujud berubah mengikuti cerita, dibayar di akhir. Motif diuji terbaca tanpa VO dan tidak mengganggu bukti.
+- **Angka uji [usulan uji]:** Motif muncul ≥3 kali dengan perubahan makna; kemunculan terakhir adalah pembayaran, bukan pengulangan.
+- **Anti-pattern tambahan:** Motif dekoratif tanpa perubahan; simbolisme dijelaskan VO sampai mati; motif meniru video orang lain mentah.
+- **Contoh [ilustratif]:** Pintu yang makin terbuka di launch jurnal mimpi; di dokumenter, dermaga kosong yang kembali dengan makna berbeda.
+- **Kaitan use case:** Case 01 launch, 04 dokumenter, 17 mood, 13 seri.
+
 ## Sumber dan batas klaim
 
 - Sumber: https://x.com/actuallyvetted/status/2052724566179610766

@@ -327,6 +327,20 @@ Bentuk belum ketemu tapi edit sudah dipoles?
    musik sesaat sebelumnya. A/B dengan versi musik penuh; catat apakah
    momennya membesar atau justru terasa putus.
 
+## Pengayaan lintas use case [sintesis; status sumber di registry LF]
+
+Sumber pengayaan di bawah hanya dirujuk kodenya; tingkat dan izin
+pakainya ada di registry
+[`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka di bagian ini [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-01 hold emosi; LF-02 baseline ASL; LF-03 phrasing (atribusi Pearlman via ringkasan); LF-08 info baru.
+- **Workflow tambahan:** Tambahkan kurva pace ke assembly: plot ASL per segmen dan info-baru-per-menit; pacing berdenyut dibaca dari kurva, bukan perasaan. Phrasing: aksen cut dikelompokkan, napas direncanakan.
+- **Angka uji [usulan uji]:** Satu rentang >45 dtk tanpa info/pertanyaan baru = kandidat bocor walau cut cepat; hold sesudah beat besar 2–4 dtk (long-form) / 0,5–1 dtk (pendek).
+- **Anti-pattern tambahan:** Menyamakan pacing cepat dengan cut cepat; metronom cut rata sepanjang video.
+- **Contoh [ilustratif]:** Explainer 8 menit: kurva menunjukkan menit 3–4 cut cepat tapi info baru nol — diperbaiki dengan bukti baru, bukan cut tambahan.
+- **Kaitan use case:** Semua case; paling menentukan di 03 explainer, 04 dokumenter, 15 audit retensi.
+
 ## Sumber dan batas klaim
 
 - Tutorial 02: "The ONLY 5 Editing Secrets You Need to Tell Any Story" —

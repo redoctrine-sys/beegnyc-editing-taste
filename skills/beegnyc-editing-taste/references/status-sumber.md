@@ -1,6 +1,6 @@
 # Status sumber — satu-satunya sumber kebenaran
 
-File ini adalah **satu-satunya tempat status verifikasi 22 sumber dinyatakan**.
+File ini adalah **satu-satunya tempat status verifikasi 22 sumber tutorial dan sumber pengayaan LF dinyatakan**.
 README, skill utama, dan skill per tutorial tidak menyatakan status sendiri;
 mereka hanya menunjuk ke baris sumbernya di tabel ini. Bila ada perbedaan
 antara file lain dan file ini, file ini yang menang dan file lain yang
@@ -58,6 +58,48 @@ bertanda **[hati-hati]** dan jangan jadikan alasan menolak aturan kuat.
 | 20 | `cek_live_chrome_pc` | Hati-hati | **tidak terbaca.** Tercatat 2026-12-22 dari cek Chrome PC: contact sheet, viewer figure-out. Fetch ulang hanya mengonfirmasi judul, catatan relaunch, dan nama file video; isi video tidak terbaca. Rincian metode [sintesis]. |
 | 21 | `cek_live_chrome_pc` | Hati-hati | **tidak terbaca.** Tercatat 2026-12-22 dari cek Chrome PC: style replicating context profile. Fetch ulang hanya mengonfirmasi nama file video dan heading profil; isi video/profil tidak terbaca. Template [sintesis]. |
 | 22 | `cek_live_chrome_pc` | Hati-hati | **tidak terbaca.** Tercatat 2026-12-22 dari cek Chrome PC. Fetch ulang hanya memuat judul "Whop 2b video breakdown" dan file "Behind the Scenes of the Warp Ad Project.mp4"; tidak ada teks milestone/counter/$2B terbaca. "2b" label sumber, bukan klaim $2B; Whop ≠ Warp sampai terbukti. Teknik milestone [sintesis]. |
+
+## Tabel status pengayaan LF (di luar 22 tutorial)
+
+Sumber pengayaan untuk add-on `long-form-documentary/`, pendalaman case,
+dan pengayaan skill 01–22. Risetnya campuran ringkasan video, artikel,
+format teramati, snippet/mirror X, dan hipotesis vendor/SEO. Kriteria
+tingkat LF: sumber bernama yang isinya terbaca/terringkas riset =
+Hati-hati; format teramati tanpa isi, materi vendor, hipotesis SEO, dan
+snippet engagement = Bukan dasar aturan. Belum ada sumber LF yang
+ditonton/dibaca ulang penuh oleh penyusun add-on, jadi tidak ada baris
+LF yang berstatus Kuat; label "terbaca via riset" berarti terbaca oleh
+riset pengayaan, belum diverifikasi ulang. Angka views dari riset tidak
+dikutip sebagai bukti kualitas. URL yang tidak terverifikasi tidak
+dikarang; URL yang tertulis di add-on adalah URL dari riset, belum
+dicek ulang.
+
+| Kode | Sumber | Tingkat | Bukti / batas yang mengikat |
+|---|---|---|---|
+| LF-01 | Every Frame a Painting, editor thinks/feels | Hati-hati | **ringkasan riset.** Prinsip hold sesudah beat besar; rincian contoh video tidak dikutip. |
+| LF-02 | StudioBinder, pacing | Hati-hati | **ringkasan riset.** Baseline ASL/deviasi/hold-frame-berubah sebagai prinsip; angka ASL spesifik tidak dikutip. |
+| LF-03 | This Guy Edits (Pearlman phrasing) | Hati-hati | **ringkasan riset.** Timing/pacing/trajectory; atribusi teori ke Pearlman lewat ringkasan, bukan teks primer. |
+| LF-04 | Film Editing Pro, sound | Hati-hati | **ringkasan riset.** Urutan lapisan bunyi sebagai prinsip kerja. |
+| LF-05 | Johnny Harris, maps | Hati-hati | **ringkasan riset.** Satu kalimat satu gerakan kamera, label terpin. |
+| LF-06 | Epic History/Kings and Generals/Historia Civilis/Fall of Civilizations | Bukan dasar aturan | Format long-form teramati; URL spesifik sebagian tidak terverifikasi. Bukti format saja, bukan aturan/angka. |
+| LF-07 | Kevin Tabares, blog dokumenter YouTube | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel).** Metode ukur referensi/pace kurva/gambar per baris VO. |
+| LF-08 | Mario Joos, retention | Hati-hati | Ringkasan riset sumber bernama, tanpa URL terverifikasi. Hipotesis kerja pacing=laju info baru; uji sendiri, jangan kutip sebagai temuan terukur. |
+| LF-09 | Scenopia Orient/Prove/Move | Hati-hati | Ringkasan riset sumber bernama, tanpa URL terverifikasi. Kerangka fungsi segmen sebagai hipotesis kerja. |
+| LF-10 | Ken Burns/Craig Mellish, ProVideo Coalition | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel primer wawancara).** Radio cut, musik hari pertama, breath, equivalents, reel 20–25 mnt adalah praktik yang dilaporkan, bukan hukum. |
+| LF-11 | FRONTLINE/Steve Audette, ProVideo Coalition | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel primer wawancara).** Haiku narration, orientasi cepat. |
+| LF-12 | Chimp Crazy editing, No Film School | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel).** Cliffhanger dikunci awal, peaks/valleys. |
+| LF-13 | No Film School, pacing | Hati-hati | Ringkasan riset, URL spesifik tidak terverifikasi. Variasi pace beralasan. |
+| LF-14 | Murch Rule of Six, Berkeley blog | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel).** Urutan prioritas dipakai; bobot persen retoris, bukan empiris, jangan dikutip sebagai data. |
+| LF-15 | Gibney/Volante, sound | Hati-hati | Ringkasan riset tanpa URL spesifik. Silence, real vs dreamlike sebagai prinsip. |
+| LF-16 | Albrechtsen, sonic research | Hati-hati | Ringkasan riset. Riset bunyi sejak awal. |
+| LF-17 | Barrett-Garnier, spotting sheet | Hati-hati | Ringkasan riset. Spotting sheet, uji tanpa musik. |
+| LF-18 | Nieman Lab, Vox Borders | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel).** Humanize lines peta. |
+| LF-19 | openCanviz, map | Bukan dasar aturan | Materi vendor. Satu peta satu pertanyaan/label=diucapkan/zoom bertahap adalah hipotesis uji. |
+| LF-20 | SEO retention stacked loops/rehook | Bukan dasar aturan | Hipotesis SEO, bukan bukti. Jangan jadikan gerbang interval. |
+| LF-21 | X beegnyc bookmark>>like | Bukan dasar aturan | Snippet/mirror saja, X tidak terindeks baik. Sinyal kualitatif, bukan angka engagement. |
+| LF-22 | Lad agentic editing, mirror rattibha | Hati-hati | **mirror/snippet.** Metode catatan→aturan angka; angka konteks iklan (mis. gap 0,45) tidak diimpor mentah ke konteks lain. |
+| LF-23 | Red5 motif | — | Sudah baris 19 di tabel 01–22; tidak diduplikasi. |
+| LF-24 | Sam Ellis, seri peta Vox (Storybench) | Hati-hati | **terbaca via riset, belum diverifikasi ulang (artikel).** Toggle peta↔darat; batas durasi peta saja adalah laporan praktik, bukan angka hukum. |
 
 ## Cara menaikkan status
 

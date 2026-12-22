@@ -63,3 +63,15 @@ risikonya; jangan menggabungkan dua struktur beat sekaligus. Catat pilihan
 utama, overlay, dan alasan what-breaks di
 [`templates/decision-log.md`](../../templates/decision-log.md).
 
+## Pengayaan case [sintesis; status sumber di registry LF]
+
+Sumber hanya dirujuk kodenya; tingkat/izin pakai di registry
+[`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md)
+baris LF. Angka [usulan uji], bukan gerbang.
+
+- **Sumber baru relevan:** LF-02 baseline/deviasi; LF-15 real/dreamlike; LF-01 hold hero.
+- **Workflow tambahan:** Baseline dunia produk ditetapkan (lingkungan muted), hero shot adalah deviasi warna/pace yang di-hold. Register dreamlike hanya untuk rasa yang dijanjikan, kembali ke real untuk bukti produk.
+- **Angka uji [usulan uji]:** Satu-dua hue pop; hold hero 0,5–1 dtk sesudah kontak/reveal; ASL iklan diukur dari referensi sekelas, bukan diimpor dari short.
+- **Anti-pattern tambahan:** Semua shot hero sampai tidak ada puncak; grade dreamlike menutupi wujud produk asli.
+- **Contoh [ilustratif]:** Pasar ramai muted → produk merah masuk, pace melambat, hold → tangan memakai produk (real) → logo.
+- **Kaitan skill:** Skill 01, 07, 08, 11, 22 bila ada angka.
