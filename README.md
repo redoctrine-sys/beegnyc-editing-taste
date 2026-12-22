@@ -156,7 +156,7 @@ Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap
 
 ## Kejujuran sumber
 
-Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24, TC-01…TC-33, dan DP-01…DP-55) hanya
+Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24, TC-01…TC-33, dan DP-01…DP-57) hanya
 dinyatakan di
 [`skills/beegnyc-editing-taste/references/status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md).
 Bila file lain berbeda dari file itu, file itu yang menang. Kedalaman skill
