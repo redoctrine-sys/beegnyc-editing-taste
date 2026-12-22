@@ -19,7 +19,7 @@ sumbernya di registry itu. Butir tanpa sumber tutorial ditandai
 
 ## Cara pakai dan presedensi
 
-Urutan baca agent baru: README repo → skill utama ini → `references/status-sumber.md`
+Urutan baca agent baru: `references/mulai-cepat.md` (5 menit) → contoh paling mirip di `references/contoh-tugas-nyata.md` → skill utama ini → `references/status-sumber.md`
 untuk status sumber (satu-satunya sumber kebenaran) → skill per tutorial hanya untuk topik yang sedang dikerjakan →
 `templates/decision-log.md` saat mencatat keputusan. Tidak perlu membaca 22 skill
 sekaligus.
@@ -258,6 +258,14 @@ Aturan harmoni dan campuran:
   Yang berbalik hanya pembawa informasi — setiap informasi VO wajib punya
   padanan visual/label [05]. Audio mix tidak berubah.
 
+## Sub-beat demo dan grade layar↔manusia
+
+Rincian operasional ada di `references/mulai-cepat.md`: demo selalu dipecah
+keadaan awal → satu aksi → perubahan terlihat → makna → jembatan; grade
+layar↔manusia mengunci warna UI bermakna, menyamakan brightness dulu, pop
+satu sisi per beat, grain hanya di footage manusia. Jangan menebak dua hal
+ini dari prinsip umum — pakai rincian itu.
+
 ## Penonton bisu, VO, dan screen recording **[opini editor]**
 
 Bila kebanyakan penonton bisu, pembawa informasi berbalik: beat wajib
@@ -286,8 +294,8 @@ Resep video pendek ber-VO + screen recording + footage manusia **[opini editor, 
 9. SFX seperlunya: click UI, riser menuju proof, **satu impact besar di pendaratan proof** (bukan di payoff) [12, 14]; payoff ditutup ring out/hening, bukan impact kedua.
 10. QC: mute test, audio-only, SFX-only, small-screen; catat keputusan besar di decision log.
 
-Anggaran kata VO **[usulan uji]**: ±130–150 kata per menit bicara tenang,
-jadi video 60 detik ≈ 110–140 kata sesudah jeda hening/reveal dikurangkan;
+Anggaran kata VO **[usulan uji]**: ±±120 kata per 60 detik bicara tenang,
+jadi video 60 detik ≈ ±120 kata sesudah jeda hening/reveal dikurangkan;
 tulis di bawah itu, gambar dan label memikul sisanya. Caption vs label:
 label pendek adalah pembawa beat untuk penonton bisu; caption penuh hanya
 bila distribusi/aksesibilitas menuntutnya, dan bila keduanya tampil label

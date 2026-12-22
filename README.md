@@ -9,6 +9,9 @@ apakah sebuah cut benar-benar bekerja.
 
 ## Cara pakai
 
+0. Baca `skills/beegnyc-editing-taste/references/mulai-cepat.md` (5 menit:
+   default, gejala→tindakan, sub-beat demo, checklist 1 halaman), lalu
+   `references/contoh-tugas-nyata.md` contoh paling mirip tugasmu.
 1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — urutan baca,
    routing tugas, glosarium, workflow, dan QC ada di sana.
 2. Cek status sumber di
@@ -27,6 +30,8 @@ apakah sebuah cut benar-benar bekerja.
   sumber kebenaran status verifikasi** 22 sumber dan izin pakainya.
 - `skills/beegnyc-editing-taste/references/22-tutorial.md` — daftar sumber,
   link, timestamp momen, dan isi ringkas yang tercatat.
+- `skills/beegnyc-editing-taste/references/mulai-cepat.md` — mulai cepat 5 menit.
+- `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 4 contoh tugas utuh.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
 
 ## Peta 22 skill per tutorial (01–22)

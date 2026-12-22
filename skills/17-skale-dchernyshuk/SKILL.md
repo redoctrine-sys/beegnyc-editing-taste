@@ -191,4 +191,4 @@ Produk buatan: aplikasi yang mengubah foto struk jadi tabel pengeluaran.
 
 ## Anggaran 60 detik [usulan uji]
 
-Penskalakan anggaran 30 detik di atas, bukan dari tutorial: Drop 0–4, Reveal+Name 4–9, Pain 9–18, Demo 18–42, Proof 42–52, CTA+Payoff 52–60. Uji di footage sendiri; demo boleh meminjam dari pain, proof tidak boleh dipotong sebelum terbaca.
+Anggaran kanonik repo (sama dengan Contoh 1 di references/contoh-tugas-nyata.md; bila beda, tabel ini yang menang): Drop 0–3, Reveal 3–7, Name 7–10, Pain 10–18, Demo 18–38, Proof 38–48, CTA 48–53, Payoff 53–60. Bukan dari tutorial. Demo boleh meminjam dari pain, proof tidak boleh dipotong sebelum terbaca, CTA tidak boleh meminjam dari payoff.
