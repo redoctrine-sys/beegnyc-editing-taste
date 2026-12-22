@@ -1,6 +1,6 @@
 ---
 name: tree-case-model-video
-description: Add-on memilih model/jenis video dan urutan skill editing 01–22 inti/pendukung/hindari + root skill 23–36 direfer per case per case.
+description: Add-on memilih model/jenis video dan urutan skill editing 01–22 inti/pendukung/hindari + root skill 23–38 direfer per case.
 ---
 
 # Tree case model video — folder add-on
@@ -26,7 +26,7 @@ ke jenis video.
   - *Pendukung* — dibuka bila gejala spesifik muncul.
   - *Hindari* — jangan dipakai di case ini, atau hanya sebagai uji terbatas
     (alasan ditulis).
-- **Celah ditutup sebagian 2026-12-22:** root skill 23–36 ditambah dari riset YouTube/X/artikel dan direfer tiap case (multicam case 09→skill 28, dialog case 10→skill 31, peta case 05→32, seri case 13→33, dst). Status sumber TC di registry; rincian [sintesis/opini editor] kecuali definisi resmi platform.
+- **Celah ditutup sebagian 2026-12-22:** root skill 23–38 ditambah dari riset YouTube/X/artikel dan direfer tiap case (multicam case 09→skill 28, dialog case 10→skill 31, peta case 05→32, seri case 13→33, dst). Status sumber TC di registry; rincian [sintesis/opini editor] kecuali definisi resmi platform.
 - Tiap case punya bagian **Pengayaan case** (sumber LF, workflow, angka
   uji, anti-pattern, contoh, kaitan skill). Long-form documentary
   **masuk folder ini dan dibagi per model video**, bukan folder root
@@ -84,10 +84,14 @@ Mulai: apa yang video ini LAKUKAN untuk penonton?
 │   ├─ Video pendek vertikal, retensi detik demi detik .... Case 11 Short vertical
 │   └─ Berpuncak pada satu angka nyata ..................... Case 12 Milestone/angka
 │
-└─ F. Tugasnya BUKAN membuat video baru dari nol?
-    ├─ Meniru/melanjutkan gaya yang sudah ada .............. Case 13 Style replication
-    ├─ Memahami kenapa referensi bekerja ................... Case 14 Audit referensi
-    └─ Video sendiri bocor di tengah ....................... Case 15 Audit retensi
+├─ F. Tugasnya BUKAN membuat video baru dari nol?
+│   ├─ Meniru/melanjutkan gaya yang sudah ada .............. Case 13 Style replication
+│   ├─ Memahami kenapa referensi bekerja ................... Case 14 Audit referensi
+│   └─ Video sendiri bocor di tengah ....................... Case 15 Audit retensi
+│
+└─ G. Cara produksinya yang jadi masalah?
+    ├─ Agent/AI mengedit, rasa tak konsisten ............... Case 18 Agentic/taste model (overlay genre)
+    └─ Siaran panjang dipotong jadi klip ................... Case 19 Live stream repurpose
 ```
 
 **Bila dua cabang cocok:** pilih case dengan pembawa informasi utama
@@ -129,6 +133,8 @@ map, lalu catat di decision log bahwa jenis video ini belum punya case.
 15. [Case 15 — Audit retensi video sendiri (hook kuat, tengah bocor)](cases/15-audit-retensi.md)
 16. [Case 16 — Motion graphics / data explainer (AI atau kode)](cases/16-motion-graphics-data.md)
 17. [Case 17 — Sinematik mood (lanskap, rasa kagum, tanpa VO)](cases/17-sinematik-mood.md)
+18. [Case 18 — Agentic editing / taste model (overlay workflow)](cases/18-agentic-editing-taste-model.md)
+19. [Case 19 — Live stream / webinar repurpose](cases/19-live-stream-repurpose.md)
 
 ## Cara memakai folder ini
 

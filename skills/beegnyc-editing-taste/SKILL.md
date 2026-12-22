@@ -40,7 +40,7 @@ tidak pernah mengalahkan aturan kuat; (5) bila tugas bergantung pada sumber lema
 campuran, pakai decision tree di `../../tree-case-model-video/README.md`
 (case: launch/demo, iklan, explainer VO, dokumenter, map/timeline,
 montage, vlog, tutorial, musik, wawancara, short vertical, milestone,
-style replication, audit). Ia memetakan skill 01–22 menjadi
+style replication, audit, agentic/taste model, live repurpose). Ia memetakan skill 01–22 + root 23–38 menjadi
 inti/pendukung/hindari per case **[opini editor]**, tidak menggantikan
 routing di bawah, dan tidak menyatakan status sumber (itu tetap di
 `references/status-sumber.md`). Tiap case punya bagian pengayaan
@@ -62,6 +62,7 @@ Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 | Sound design | 14 hierarki/kontras → 12 palet → 13 pad/key [hati-hati], 15 radio edit/bus/panning [hati-hati], 16 hipotesis (bukan dasar aturan) |
 | Rasa/taste dan retensi | 18, 19 prinsip rasa [hati-hati] |
 | Audit referensi/breakdown | 20 contact sheet → 21 profil gaya → 22 milestone/counter [hati-hati] |
+| Agentic editing / taste model | 37 taste model → 21 profil gaya → 20 contact sheet → 38 audit sumber (case 18 overlay genre) |
 
 ## Kerangka baku 22 skill
 
@@ -323,7 +324,7 @@ banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
 Sumber pengayaan (YouTube/artikel/X) hanya dirujuk kodenya LF-01…LF-24;
 tingkat dan izin pakainya hanya di `references/status-sumber.md` —
 bagian ini tidak menyatakan tingkat sumber apa pun. Tiap skill 01–22
-dan tiap case 01–17 punya
+dan tiap case 01–19 punya
 bagian pengayaan sendiri; bagian ini hanya peta prinsip bersama.
 
 Prinsip bersama [sintesis]:
@@ -403,6 +404,6 @@ Untuk video penting, catat keputusan besar dengan template
 `templates/decision-log.md`: beat, dua sisi cut, alasan, what-breaks, contoh
 visual, contoh audio, dan sumber tutorial beserta status verifikasinya.
 
-## Root skill 23–36 (pengayaan tree case 2026-12-22)
+## Root skill 23–38 (pengayaan tree case 2026-12-22)
 
-Selain 22 skill per tutorial, ada root skill 23–36 hasil riset YouTube/X/artikel, direfer per case di `../../tree-case-model-video/cases/`: 23 miskonsepsi, 24 beban kognitif, 25 kongruensi gerak data, 26 forensik retensi, 27 protokol ukur, 28 performance multicam, 29 shoot-to-edit, 30 constraint vlog, 31 dialogue clip, 32 map grammar, 33 series style guide, 34 silence ambient, 35 counter angka, 36 evidence-first documentary. Pilih case dulu di tree, lalu buka root skill yang direfer case itu. Status sumber TC hanya di registry.
+Selain 22 skill per tutorial, ada root skill 23–38 hasil riset YouTube/X/artikel, direfer per case di `../../tree-case-model-video/cases/`: 23 miskonsepsi, 24 beban kognitif, 25 kongruensi gerak data, 26 forensik retensi, 27 protokol ukur, 28 performance multicam, 29 shoot-to-edit, 30 constraint vlog, 31 dialogue clip, 32 map grammar, 33 series style guide, 34 silence ambient, 35 counter angka, 36 evidence-first documentary, 37 taste-model agentic editing (P0), 38 audit sumber engagement (P0). Pilih case dulu di tree, lalu buka root skill yang direfer case itu. Status sumber TC hanya di registry.

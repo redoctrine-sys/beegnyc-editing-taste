@@ -112,7 +112,7 @@ dicek ulang.
 
 ## Tabel status pengayaan tree case TC (2026-12-22)
 
-Riset paralel YouTube/X/artikel untuk tree case 01–17 + root skill 23–36.
+Riset paralel YouTube/X/artikel untuk tree case 01–19 + root skill 23–38.
 X langsung tidak terindeks baik di semua jalur; angka X hanya dari studi/
 mirror/snippet sekunder. Engagement dicatat apa adanya, tidak membuktikan
 sebab-akibat teknik. Kriteria sama LF: isi terbaca sumber bernama =
@@ -154,3 +154,4 @@ tetap diuji.
 | TC-30 | Kraig Adams/Brandon Li/Daniel Schiffer | Hati-hati | Bukti format + wawancara primer lama; statistik pihak ketiga. |
 | TC-31 | SkillMD milestone reveal + ChatCut counter | Hati-hati | Terbaca; mekanika prosedural, contoh teruji render penulisnya. |
 | TC-32 | MrBeast milestone Know Your Meme + counting snippet | Bukan dasar aturan | Snippet belum terverifikasi; prinsip peran penonton sintesis. |
+| TC-33 | Audit X 2026-12-22: taste model / agentic editing | Bukan dasar aturan | Audit pencarian X: di hasil yang terjangkau (snippet/mirror), taste model untuk agentic editing tampak dominan (agent belajar tutorial/referensi, menyimpan keputusan sebagai skill, revisi pass demi pass); frasa literal "tree case model video" tidak ditemukan di hasil itu — tree case adalah routing internal [sintesis/opini editor], bukan istilah yang terbukti dari sumber. Snippet/engagement X saja; tidak membuktikan teknik bekerja, rincian skill 37/38 dan case 18 adalah sintesis kita. |

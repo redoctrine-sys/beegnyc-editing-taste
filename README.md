@@ -35,7 +35,7 @@ apakah sebuah cut benar-benar bekerja.
 ## Isi
 
 - `tree-case-model-video/` — **folder add-on di root**: `README.md` berisi
-  intake + decision tree, dan `cases/01-…` sampai `cases/17-…` berisi
+  intake + decision tree, dan `cases/01-…` sampai `cases/19-…` berisi
   pendalaman tiap case model video (varian, beat map, decision tree mini,
   angka uji, anti-pattern, checklist, latihan) beserta urutan skill 01–22
   inti/pendukung/hindari. Long-form documentary masuk folder ini dibagi
@@ -50,7 +50,7 @@ apakah sebuah cut benar-benar bekerja.
 - `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 4 contoh tugas utuh.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
 
-## Tree case model video (17 case)
+## Tree case model video (19 case)
 
 Folder [`tree-case-model-video/`](tree-case-model-video/README.md) di root, sejajar README, `skills/`, dan `templates/`. Jalankan decision tree di README folder itu, lalu buka satu file case:
 
@@ -73,6 +73,8 @@ Folder [`tree-case-model-video/`](tree-case-model-video/README.md) di root, seja
 | [15 — Audit retensi](tree-case-model-video/cases/15-audit-retensi.md) | Hook kuat, tengah bocor | Lihat varian, beat map, dan checklist di file case |
 | [16 — Motion graphics/data](tree-case-model-video/cases/16-motion-graphics-data.md) | Grafik/angka digerakkan kode/AI | Lihat varian, beat map, dan checklist di file case |
 | [17 — Sinematik mood](tree-case-model-video/cases/17-sinematik-mood.md) | Rasa kagum tanpa VO | Lihat varian, beat map, dan checklist di file case |
+| [18 — Agentic editing / taste model](tree-case-model-video/cases/18-agentic-editing-taste-model.md) | Workflow agent mengedit, manusia menilai; overlay case genre | Taste model berversi + QC per pass |
+| [19 — Live stream repurpose](tree-case-model-video/cases/19-live-stream-repurpose.md) | Siaran panjang jadi klip berintegritas | Momen bertimestamp + klip + caption |
 
 ## Pengayaan long-form dan lintas-format
 
@@ -81,7 +83,7 @@ Riset long-form **tidak lagi folder root terpisah**: ia masuk
 sesuai model video — dokumenter case 04, map case 05, explainer panjang
 overlay case 03, seri overlay case 13, ukur referensi case 14 — plus
 prinsip lintas-format. Pengayaan yang sama diterapkan per file: **tiap skill
-01–22** punya bagian "Pengayaan lintas use case" dan **tiap case 01–17**
+01–22** punya bagian "Pengayaan lintas use case" dan **tiap case 01–19**
 punya bagian "Pengayaan case" — sumber LF relevan, workflow tambahan,
 angka uji [usulan], anti-pattern, contoh, dan kaitan case/skill. Skill
 utama memuat peta prinsip bersamanya. Status tiap sumber LF (LF-01…LF-24)
@@ -127,9 +129,9 @@ tabel ini sengaja tidak mengulanginya agar tidak ada dua versi status.
 | [21 — GTA Style Profile](skills/21-gta-video-breakdown/SKILL.md) | Profil konteks gaya tertulis (cut, kamera, warna, bunyi, teks, larangan) agar gaya bisa direproduksi editor/agent lain | Seri bergaya tetap; delegasi ke editor/agent lain; gaya hanya hidup di kepala satu orang | Seri mingguan yang produksinya bergantian tangan: profil satu halaman ditempel sebagai prompt sebelum edit | Profil gaya ≤1 halaman berisi keputusan yang bisa dilanggar + hasil uji buta (potongan baru dikenali satu dunia) |
 | [22 — Whop 2b (label sumber) Milestone](skills/22-whop-2b-video-breakdown/SKILL.md) | Membangun ketegangan menuju satu angka milestone: counter naik ber-beat, pendekatan diperlambat, angka akhir di-hold sebagai payoff | Video berpuncak pada satu angka nyata dan terbukti yang bermakna bagi penonton | Video pencapaian 100 ribu pengguna: counter mulai sebelum target, melambat di pendekatan terakhir, angka akhir ditahan bersih satu frame | Urutan frame milestone (jarak → pendekatan → sentuhan + hold) + angka terbukti beserta makna satu kalimatnya |
 
-## Root skill pengayaan tree case (23–36)
+## Root skill pengayaan tree case (23–38)
 
-Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–17 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC hanya di registry.
+Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–19 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC hanya di registry.
 
 | Skill | Fungsi | Use case |
 |---|---|---|
@@ -147,10 +149,12 @@ Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap
 | [34-silence-ambient-mood](skills/34-silence-ambient-mood/SKILL.md) | Root skill pengayaan tree case: silence ambient mood | Direfer case terkait di tree-case |
 | [35-angka-bergerak-counter](skills/35-angka-bergerak-counter/SKILL.md) | Root skill pengayaan tree case: angka bergerak counter | Direfer case terkait di tree-case |
 | [36-evidence-first-documentary](skills/36-evidence-first-documentary/SKILL.md) | Root skill pengayaan tree case: evidence first documentary | Direfer case terkait di tree-case |
+| [37-taste-model-agentic-editing](skills/37-taste-model-agentic-editing/SKILL.md) | **P0** taste model untuk agentic editing: kontras→aturan terukur→loop QC | Case 18 + overlay semua case |
+| [38-audit-sumber-engagement](skills/38-audit-sumber-engagement/SKILL.md) | **P0** audit sumber YouTube/X/artikel sebelum jadi aturan | Case 14/15/18, gerbang pengayaan |
 
 ## Kejujuran sumber
 
-Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24 dan TC-01…TC-32) hanya
+Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24 dan TC-01…TC-33) hanya
 dinyatakan di
 [`skills/beegnyc-editing-taste/references/status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md).
 Bila file lain berbeda dari file itu, file itu yang menang. Kedalaman skill
