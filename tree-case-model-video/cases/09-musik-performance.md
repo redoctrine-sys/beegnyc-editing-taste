@@ -77,3 +77,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Cut di tiap beat sampai metronom; visual melawan dinamika lagu; efek menutupi performance.
 - **Contoh [ilustratif]:** Verse tenang hold performer → chorus aksen gerak → bridge napas close-up → final chorus payoff visual.
 - **Kaitan skill:** Skill 02, 08, 13, 01.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 28](../../skills/28-performance-restraint-multicam/SKILL.md), [skill 33](../../skills/33-series-style-guide/SKILL.md). Performance restraint/multicam (28): grammar dipilih dulu, sinkron gerbang awal-tengah-akhir, cut frasa/downbeat/bar, solo ditahan, board+room mic, identitas dari pengurangan. Celah multicam existing kini punya rumah root.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

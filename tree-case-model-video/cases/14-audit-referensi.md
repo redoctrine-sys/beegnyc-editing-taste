@@ -89,3 +89,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 4. Ulangi format berbeda (dokumenter wawancara vs video peta). Aturan
    muncul di keduanya baru calon aturan; sisanya [opini editor].
 Isian: [`../worksheet-long-form.md`](../worksheet-long-form.md) bagian 4.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 27](../../skills/27-protokol-ukur-referensi/SKILL.md), [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md). Protokol ukur (27): aturan hitung tertulis, distribusi bukan ASL saja, profil sekuensial, uji diskriminan ≥2 seformat+1 pembeda, engagement dicatat bertanggal tanpa klaim sebab, audit video bernama pertanyaan sempit.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

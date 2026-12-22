@@ -76,3 +76,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Counter tanpa taruhan; angka tanpa bukti/makna; CTA memotong payoff.
 - **Contoh [ilustratif]:** Jarak → usaha/valley → pendekatan melambat → sentuhan+hold → makna bagi penonton.
 - **Kaitan skill:** Skill 22, 05, 17, 18.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md), [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md). Counter mechanics (35): no-source-no-clip, tabular+reserve width+rollover check, ease-out dari kebutuhan baca, overshoot dilarang angka serius/digit, partikel seam 0 piksel terukur, penonton diberi peran/reaksi manusia.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

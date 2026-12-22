@@ -76,3 +76,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Hold mati tanpa perubahan; semua shot slow-motion; pad menutupi semua hening.
 - **Contoh [ilustratif]:** Lanskap fajar hold cahaya berubah → aksen burung lepas → hening → variasi tema senja.
 - **Kaitan skill:** Skill 13, 11, 04, 19 motif, 01.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 34](../../skills/34-silence-ambient-mood/SKILL.md), [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md). Silence/ambient (34): taksonomi hening berjenis di spotting, kelelahan telinga, ambience penggerak waktu, intake use-case penonton, mini-film dalam film, objek→aksi→urutan, cue sheet, silent-cut test.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

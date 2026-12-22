@@ -75,3 +75,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Semua shot hero sampai tidak ada puncak; grade dreamlike menutupi wujud produk asli.
 - **Contoh [ilustratif]:** Pasar ramai muted → produk merah masuk, pace melambat, hold → tangan memakai produk (real) → logo.
 - **Kaitan skill:** Skill 01, 07, 08, 11, 22 bila ada angka.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). ABCD checklist QC: Attention, Branding early-often-richly, Connection, Direction CTA diucapkan+ditampilkan; bobot per objektif. Jam TikTok resmi (dicek riset 2026-12-22, angka platform kedaluwarsa): proposisi ≤3 dtk, hook ≤6 dtk, 3–5 kreatif benar-benar berbeda per ad group, refresh fatigue — satu iklan satu varian terencana. Dua rezim hero: paid YouTube brand dini vs feed-native produk ditunda ±1,5 dtk (hook orang/tekstur, hero ditahan ≥1,2 dtk). Edit handles: plate bersih, stem audio, ruang swap copy untuk 6–12 varian. Tekstur pour/swipe sebagai SFX+dwell.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

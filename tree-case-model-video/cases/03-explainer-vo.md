@@ -91,3 +91,9 @@ diperkecil — radio cut, beat Orient/Prove/Move [LF-09], haiku narration
 [LF-11], gambar per baris VO [LF-07], kurva info-baru [LF-08] — tanpa
 arsip/wawancara wajib. Segmen peta/grafik mengikuti case 05/16. Isian
 [`../worksheet-long-form.md`](../worksheet-long-form.md).
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md), [skill 36](../../skills/36-evidence-first-documentary/SKILL.md). Miskonsepsi dulu (skill 23): keyakinan salah→kontradiksi→pertanyaan. Beban kognitif (24): coherence gerbang potong, pre-training komponen, temporal contiguity visual menembak pada kata kunci. Source sheet per baris VO + cek visual sesudah storyboard/render. A/B plot untuk teknis >1 chapter.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

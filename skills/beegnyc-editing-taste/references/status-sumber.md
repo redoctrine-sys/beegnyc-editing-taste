@@ -1,6 +1,6 @@
 # Status sumber — satu-satunya sumber kebenaran
 
-File ini adalah **satu-satunya tempat status verifikasi 22 sumber tutorial dan sumber pengayaan LF dinyatakan**.
+File ini adalah **satu-satunya tempat status verifikasi 22 sumber tutorial dan sumber pengayaan LF/TC dinyatakan**.
 README, skill utama, dan skill per tutorial tidak menyatakan status sendiri;
 mereka hanya menunjuk ke baris sumbernya di tabel ini. Bila ada perbedaan
 antara file lain dan file ini, file ini yang menang dan file lain yang
@@ -109,3 +109,48 @@ dicek ulang.
 3. Ubah baris sumber itu di tabel ini saja: kode baru, bukti, tanggal cek.
 4. Sesudah itu sesuaikan tag **[hati-hati]** di skill terkait. Jangan
    menaikkan tag sebelum tabel ini berubah.
+
+## Tabel status pengayaan tree case TC (2026-12-22)
+
+Riset paralel YouTube/X/artikel untuk tree case 01–17 + root skill 23–36.
+X langsung tidak terindeks baik di semua jalur; angka X hanya dari studi/
+mirror/snippet sekunder. Engagement dicatat apa adanya, tidak membuktikan
+sebab-akibat teknik. Kriteria sama LF: isi terbaca sumber bernama =
+Hati-hati; snippet/vendor/SEO/format teramati = Bukan dasar aturan;
+riset peer-reviewed/resmi platform dicatat apa adanya, transfer konteks
+tetap diuji.
+
+| Kode | Sumber | Tingkat | Bukti / batas |
+|---|---|---|---|
+| TC-01 | Refs/ShipLoud/posts.design, studi launch film 252–1.952 film X+YouTube | Hati-hati | Artikel terbaca; norma deskripsi sampel, bukan resep; pace tak membedakan views menurut ShipLoud. Angka views Apple klaim artikel. |
+| TC-02 | Google ABCD + TikTok Ads creative best practices (resmi) | Hati-hati | Halaman resmi terbaca; klaim lift Google/Kantar riset platform sendiri. Angka platform kedaluwarsa, cek tanggal. |
+| TC-03 | Kurzgesagt research/factchecking (Medium primer) | Hati-hati | Praktik kreator sendiri; bukan bukti kausal retensi. |
+| TC-04 | Veritasium wawancara + sintesis sekunder | Hati-hati | Wawancara kreator; rumus M/Q→E/A-B kerangka uji. Ringkasan pihak ketiga bukan dasar aturan. |
+| TC-05 | Mayer, instructional video principles (riset) | Hati-hati | Artikel riset primer; transfer ke hiburan diuji. |
+| TC-06 | Guo/Kim/Rubin 2014, video production engagement edX | Hati-hati | Peer-reviewed 6,9 jt sesi MOOC; bukan YouTube hiburan. |
+| TC-07 | Screen recording editing guides (vendor) | Bukan dasar aturan | Praktik vendor; action envelope hipotesis uji. |
+| TC-08 | Fireship format + chapters resmi via sekunder | Bukan dasar aturan | Objek engagement tinggi, analisis pihak ketiga; aturan chapter rujuk Help resmi. |
+| TC-09 | Heer & Robertson 2007 animated transitions | Hati-hati | Peer-reviewed eksperimen terkontrol; staging preferensi > akurasi. |
+| TC-10 | Kineticharts IEEE TVCG 2022 + FT bar chart race + 3Blue1Brown ringkasan | Hati-hati | Peer-reviewed afek; objek referensi diukur sendiri; angka sekunder. |
+| TC-11 | Salt/Bordwell Cinemetrics | Hati-hati | Metode primer ASL/distribusi; bukan aturan YouTube. |
+| TC-12 | Every Frame a Painting video spesifik | Hati-hati | Objek audit engagement terlihat di listing; bukan bukti sebab. |
+| TC-13 | YouTube Help retention key moments + content analytics | Hati-hati | Definisi resmi platform; angka laporan bukan target universal. |
+| TC-14 | Galloway retention + kurva sekunder/vendor | Bukan dasar aturan | Klaim konsultan/anecdote; taksonomi diagnosis saja. |
+| TC-15 | Watchtower of Turkey + NZ Geographic | Hati-hati | Artikel terbaca; views snippet Vimeo belum terverifikasi langsung. |
+| TC-16 | KOLD/Sam Kolder/Peter McKinnon transkrip | Bukan dasar aturan | Data pihak ketiga/transkrip; bukti format saja. |
+| TC-17 | Ryan Trahan Penny Series, Publish Press | Hati-hati | Artikel+wawancara editor terbaca; angka potret 2022. |
+| TC-18 | Emma Chamberlain/Hayden Hillier-Smith | Bukan dasar aturan | Snippet/wawancara; angka lama, insecure editing definisi operasional sintesis. |
+| TC-19 | NPR Tiny Desk wawancara Maia Stern | Hati-hati | Wawancara primer terbaca; praktik seri itu. |
+| TC-20 | COLORS format + multicam vendor | Bukan dasar aturan | Skala format pihak ketiga; workflow vendor hipotesis uji. |
+| TC-21 | JRE clips analisis/vendor | Bukan dasar aturan | Skala kanal pihak ketiga; durasi produk usulan uji; bukan izin klip. |
+| TC-22 | Walter Murch dialog interview | Hati-hati | Wawancara editor primer, konteks film dialog. |
+| TC-23 | JHagueMedia Thoughty2 16 dokumenter | Hati-hati | Terbaca penuh; klaim data agensi penjual jasa, bukan audit independen. |
+| TC-24 | Leah Boatright/Defunctland/LEMMiNO/BobbyBroccoli | Hati-hati | Wawancara terbaca sebagian; transkrip/statistik pihak ketiga, format teramati. |
+| TC-25 | Tabares/Umbrella map videos guide | Hati-hati | Terbaca penuh; penulis sama LF-07, mengaku belum edit kanal geografi murni klien. |
+| TC-26 | Fireside Cut Vox-style sintesis wawancara | Hati-hati | Sintesis pihak ketiga wawancara Vox (bukti/dokumen/peta berlapis), bukan primer Vox; angka bukti usulan penulis. |
+| TC-27 | Tabares series style guide template | Hati-hati | Terbaca penuh; contoh satu klien terukur. |
+| TC-28 | ReelNinja documenting editing style | Hati-hati | Terbaca penuh; konteks short-form, transfer sintesis. |
+| TC-29 | Krotos silence + EFAP Scorsese via artikel | Hati-hati | Blog vendor terbaca; video EFAP tidak ditonton ulang. |
+| TC-30 | Kraig Adams/Brandon Li/Daniel Schiffer | Hati-hati | Bukti format + wawancara primer lama; statistik pihak ketiga. |
+| TC-31 | SkillMD milestone reveal + ChatCut counter | Hati-hati | Terbaca; mekanika prosedural, contoh teruji render penulisnya. |
+| TC-32 | MrBeast milestone Know Your Meme + counting snippet | Bukan dasar aturan | Snippet belum terverifikasi; prinsip peran penonton sintesis. |

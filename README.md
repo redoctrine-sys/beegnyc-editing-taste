@@ -127,9 +127,30 @@ tabel ini sengaja tidak mengulanginya agar tidak ada dua versi status.
 | [21 — GTA Style Profile](skills/21-gta-video-breakdown/SKILL.md) | Profil konteks gaya tertulis (cut, kamera, warna, bunyi, teks, larangan) agar gaya bisa direproduksi editor/agent lain | Seri bergaya tetap; delegasi ke editor/agent lain; gaya hanya hidup di kepala satu orang | Seri mingguan yang produksinya bergantian tangan: profil satu halaman ditempel sebagai prompt sebelum edit | Profil gaya ≤1 halaman berisi keputusan yang bisa dilanggar + hasil uji buta (potongan baru dikenali satu dunia) |
 | [22 — Whop 2b (label sumber) Milestone](skills/22-whop-2b-video-breakdown/SKILL.md) | Membangun ketegangan menuju satu angka milestone: counter naik ber-beat, pendekatan diperlambat, angka akhir di-hold sebagai payoff | Video berpuncak pada satu angka nyata dan terbukti yang bermakna bagi penonton | Video pencapaian 100 ribu pengguna: counter mulai sebelum target, melambat di pendekatan terakhir, angka akhir ditahan bersih satu frame | Urutan frame milestone (jarak → pendekatan → sentuhan + hold) + angka terbukti beserta makna satu kalimatnya |
 
+## Root skill pengayaan tree case (23–36)
+
+Ditambah 2026-12-22 dari riset YouTube/X/artikel paralel per kelompok case; tiap case 01–17 merefer root skill yang relevan di bagian Pengayaan tree case. Status sumber TC hanya di registry.
+
+| Skill | Fungsi | Use case |
+|---|---|---|
+| [23-miskonsepsi-pertanyaan-dulu](skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md) | Root skill pengayaan tree case: miskonsepsi pertanyaan dulu | Direfer case terkait di tree-case |
+| [24-beban-kognitif-signaling](skills/24-beban-kognitif-signaling/SKILL.md) | Root skill pengayaan tree case: beban kognitif signaling | Direfer case terkait di tree-case |
+| [25-kongruensi-gerak-data](skills/25-kongruensi-gerak-data/SKILL.md) | Root skill pengayaan tree case: kongruensi gerak data | Direfer case terkait di tree-case |
+| [26-forensik-kurva-retensi](skills/26-forensik-kurva-retensi/SKILL.md) | Root skill pengayaan tree case: forensik kurva retensi | Direfer case terkait di tree-case |
+| [27-protokol-ukur-referensi](skills/27-protokol-ukur-referensi/SKILL.md) | Root skill pengayaan tree case: protokol ukur referensi | Direfer case terkait di tree-case |
+| [28-performance-restraint-multicam](skills/28-performance-restraint-multicam/SKILL.md) | Root skill pengayaan tree case: performance restraint multicam | Direfer case terkait di tree-case |
+| [29-shoot-to-edit-continuity](skills/29-shoot-to-edit-continuity/SKILL.md) | Root skill pengayaan tree case: shoot to edit continuity | Direfer case terkait di tree-case |
+| [30-constraint-vlog-mission](skills/30-constraint-vlog-mission/SKILL.md) | Root skill pengayaan tree case: constraint vlog mission | Direfer case terkait di tree-case |
+| [31-dialogue-clip-integrity](skills/31-dialogue-clip-integrity/SKILL.md) | Root skill pengayaan tree case: dialogue clip integrity | Direfer case terkait di tree-case |
+| [32-map-grammar](skills/32-map-grammar/SKILL.md) | Root skill pengayaan tree case: map grammar | Direfer case terkait di tree-case |
+| [33-series-style-guide](skills/33-series-style-guide/SKILL.md) | Root skill pengayaan tree case: series style guide | Direfer case terkait di tree-case |
+| [34-silence-ambient-mood](skills/34-silence-ambient-mood/SKILL.md) | Root skill pengayaan tree case: silence ambient mood | Direfer case terkait di tree-case |
+| [35-angka-bergerak-counter](skills/35-angka-bergerak-counter/SKILL.md) | Root skill pengayaan tree case: angka bergerak counter | Direfer case terkait di tree-case |
+| [36-evidence-first-documentary](skills/36-evidence-first-documentary/SKILL.md) | Root skill pengayaan tree case: evidence first documentary | Direfer case terkait di tree-case |
+
 ## Kejujuran sumber
 
-Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24) hanya
+Status verifikasi, tingkat izin pakai, dan batas klaim tiap sumber (22 tutorial dan pengayaan LF-01…LF-24 dan TC-01…TC-32) hanya
 dinyatakan di
 [`skills/beegnyc-editing-taste/references/status-sumber.md`](skills/beegnyc-editing-taste/references/status-sumber.md).
 Bila file lain berbeda dari file itu, file itu yang menang. Kedalaman skill

@@ -77,3 +77,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Cut rata mengikuti beat tanpa frasa; semua lokasi sama keras/cepat; whoosh menggantikan bunyi lokasi.
 - **Contoh [ilustratif]:** Kota pagi padat → napas kereta → pegunungan hold panjang → pasar padat → senja napas penutup.
 - **Kaitan skill:** Skill 01, 02, 07, 08, 13, 16 (uji).
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md), [skill 34](../../skills/34-silence-ambient-mood/SKILL.md). Shoot-to-edit continuity (29): peta arah/bentuk/warna/bunyi, prioritas match action>movement>graphic>frame-block>ambience>plugin, aksi manusia spesifik tiap lokasi, musik sebelum struktur, uji hapus plugin. Grammar pindah = keluarga kontinuitas.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

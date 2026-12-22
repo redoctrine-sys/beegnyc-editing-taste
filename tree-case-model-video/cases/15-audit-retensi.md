@@ -74,3 +74,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Mempercepat titik bingung; menambah loop tanpa pertanyaan; mengorbankan taste.
 - **Contoh [ilustratif]:** Bocor menit 3 ternyata info berhenti — ditambah bukti baru, pace dibiarkan.
 - **Kaitan skill:** Skill 18, 02, 20, 14 (kelelahan audio).
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md), [skill 27](../../skills/27-protokol-ukur-referensi/SKILL.md). Forensik kurva (26): label resmi Intro/Top/Spikes/Dips, typical retention sendiri, spike bingung vs dicintai, kelas terpenuhi, staircase chapter, struktural sebelum kosmetik, data belum cukup dilabel.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

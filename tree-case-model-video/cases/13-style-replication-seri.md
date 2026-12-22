@@ -87,3 +87,9 @@ episode di case ini: profil gaya, variasi tema musik per bab [LF-10],
 motif dibayar (sumber 19), dan catatan keputusan diubah jadi aturan
 angka yang diuji di seri sendiri [LF-22] — angka konteks lain tidak
 diimpor mentah. Ukur episode sendiri seperti referensi [LF-07, case 14].
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 33](../../skills/33-series-style-guide/SKILL.md), [skill 27](../../skills/27-protokol-ukur-referensi/SKILL.md), [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md). Series style guide (33): brief≠guide, pacing terukur katalog sendiri+do-not list penentu, fixed/flexible, aturan menempel timestamp tiru/abaikan, guide+satu referensi, koreksi berulang naik aturan, versi+change log. Drift perbaiki guide bukan hanya video.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

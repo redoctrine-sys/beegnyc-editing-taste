@@ -76,3 +76,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Semua data tampil sekaligus; animasi saat membaca; angka tanpa konteks manusia.
 - **Contoh [ilustratif]:** Grafik naik satu pertanyaan → manusia yang terkena dampaknya → kembali grafik akibatnya.
 - **Kaitan skill:** Skill 10, 11, 12, 02.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md), [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Kongruensi gerak (25): frame tengah grafik valid, rescale dipisah, mark identity, tanpa dimensi bersama jangan morph, satu afek per beat, staging sederhana. Workflow scene=unit render ulang, token dikunci sebelum iterasi.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

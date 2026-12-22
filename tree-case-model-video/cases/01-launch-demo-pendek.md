@@ -78,3 +78,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Stacked loops mekanis; drop menjanjikan yang tak dibayar; whoosh tiap klik UI.
 - **Contoh [ilustratif]:** 0:00 hasil akhir aneh → 0:05 cara kerja satu gerakan → 0:15 bukti dashboard → 0:25 nama+harga → 0:30 payoff menggemakan drop.
 - **Kaitan skill:** Skill 05, 17, 12, 18; pengayaan skill 05/17.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Kuota 3 proof moment (input→perubahan→hasil); proof ke-4 mendorong lewat 60 dtk. Tiga pembuka sah pilih satu: name-it, show-problem, show-result frame 0; logo sting panjang kesalahan. Norma terukur sampel launch (median 33–53 dtk, shot 2,2–3,5 dtk, teks ≤1 dtk ±6 kata) titik mulai bukan gerbang; pace tak membedakan views menurut ShipLoud (TC-01) — jangan optimasi cut-rate demi views. Dua mode berlawanan: tenang (first shot panjang, tanpa VO, aksen bunyi di reveal) vs cepat; pilih dari pesan, jangan campur. Sub-case end-card: launch X/YouTube norma nama/logo saja, demo feed CTA satu tindakan. Crop satu kontrol bukan dashboard; cutdown hero/social/vertical/teaser direncanakan awal.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

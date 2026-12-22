@@ -75,3 +75,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Semua momen dipertahankan karena 'sayang'; transisi beda tiap pindah tempat; VO menjelaskan yang terlihat.
 - **Contoh [ilustratif]:** Pagi Orient dapur → Move 'hari ini harus selesai X' → Prove proses+gagal kecil → penutup hasil + napas.
 - **Kaitan skill:** Skill 01, 04, 06, 09, 21 bila seri.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 30](../../skills/30-constraint-vlog-mission/SKILL.md), [skill 29](../../skills/29-shoot-to-edit-continuity/SKILL.md). Dua sub-case (30): kepribadian vs misi berkendala; kendala satu kalimat, game plan, janji sebelum edit wajib dibayar, kemajuan emosional sah, insecure editing anti-pattern. Ketidaksempurnaan hanya bila mengubah pemahaman orangnya.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

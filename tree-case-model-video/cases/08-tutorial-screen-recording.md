@@ -76,3 +76,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Kursor berputar sambil VO panjang; zoom saat membaca menu; musik menutupi bunyi klik penting.
 - **Contoh [ilustratif]:** Orient 'sekarang ekspor' → Prove klik berurutan dengan hold hasil → Move 'cek file-nya' → bukti file terbuka.
 - **Kaitan skill:** Skill 09, 12, 15, 05 (keterbacaan bisu).
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 24](../../skills/24-beban-kognitif-signaling/SKILL.md). Desain rewatch/skim bukan tonton lurus: chapter kata pencarian penonton, hasil langkah ditahan untuk ditiru, dip bisa berarti menemukan langkah. Action envelope orientasi→pendekatan→klik→respons→konfirmasi; context sebelum zoom; gerak kontinu > slide statis; VO menjelaskan pikiran > membaca menu; signaling hemat (24).
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

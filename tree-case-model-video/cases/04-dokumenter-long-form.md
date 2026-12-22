@@ -223,3 +223,9 @@ URL dari riset, belum dicek ulang penyusun; status hanya registry.
 | LF-21 | X beegnyc snippet/mirror | Sinyal simpan, bukan angka |
 | LF-22 | Lad — https://en.rattibha.com/thread/2115450836398882941 | Catatan→angka, konteks iklan |
 | LF-23 | Red5 | Sudah sumber 19 registry |
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 36](../../skills/36-evidence-first-documentary/SKILL.md), [skill 23](../../skills/23-miskonsepsi-pertanyaan-dulu/SKILL.md), [skill 34](../../skills/34-silence-ambient-mood/SKILL.md). Evidence-first (36): riset rasa sebelum cut, tes showing-vs-telling, tiga kolom kata/bukti/gambar, beginner log, focal point tak melompat, genre per episode. Minimal 3 perubahan pace menit pertama [usulan uji klaim agensi]. Anti-pattern ilustrasi kata generik. Draft 3–4× final laporan praktik, anggaran pemotongan ditulis awal.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

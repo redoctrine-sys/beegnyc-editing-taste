@@ -80,3 +80,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Memotong semua jeda sampai napas hilang; cut di tengah emosi demi durasi; konteks dipotong sampai makna berubah.
 - **Contoh [ilustratif]:** Pertanyaan singkat → jawaban inti → hold reaksi pewawancara → kalimat penutup yang menggemakan awal.
 - **Kaitan skill:** Skill 04, 02, 18, 20 untuk audit klip.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 31](../../skills/31-dialogue-clip-integrity/SKILL.md), [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md). Dialogue integrity (31): tiga produk klip, taksonomi momen, konteks minimum+adil sendiri, reframing ikut pembicara, caption alat baca, reaksi sesudah inti pikiran, izin dibedakan. Skor AI kandidat saja.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

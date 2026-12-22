@@ -75,3 +75,9 @@ baris LF. Angka [usulan uji], bukan gerbang.
 - **Anti-pattern tambahan:** Cut cepat tanpa info; teks penuh layar; janji hook dibayar di luar video; angka retention SEO dijadikan gerbang.
 - **Contoh [ilustratif]:** 0:00 hasil → 0:03 masalah → 0:10 cara → 0:20 bukti → 0:28 hasil lagi (loop).
 - **Kaitan skill:** Skill 05, 17, 12, 18, 22 bila angka.
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 26](../../skills/26-forensik-kurva-retensi/SKILL.md), [skill 35](../../skills/35-angka-bergerak-counter/SKILL.md). Dua gerbang: viewed-vs-swiped 3 dtk + kurva percentage-viewed; diagnosis cliff/bleed/late-cliff (26). Empat loop dipilih sadar: visual/audio/question/cliff. Payoff guillotine: berakhir detik payoff mendarat. Benchmark APV hipotesis bukan gerbang. Re-hook operasi revisi murah sebelum reshoot.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.

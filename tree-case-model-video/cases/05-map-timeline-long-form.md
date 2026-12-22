@@ -162,3 +162,9 @@ URL dari riset, belum dicek ulang; status hanya registry.
 | LF-18 | Nieman/Vox Borders — https://www.niemanlab.org/2018/08/explanatory-video-engagement-how-voxs-borders-series-is-humanizing-the-map-and-building-local-source-networks/ | Humanize lines |
 | LF-19 | openCanviz (vendor) | Satu peta satu pertanyaan, hipotesis |
 | LF-24 | Sam Ellis/Vox (Storybench) | Toggle peta↔darat |
+
+## Pengayaan tree case 2026-12-22 [sintesis; status di registry TC]
+
+Root skill direfer: [skill 32](../../skills/32-map-grammar/SKILL.md), [skill 36](../../skills/36-evidence-first-documentary/SKILL.md), [skill 25](../../skills/25-kongruensi-gerak-data/SKILL.md). Map grammar (32): map list 4 jenis, kamera wilayah sama, zoom chain+locator inset, rute secepat kalimat, batas/nama tertulis, data legenda+sumber+tahun, equal-area, lisensi base map. Pasangan peta historis+modern wajib; dokumen 4 gerakan. Kostum Vox terakhir, bukan pertama.
+
+Sumber TC relevan dan tingkatnya hanya di [`status-sumber.md`](../../skills/beegnyc-editing-taste/references/status-sumber.md); engagement tidak membuktikan sebab-akibat, angka baru [usulan uji] kecuali definisi resmi platform.
