@@ -17,16 +17,64 @@ deskripsi/chapter/judul adalah prinsip hati-hati dan ditandai **[hati-hati]**
 di bawah. Sumber belum terbaca tidak menjadi aturan. Butir tanpa sumber
 tutorial ditandai **[opini editor]**.
 
+## Cara pakai dan presedensi
+
+Urutan baca agent baru: README repo → skill utama ini → `references/22-tutorial.md`
+untuk status sumber → skill per tutorial hanya untuk topik yang sedang dikerjakan →
+`templates/decision-log.md` saat mencatat keputusan. Tidak perlu membaca 22 skill
+sekaligus.
+
+| Tingkat sumber | Nomor | Boleh dipakai sebagai |
+|---|---|---|
+| `transkrip_penuh` | 01, 02, 05, 12, 14 | Aturan kuat |
+| Pendukung (`transkrip_penuh_QA`, `transkrip_breakdown_probable`) | 03, 11 | Penguat saja; tidak menopang aturan sendirian |
+| Deskripsi/chapter/judul/ringkasan | 04, 06, 07, 10, 13, 15 | Prinsip **[hati-hati]** |
+| Belum terbaca | 08, 09, 16, 17–22 | Bukan dasar aturan; 09/16 hanya sikap/hipotesis untuk diuji, hasilnya dicatat sebagai **[opini editor]** bila dipakai |
+
+`transkrip_penuh_QA` berarti transkrip penuh ada tetapi videonya Q&A, bukan
+tutorial terstruktur, jadi lebih lemah dari `transkrip_penuh`. `ditonton_momen`
+adalah status masa depan: momen yang ditunjuk link sudah benar-benar ditonton
+dan dicatat; sebelum itu status tidak boleh dinaikkan.
+
+Presedensi bila beda: (1) status lebih kuat menang atas lebih lemah;
+(2) skill utama mengatur urutan kerja dan QC, skill per tutorial mengatur
+detail dan batas pakai topiknya; (3) dua sumber kuat yang bertabrakan tidak
+dipilih diam-diam — catat konfliknya di decision log, pilih yang melayani beat
+video ini, dan tandai pilihan itu **[opini editor]**; (4) **[opini editor]**
+tidak pernah mengalahkan aturan kuat.
+
+Peta topik ke skill per tutorial: pacing/sequence/musik 01, flow/beat accent
+02, musik generik/narasi 03, checklist cut 04, beats/muted/hook 05, transisi
+bertujuan 06, match cut 07, kesederhanaan transisi 09, motion graphics 10,
+warna 11, palet SFX 12, pad/key 13, hierarki/kontras spektrum 14, radio
+edit/bus/panning 15. Skill 08 dan 16–22 jangan dibuka untuk aturan.
+
+## Glosarium tag dan istilah
+
+- **[hati-hati]** prinsip dari sumber lemah. **[opini editor]** keputusan
+  penulis skill, bukan isi tutorial. **[sintesis]** gabungan beberapa sumber
+  yang dinyatakan. **[hipotesis]/[inferensi]** dugaan yang wajib diuji di
+  footage sendiri sebelum jadi kebiasaan.
+- **Beat**: perubahan tahu/rasa penonton. **Beat accent**: aksi/kata penting
+  mendarat di beat musik. **Chapter**: fase struktur video ini, bukan chapter
+  YouTube kecuali disebut begitu. **Radio edit**: susunan audio (VO/dialog +
+  musik) yang sudah bercerita sebelum gambar dipoles. **Jangkar**: bentuk/
+  gerak/posisi layar yang menyambung dua sisi cut. **Pop**: warna yang sengaja
+  memimpin perhatian. **Hold**: menahan hasil/reveal agar terdaftar. **Settle**:
+  gerakan melambat berhenti agar hasil terbaca. **Bus**: grup track sekeluarga
+  bunyi dengan level bersama. **Mute** dibedakan: *mute test* = tonton bisu,
+  *mute warna* = desaturasi lingkungan, *mute track* = membisukan audio.
+
 ## Prinsip inti
 
-1. **Beats, not cuts.** Yang harus bergerak adalah cerita, bukan jumlah cut.
+1. **Beats, not cuts.** [05] Yang harus bergerak adalah cerita, bukan jumlah cut.
    Shot panjang sah bila beat di dalamnya berubah: informasi baru, emosi baru,
    keputusan baru, atau akibat baru. Cut cepat tanpa beat baru tetap membosankan.
-2. **Audio memimpin.** Narasi, musik, atau struktur bunyi diletakkan sebelum
+2. **Audio memimpin.** [02; pendukung 03] Narasi, musik, atau struktur bunyi diletakkan sebelum
    gambar dipoles. Musik memberi pacing; radio edit memberi bentuk.
-3. **Beat accent, bukan beat cut.** Aksi penting mendarat di beat. Memotong
+3. **Beat accent, bukan beat cut.** [02] Aksi penting mendarat di beat. Memotong
    kamera di setiap beat membuat ritme mekanis dan mudah ditebak.
-4. **Aliran mata menyambung.** Arah gerak, posisi subjek, dan titik perhatian
+4. **Aliran mata menyambung.** [02] Arah gerak, posisi subjek, dan titik perhatian
    di akhir shot harus menuntun mata ke awal shot berikutnya.
 5. **[hati-hati] Transisi punya tujuan atau tidak ada.** Transisi dekoratif terasa murah
    walau mulus. Cut bersih yang tepat mengalahkan efek tanpa alasan.
@@ -35,12 +83,12 @@ tutorial ditandai **[opini editor]**.
    terverifikasi dari isi tutorialnya.
 7. **[hati-hati] Satu warna pop.** Mute lingkungan, biarkan satu atau dua warna memimpin
    perhatian. Semua jenuh berarti tidak ada yang penting.
-8. **Sound adalah separuh gambar.** SFX, ambience, hening, dan musik bukan
+8. **Sound adalah separuh gambar.** [01, 12, 14] SFX, ambience, hening, dan musik bukan
    hiasan akhir; mereka menentukan massa, kecepatan, dan emosi.
-9. **Assembly dulu, polish kemudian.** Bentuk kasar dikunci sebelum grade,
+9. **Assembly dulu, polish kemudian.** [02] Bentuk kasar dikunci sebelum grade,
    efek, dan detail kecil. Kill your darlings: shot kesayangan yang tidak
    melayani beat harus pergi.
-10. **Less is more.** Sistem sederhana yang konsisten mengalahkan variasi efek
+10. **Less is more.** [01; pendukung 03] Sistem sederhana yang konsisten mengalahkan variasi efek
     yang berubah tiap shot.
 
 ## Workflow
@@ -170,6 +218,42 @@ Aturan harmoni dan campuran:
   terkecil tujuan, termasuk saat video ditonton bisu.
 - **[opini editor]** Gerakan punya akselerasi dan settle agar penonton sempat
   membaca hasil.
+
+
+## Konflik yang sudah diputuskan cara bacanya
+
+- Klip berdurasi mirip [01] berlaku di dalam satu shot sequence; pacing
+  keseluruhan tetap berdenyut mengikuti beat [02]. Bukan salah satu untuk
+  seluruh video.
+- Jumlah lagu mengikuti chapter dan dip waveform [01]; lagu tidak wajib
+  dipakai utuh [13 hati-hati]. Video pendek boleh satu lagu bila dip-nya
+  melayani pergantian fase. **[opini editor]**
+- Grammar transisi dibatasi sedikit dan konsisten: cut bersih sebagai
+  default, ditambah paling banyak dua tanda baca khusus video ini.
+  **[opini editor, menyatukan 06 dan 09]**
+- Emosi versus kontinuitas [04] peringkatnya belum terverifikasi. Jangan
+  mengorbankan aliran mata demi emosi tanpa mencatat faktor yang dikorbankan
+  di decision log.
+
+## Penonton bisu, VO, dan screen recording **[opini editor]**
+
+Bila kebanyakan penonton bisu, hierarki berbalik untuk gambar: beat wajib
+terbaca dari visual + label pendek [05], VO menjadi penguat bagi yang
+menyalakan suara, bukan satu-satunya pembawa informasi. Informasi yang hanya
+ada di VO harus punya padanan visual atau label; caption penuh adalah pilihan
+distribusi, bukan pengganti beat visual. Label dibaca sekali jalan: satu ide
+per label, ditahan sampai selesai dibaca pada lebar ponsel.
+
+Screen recording: perbesar UI dengan crop/zoom statis yang direncanakan
+sebelum cut, bukan zoom cepat saat penonton membaca; kursor adalah subjek,
+geraknya mengikuti aliran mata; sambungan layar ke b-roll dijembatani audio
+bridge atau jangkar bentuk; warna layar dinilai apa adanya, grade tidak
+menggeser warna UI yang bermakna.
+
+Angka uji berikut **[opini editor]**, bukan gerbang dari tutorial: uji
+small-screen pada lebar ±360 px; hold reveal minimal selama labelnya selesai
+dibaca sekali; impact dihitung, bila terasa di semua momen berarti terlalu
+banyak. Angka dari tutorial sumber tidak disalin sebagai ambang universal.
 
 ## QC wajib
 

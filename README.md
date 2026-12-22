@@ -7,6 +7,15 @@ Fokusnya bukan software tertentu dan bukan genre tertentu. Fokusnya keputusan
 editor: pacing, aliran mata, transisi, warna, sound design, dan cara menilai
 apakah sebuah cut benar-benar bekerja.
 
+## Cara pakai
+
+1. Baca skill utama `skills/beegnyc-editing-taste/SKILL.md` — di sana ada
+   urutan baca, tabel presedensi/status, glosarium, workflow, dan QC.
+2. Cek status sumber di `references/22-tutorial.md` sebelum mengutip aturan.
+3. Buka skill per tutorial hanya untuk topik yang sedang dikerjakan
+   (peta topik ada di skill utama). Skill 08 dan 17–22 bukan sumber aturan.
+4. Catat keputusan besar dengan `templates/decision-log.md`.
+
 ## Isi
 
 - `skills/beegnyc-editing-taste/SKILL.md` — skill utama.
