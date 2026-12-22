@@ -11,16 +11,16 @@ description: P0 root skill — mengubah catatan revisi/taste jadi aturan terukur
 - **Use case:** case 18 utama; overlay semua case 01–17,19.
 - **Input:** 3–10 contoh edit disetujui + 3 ditolak, catatan revisi mentah, brief, decision log.
 - **Output:** Taste model tertulis (aturan + angka uji + contoh + larangan) + skor QC per draft.
-- **Skill terkait:** 18,19 rasa; 20 contact sheet; 21 profil gaya; 27 ukur referensi; 33 style guide; 38 audit sumber. Status sumber TC-33/LF-22 hanya di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md).
+- **Skill terkait:** 18,19 rasa; 20 contact sheet; 21 profil gaya; 27 ukur referensi; 33 style guide; 38 audit sumber. Status sumber TC-33/LF-22/DP-56/DP-57 hanya di registry [`status-sumber.md`](../beegnyc-editing-taste/references/status-sumber.md).
 
 ## Asal skill ini
-Lahir dari audit X 2026-12-22; temuan dan batasnya hanya dinyatakan di registry TC-33 — baca baris itu sebelum mengutip apa pun soal X. **P0 = prioritas routing** (dibaca dulu saat agent mengedit), bukan bobot bukti.
+Lahir dari audit X 2026-12-22; temuan dan batasnya dinyatakan di registry TC-33/LF-22/DP-56/DP-57 — baca baris itu sebelum mengutip apa pun soal X. **P0 = prioritas routing** (dibaca dulu saat agent mengedit), bukan bobot bukti.
 
 ## Workflow
-1. **Kumpulkan pasangan kontras:** draft ditolak vs diterima untuk beat yang sama; tulis *satu* perbedaan keputusan per pasangan (tempo, jangkar, bunyi, hold).
+1. **Kumpulkan pasangan kontras + set referensi berlabel:** draft ditolak vs diterima untuk beat yang sama; tulis *satu* perbedaan keputusan per pasangan (tempo, jangkar, bunyi, hold). Video referensi diberi label per lapisan musik/SFX/hening/transisi/detail visual sebelum aturan ditulis [DP-56 bagian Create untuk taste→skill+video referensi; label per lapisan DP-57 transkrip 0:00–0:51].
 2. **Ubah kata sifat jadi aturan terukur:** "lebih punchy" → mis. aksi mendarat ≤2 frame dari beat accent, hold hasil ≥1 dtk [usulan uji]; angka konteks sumber (mis. gap iklan LF-22) tidak diimpor mentah.
 3. **Tulis pengecualian:** kapan aturan dilanggar (puncak emosi, klaim berisiko, bukti harus terbaca) — model tanpa pengecualian menghasilkan slop rapi.
-4. **Loop pass:** draft → QC bisu/audio-saja/frame beku → catatan per beat (bukan kesan umum) → revisi satu tuas per pass → catat di decision log.
+4. **Loop pass satu variabel:** draft → QC bisu/audio-saja/frame beku → catatan per beat (bukan kesan umum) → revisi tepat satu tuas per pass [DP-56 bagian Measure] → catat di decision log. Mengubah dua tuas sekaligus membatalkan atribusi hasil pass itu.
 5. **Uji buta:** potongan baru tanpa label dibandingkan contoh disetujui; agent/editor lain harus mengenali dunia yang sama (case 13/21).
 6. **Bekukan versi:** taste model diberi versi+tanggal; perubahan aturan dicatat alasannya, bukan ditimpa diam-diam.
 
@@ -50,10 +50,10 @@ Ambil 5 catatan revisi lama, ubah jadi 5 aturan terukur, uji ke draft berikutnya
 Lulus bila editor/agent baru menghasilkan draft yang dikenali satu dunia tanpa penjelasan lisan; gagal bila taste hanya hidup di kepala satu orang.
 
 ## Sumber dan batas klaim
-TC-33 (audit X taste model/agentic editing) dan LF-22 (catatan→aturan angka) di registry; tingkat/izin pakai hanya di sana. Rincian operasional [sintesis/opini editor]; engagement X tidak membuktikan sebab-akibat.
+TC-33, LF-22, DP-56 (artikel penuh sekunder), dan DP-57 (primer parsial) di registry; tingkat/izin pakai hanya di sana. Arsip bukti DP-56/57: [`arsip-bukti-dp56-dp57.md`](../beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md). Rincian operasional [sintesis/opini editor]; engagement tidak membuktikan sebab-akibat.
 
 ## Pendalaman sumber penuh 2026-12-22
 
-Satu variabel per iterasi: metode didukung DP-56 (sekunder, konteks short/viral — metodenya saja, bukan angka hook-nya); akhir dirancang [sintesis/opini editor] dari case 01/11/12. Set video referensi berlabel per lapisan [DP-56][DP-57]. Anti-pattern: mengimpor uji hook viral ke beat long-form.
+Satu variabel per iterasi: metode didukung DP-56 (sekunder, konteks short/viral — metodenya saja, bukan angka hook-nya); akhir dirancang [sintesis/opini editor] dari case 01/11/12. Set video referensi [DP-56], diberi label per lapisan [DP-57]. Anti-pattern: mengimpor uji hook viral ke beat long-form.
 
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

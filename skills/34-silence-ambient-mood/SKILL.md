@@ -52,4 +52,6 @@ Sumber TC-29, TC-30 (registry); tingkat/izin pakai hanya di registry. Rincian op
 
 Taksonomi fungsi hening + asal karakter/tema, larangan not-quite-silence, hening struktural awal-akhir, lapisan gerakan Kurosawa [DP-50, DP-51].
 
+Hening adalah lapisan referensi yang dianalisis eksplisit, sejajar musik/SFX/transisi [DP-57 transkrip 0:00–0:51]; jangan menilai mood hanya dari gambar.
+
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.

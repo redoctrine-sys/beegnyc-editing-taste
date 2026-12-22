@@ -52,4 +52,6 @@ Sumber TC-11, TC-12 (registry); tingkat/izin pakai hanya di registry. Rincian op
 
 Protokol Salt: definisi shot/inklusi/fps/medium tertulis, tabel ASL-median-STD-Cv-median/ASL, shuffle test trendline [DP-40, DP-41]. Deteksi cut otomatis diverifikasi manusia [DP-42].
 
+Set referensi berlabel per lapisan sebelum mengukur: musik/SFX/hening/transisi/detail visual [DP-57 transkrip 0:00–0:51]; referensi yang mengajar taste ditulis jadi skill, bukan sekadar ditonton [DP-56 bagian Create].
+
 Angka dari sumber di bagian ini [usulan uji] kecuali syarat/definisi resmi platform; status tiap DP hanya di registry.
