@@ -60,8 +60,8 @@ Routing tugas → urutan skill (baca berurutan, berhenti bila cukup):
 | Motion graphics/kode | 10 [hati-hati] → 11 warna pendukung |
 | Warna/grade | 11 pendukung, jangan menopang sendirian |
 | Sound design | 14 hierarki/kontras → 12 palet → 13 pad/key [hati-hati], 15 radio edit/bus/panning [hati-hati], 16 hipotesis (bukan dasar aturan) |
-| Rasa/taste dan retensi | 18, 19 prinsip rasa [hati-hati] |
-| Audit referensi/breakdown | 20 contact sheet → 21 profil gaya → 22 milestone/counter [hati-hati] |
+| Rasa/taste dan retensi | 18, 19 prinsip rasa [hati-hati] → 26 forensik retensi → 38 audit sumber |
+| Audit referensi/breakdown | 38 audit sumber → 27 ukur referensi → 20 contact sheet → 21 profil gaya → 22 milestone/counter [hati-hati] |
 | Agentic editing / taste model | 37 taste model → 21 profil gaya → 20 contact sheet → 38 audit sumber (case 18 overlay genre) |
 
 ## Kerangka baku 22 skill

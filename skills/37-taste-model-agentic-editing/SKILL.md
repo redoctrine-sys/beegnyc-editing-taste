@@ -50,7 +50,7 @@ Ambil 5 catatan revisi lama, ubah jadi 5 aturan terukur, uji ke draft berikutnya
 Lulus bila editor/agent baru menghasilkan draft yang dikenali satu dunia tanpa penjelasan lisan; gagal bila taste hanya hidup di kepala satu orang.
 
 ## Sumber dan batas klaim
-TC-33, LF-22, DP-56 dan DP-57 (tingkat di registry) di registry; tingkat/izin pakai hanya di sana. Arsip bukti DP-56/57: [`arsip-bukti-dp56-dp57.md`](../beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md). Rincian operasional [sintesis/opini editor]; engagement tidak membuktikan sebab-akibat.
+TC-33, LF-22, DP-56 dan DP-57 di registry; tingkat/izin pakai hanya di sana. Arsip bukti DP-56/57: [`arsip-bukti-dp56-dp57.md`](../beegnyc-editing-taste/references/arsip-bukti-dp56-dp57.md). Rincian operasional [sintesis/opini editor]; engagement tidak membuktikan sebab-akibat.
 
 ## Pendalaman sumber penuh 2026-12-22
 

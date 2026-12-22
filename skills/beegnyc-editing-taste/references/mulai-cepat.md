@@ -2,8 +2,7 @@
 
 Halaman ini untuk agent baru yang harus langsung bekerja. Ini ringkasan
 operasional **[sintesis/opini editor]** dari skill utama; status sumber tetap
-hanya di `status-sumber.md`. Bila halaman ini bertabrakan dengan skill utama
-atau registry status, dipakai sebagai anggaran awal [hati-hati]; presedensi registry/skill utama tetap menang bila bentrok adalah skill utama/registry.
+hanya di `status-sumber.md`. Bila halaman ini bertabrakan dengan skill utama atau registry status, skill utama/registry menang.
 
 ## Urutan baca hemat
 
@@ -153,7 +152,7 @@ lokal di luar repo: tandai risiko, cek terpisah, jangan klaim patuh.
 
 **Bisu vs suara:** bila tidak disebut, default bisu-feed untuk video ≤90
 detik, suara-pertama untuk >90 detik/explainer panjang. VO kata =
-durasi detik × 2,2 kata [usulan uji] dikurangi jeda reveal.
+durasi detik × 2 kata [usulan uji] dikurangi jeda reveal.
 
 **Montage 45 detik 4 kota, tabel kanonik [usulan uji]:** kota1 0–13 (hold
 pembuka, pop 1), kota2 13–24, kota3 24–35, kota4 35–45 (hold penutup,

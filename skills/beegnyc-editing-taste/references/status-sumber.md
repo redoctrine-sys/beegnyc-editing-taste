@@ -218,7 +218,7 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 - DP-56: https://x.com/startupideaspod/status/2129985935358279849
 - DP-57: https://www.youtube.com/watch?v=i0cssE-j33c
 
-**Pemetaan E/T/I → Tingkat izin pakai (mengikat):** E0 atau I3 (vendor/agensi/SEO) = **Bukan dasar aturan** (hipotesis uji, prinsipnya pun bukan aturan); E1/I1 atau E2/T2 atau E3/T2 = **Hati-hati**; E3/I1/T1 atau E2/I1/T1 = **Pendukung**; E3/T0 (dokumen resmi konteks sama) atau E3/I0/T1 (primer independen, transfer dekat) = **Kuat untuk prinsip/metode**, angka tetap [usulan uji] kecuali definisi/syarat resmi platform. Tingkat tiap DP ada di kolom Tingkat tabel di bawah; decision log menyalin tingkat itu (mis. `DP-45 · Kuat`, `DP-54 · Bukan dasar aturan`).
+**Pemetaan E/T/I → Tingkat izin pakai (mengikat):** E0 atau I3 (vendor/agensi/SEO) = **Bukan dasar aturan** (hipotesis uji, prinsipnya pun bukan aturan); E1/I1 atau E2/T2 atau E3/T2 = **Hati-hati**; kombinasi lain yang belum tercantum (E3/T1/I2, E2/I0, E1/I0) = maksimal **Hati-hati** sampai registry menambah barisnya; E3/I1/T1 atau E2/I1/T1 = **Pendukung**; E3/T0 (dokumen resmi konteks sama) atau E3/I0/T1 (primer independen, transfer dekat) = **Kuat untuk prinsip/metode**, angka tetap [usulan uji] kecuali definisi/syarat resmi platform. Tingkat tiap DP ada di kolom Tingkat tabel di bawah; decision log menyalin tingkat itu (mis. `DP-45 · Kuat`, `DP-54 · Bukan dasar aturan`).
 
 | Kode | Sumber | Cakupan baca | E/T/I | Tingkat |
 |---|---|---|---|---|
@@ -229,8 +229,8 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 | DP-05 | Distinctive Brand Assets/Romaniuk | artikel penuh sekunder | E1/T1/I1 | Hati-hati |
 | DP-06 | TikTok best practices via Terrads | artikel penuh sekunder | E1/T1/I3 | Bukan dasar aturan |
 | DP-07 | Meta checklist via Getprofa | artikel penuh sekunder | E1/T1/I3 | Bukan dasar aturan |
-| DP-08 | Mayer 2010 Medical Education | PDF primer penuh | E3/T2/I0 | Kuat |
-| DP-09 | Guo Kim Rubin 2014 MOOC | PDF primer penuh | E3/T2/I0 | Kuat |
+| DP-08 | Mayer 2010 Medical Education | PDF primer penuh | E3/T2/I0 | Hati-hati |
+| DP-09 | Guo Kim Rubin 2014 MOOC | PDF primer penuh | E3/T2/I0 | Hati-hati |
 | DP-10 | Veritasium Khan Academy transcript | transkrip parsial 0:00-6:53 | E2/T1/I1 | Pendukung |
 | DP-11 | Mellish Ken Burns ProVideo Coalition | artikel penuh | E3/T1/I1 | Pendukung |
 | DP-12 | Audette FRONTLINE ProVideo Coalition | artikel penuh | E3/T1/I1 | Pendukung |
@@ -263,7 +263,7 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 | DP-39 | Editing Machine Brand Bible | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
 | DP-40 | Salt Statistical Film Analysis | artikel penuh | E3/T1/I0 | Kuat |
 | DP-41 | Salt Metrics Cinemetrics | artikel penuh | E3/T1/I0 | Kuat |
-| DP-42 | Cutting dkk 2010 | PDF primer penuh | E3/T2/I0 | Kuat |
+| DP-42 | Cutting dkk 2010 | PDF primer penuh | E3/T2/I0 | Hati-hati |
 | DP-43 | YouTube Help Content tab | dokumen resmi penuh | E3/T0/I2 | Kuat |
 | DP-44 | YouTube Help performance | dokumen resmi penuh | E3/T0/I2 | Kuat |
 | DP-45 | Heer Robertson 2007 | PDF primer penuh | E3/T1/I0 | Kuat |
@@ -277,7 +277,7 @@ Standar baru dua sumbu: **Bukti E** (E4 penuh primer diverifikasi kedua, E3 penu
 | DP-53 | digitals.live repurpose | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
 | DP-54 | slimer.live workflow | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
 | DP-55 | refinery.live repurpose | artikel penuh vendor | E1/T1/I3 | Bukan dasar aturan |
-| DP-56 | X @startupideaspod How to Go Viral (ringkasan metode tamu Victor Guo; 8 Des 2026; 44.618 views/396 likes/818 bookmarks) | artikel penuh, dicek 2026-12-22 dicek pemilik repo via Chrome PC; locator Create=taste→skill+video referensi, Measure=satu variabel/iterasi; arsip arsip-bukti-dp56-dp57.md | E1/T1/I1 | Hati-hati |
+| DP-56 | X @startupideaspod How to Go Viral (ringkasan metode tamu Victor Guo; 8 Des 2026; 44.618 views/396 likes/818 bookmarks) | artikel penuh, dicek 2026-12-22 oleh pemilik repo via Chrome PC; locator Create=taste→skill+video referensi, Measure=satu variabel/iterasi; arsip arsip-bukti-dp56-dp57.md | E1/T1/I1 | Hati-hati |
 | DP-57 | YouTube Abdullah How to Develop Better Editing Taste (0:56, 1.242 views, 19 Des 2026) | deskripsi penuh + transkrip 0:00–0:51 (0:51–0:56 tidak diklaim), dicek 2026-12-22 oleh pemilik repo via browser; locator lapisan musik/SFX/hening/transisi; arsip arsip-bukti-dp56-dp57.md | E2/T2/I1 | Hati-hati |
 
-Syarat naik tingkat: URL/ID persis, tanggal cek + pembaca, cakupan baca, locator klaim, engagement apa adanya bila disebut, arsip bukti, pisah observasi/inferensi; angka platform ditinjau ulang ≤90 hari. Satu sumber satu baris; bundel LF/TC lama wajib dipecah pada audit berikutnya.
+Syarat naik tingkat berikutnya (bukan syarat retroaktif baris DP yang sudah ada): URL/ID persis, tanggal cek + pembaca, cakupan baca, locator klaim, engagement apa adanya bila disebut, arsip bukti, pisah observasi/inferensi; angka platform ditinjau ulang ≤90 hari. Satu sumber satu baris; bundel LF/TC lama wajib dipecah pada audit berikutnya.

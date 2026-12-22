@@ -5,7 +5,7 @@ Arsip ini menyimpan metadata dan observasi pembaca, bukan salinan isi sumber. St
 ## DP-56 — X @startupideaspod, "How to Go Viral (Without Getting Lucky)"
 
 - URL: https://x.com/startupideaspod/status/2129985935358279849
-- Tanggal posting tampil: 8 Des 2026. Dicek penuh 2026-12-22 via Chrome PC pemilik repo via Chrome PC, read-only, tab ditutup.
+- Tanggal posting tampil: 8 Des 2026. Dicek penuh 2026-12-22 pemilik repo via Chrome PC, read-only, tab ditutup.
 - Engagement tampil saat cek: dicatat satu-satunya di registry DP-56 (anti duplikasi angka).
 - Cakupan: artikel penuh sampai Final Thoughts dan tautan episode.
 - Locator klaim yang dipakai:

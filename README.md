@@ -47,7 +47,7 @@ apakah sebuah cut benar-benar bekerja.
 - `skills/beegnyc-editing-taste/references/22-tutorial.md` — daftar sumber,
   link, timestamp momen, dan isi ringkas yang tercatat.
 - `skills/beegnyc-editing-taste/references/mulai-cepat.md` — mulai cepat 5 menit.
-- `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 4 contoh tugas utuh.
+- `skills/beegnyc-editing-taste/references/contoh-tugas-nyata.md` — 5 contoh tugas utuh.
 - `templates/decision-log.md` — log keputusan cut untuk satu video.
 
 ## Tree case model video (19 case)
@@ -83,8 +83,7 @@ Riset long-form **tidak lagi folder root terpisah**: ia masuk
 sesuai model video — dokumenter case 04, map case 05, explainer panjang
 overlay case 03, seri overlay case 13, ukur referensi case 14 — plus
 prinsip lintas-format. Pengayaan yang sama diterapkan per file: **tiap skill
-01–22** punya bagian "Pengayaan lintas use case" dan **tiap case 01–19**
-punya bagian "Pengayaan case" — sumber LF relevan, workflow tambahan,
+01–22** punya bagian "Pengayaan lintas use case" dan **case 01–17** punya bagian "Pengayaan case", case 18–19 bagian "Pengayaan tree case" — sumber LF relevan, workflow tambahan,
 angka uji [usulan], anti-pattern, contoh, dan kaitan case/skill. Skill
 utama memuat peta prinsip bersamanya. Status tiap sumber LF (LF-01…LF-24)
 hanya ada di registry; README ini tidak menyatakan tingkat sumber.
